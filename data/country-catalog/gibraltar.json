@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "gibraltar",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:76013ec4-7c42-580b-954d-38ecbfe326c2",
+      "gameName": "gibraltar",
+      "regionId": "ets2:region:gibraltar",
+      "x": -77600.09,
+      "z": 71538.92,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 37936,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

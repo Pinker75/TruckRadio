@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "greenland",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:3e26a7d7-e87f-5113-9e91-cd2252e92712",
+      "gameName": "nuuk",
+      "regionId": "ets2:region:greenland",
+      "x": -132205.7,
+      "z": -148163.3,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 20298,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:658196bb-3582-5341-b4ce-83b72d635966",
+      "gameName": "nanortalik",
+      "regionId": "ets2:region:greenland",
+      "x": -138771.5,
+      "z": -119644.9,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1078,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6b10297a-e5e0-5034-8fe5-96a4d0dfb5bb",
+      "gameName": "kuummiit",
+      "regionId": "ets2:region:greenland",
+      "x": -97560.98,
+      "z": -130557.9,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 234,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6f1bd5bd-f6de-5761-8f5b-e1ea21984be3",
+      "gameName": "itorqomt",
+      "regionId": "ets2:region:greenland",
+      "x": -56779.94,
+      "z": -132616.1,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 324,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:828daa7f-4074-5bb9-a2f7-f72470dbb585",
+      "gameName": "tasiilaq",
+      "regionId": "ets2:region:greenland",
+      "x": -99809.9,
+      "z": -129688.4,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1758,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:92a7dc6e-dc0a-5375-b9d1-eb484b3643fb",
+      "gameName": "kulusuk",
+      "regionId": "ets2:region:greenland",
+      "x": -98579.69,
+      "z": -128887.4,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 206,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:bcc5e9b0-60da-5c24-a86e-6b8d2f890062",
+      "gameName": "tasiusaq",
+      "regionId": "ets2:region:greenland",
+      "x": -136746.4,
+      "z": -119556.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 37,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

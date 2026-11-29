@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "canada",
+  "regions": [
+    {
+      "id": "ets2:region:newfoundland",
+      "relativeRadius": 1
+    },
+    {
+      "id": "ets2:region:novascotia",
+      "relativeRadius": 1
+    },
+    {
+      "id": "ets2:region:nunavut",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:cffeb71a-f13f-5f01-ad95-8522c642c5f9",
+      "operation": "add",
+      "name": "VOCM 590",
+      "regionId": "ets2:region:newfoundland",
+      "regionName": "Ньюфаундленд",
+      "url": "https://newcap.leanstream.co/VOCMAM"
+    },
+    {
+      "id": "station:76b6fdcf-79d8-5e4a-a231-f23674e09da7",
+      "operation": "add",
+      "name": "CBC Radio One Halifax",
+      "regionId": "ets2:region:novascotia",
+      "regionName": "Новая Шотландия",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBHA_CBC.mp3"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:02cbcb2d-0c6b-51f5-a782-fc1e2dd8cbfd",
+      "name": "Channel-Port aux Basques",
+      "operation": "add",
+      "gameName": "avondale",
+      "regionId": "ets2:region:newfoundland",
+      "x": -222559.6875,
+      "z": -111802.453125,
+      "population": 3547,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:7a7750f7-3705-5602-a9bb-2625495d6883",
+      "name": "St. Anthony",
+      "operation": "add",
+      "gameName": "harbor_grace",
+      "regionId": "ets2:region:newfoundland",
+      "x": -203638.828125,
+      "z": -115873.75,
+      "population": 2180,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:68890c86-e20e-5d99-8c98-24ee6ff919e1",
+      "name": "Gander Bay",
+      "operation": "add",
+      "gameName": "spaniardsbay",
+      "regionId": "ets2:region:newfoundland",
+      "x": -208041.171875,
+      "z": -105913.890625,
+      "population": null,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null,
+      "populationUpperBound": 2772
+    },
+    {
+      "id": "city:cb32aedd-76e0-5385-bde4-b4843a22b64e",
+      "name": "St. John's",
+      "operation": "add",
+      "gameName": "stjons",
+      "regionId": "ets2:region:newfoundland",
+      "x": -212225.140625,
+      "z": -93820.203125,
+      "population": 185565,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cffeb71a-f13f-5f01-ad95-8522c642c5f9"
+      ]
+    },
+    {
+      "id": "city:b22d1398-88f1-5409-8d34-2ce92008cb3d",
+      "name": "Deer Lake",
+      "operation": "add",
+      "gameName": "tilton",
+      "regionId": "ets2:region:newfoundland",
+      "x": -210566.1875,
+      "z": -115963.015625,
+      "population": 5319,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cffeb71a-f13f-5f01-ad95-8522c642c5f9"
+      ]
+    },
+    {
+      "id": "city:66959832-6bf7-588a-b190-95d69b1538df",
+      "name": "Halifax",
+      "operation": "add",
+      "gameName": "bay_bulls",
+      "regionId": "ets2:region:novascotia",
+      "x": -247911.09375,
+      "z": -121990.2734375,
+      "population": 348634,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:76b6fdcf-79d8-5e4a-a231-f23674e09da7"
+      ]
+    },
+    {
+      "id": "city:7290635f-2e3b-59e9-9c65-447bf87f6496",
+      "name": "Alert",
+      "operation": "add",
+      "gameName": "sj_alert",
+      "regionId": "ets2:region:nunavut",
+      "x": -44626.25390625,
+      "z": -230145.70703125,
+      "population": null,
+      "specialObject": true,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:498a127d-a9b5-5c0c-aa4b-05b3c3716f5c",
+      "gameName": "iqaluit",
+      "regionId": "ets2:region:iqaluit",
+      "x": -158031.1,
+      "z": -183283.1,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 8428,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:5e2d010e-5ae3-5bde-890b-1858d5745a00",
+      "gameName": "apex",
+      "regionId": "ets2:region:iqaluit",
+      "x": -157954.0,
+      "z": -183007.9,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": true,
+      "stationIds": null
+    }
+  ]
+}

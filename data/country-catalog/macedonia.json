@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "macedonia",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:3aa6a8d6-39c2-553f-bb08-8e4b8fb27109",
+      "gameName": "skopje",
+      "regionId": "ets2:region:macedonia",
+      "x": 43657.36,
+      "z": 48230.5,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 422540,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:48837aca-db7b-56cb-b183-48072e593496",
+      "gameName": "bitola",
+      "regionId": "ets2:region:macedonia",
+      "x": 45018.23,
+      "z": 52990.2,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 69287,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

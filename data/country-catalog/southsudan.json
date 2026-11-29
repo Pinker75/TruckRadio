@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "southsudan",
+  "regions": [
+    {
+      "id": "ets2:region:southsudan",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+      "operation": "add",
+      "name": "Favour FM Juba",
+      "regionId": "ets2:region:southsudan",
+      "regionName": "Южный Судан",
+      "url": "https://us5new.listen2myradio.com:2199/listen.php?port=8106&type=ice&mount=live"
+    },
+    {
+      "id": "station:4530a9f5-b23a-5ff2-8219-375321d555be",
+      "operation": "add",
+      "name": "Eye Radio",
+      "regionId": "ets2:region:southsudan",
+      "regionName": "Южный Судан",
+      "url": "https://listen.radio.primcast.com/c/mediasb/150/stream"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:9a29c31d-05a1-56ec-8074-fc69802110c8",
+      "name": "Aweil",
+      "operation": "add",
+      "gameName": "aweil",
+      "regionId": "ets2:region:southsudan",
+      "x": 105489.296875,
+      "z": 248918.8125,
+      "population": 114600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:bc34b294-b9ef-501f-bc95-0c7b75963815",
+      "name": "Bor",
+      "operation": "add",
+      "gameName": "bor",
+      "regionId": "ets2:region:southsudan",
+      "x": 140673.6796875,
+      "z": 260085.72265625,
+      "population": 192600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:9d52d512-8c21-5e5f-8e60-dc1c1abaf481",
+      "name": "Gok Machar",
+      "operation": "add",
+      "gameName": "gokmachar",
+      "regionId": "ets2:region:southsudan",
+      "x": 101504.859375,
+      "z": 246473.4140625,
+      "population": 32053,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:ad8d6028-6272-51fd-be89-fdc51bcb0f62",
+      "name": "Juba",
+      "operation": "add",
+      "gameName": "juba",
+      "regionId": "ets2:region:southsudan",
+      "x": 142687.89453125,
+      "z": 271975.921875,
+      "population": 710000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:582b2f38-75ff-5280-a164-8022b4fb893a",
+      "name": "Malakal",
+      "operation": "add",
+      "gameName": "malakal",
+      "regionId": "ets2:region:southsudan",
+      "x": 135359.82421875,
+      "z": 238291.42578125,
+      "population": 110800,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:ebba6e9d-2163-5576-9eac-59a0c6ca40d9",
+      "name": "Maridi",
+      "operation": "add",
+      "gameName": "maridi",
+      "regionId": "ets2:region:southsudan",
+      "x": 126845.62890625,
+      "z": 271425.5390625,
+      "population": 69600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:1667ae63-225d-5478-bae8-3ebb7c3a95b7",
+      "name": "Nimule",
+      "operation": "add",
+      "gameName": "nimule",
+      "regionId": "ets2:region:southsudan",
+      "x": 149469.60546875,
+      "z": 279522.5859375,
+      "population": 94500,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:1d37abb3-b3a7-5f38-bab6-533af934118f",
+      "name": "Raga",
+      "operation": "add",
+      "gameName": "raga",
+      "regionId": "ets2:region:southsudan",
+      "x": 93674.16796875,
+      "z": 253385.59765625,
+      "population": 44200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:37c9114a-0f37-52ef-ab32-1f105f7b1a95",
+      "name": "Rumbek",
+      "operation": "add",
+      "gameName": "rumbek",
+      "regionId": "ets2:region:southsudan",
+      "x": 124839.62109375,
+      "z": 259703.94921875,
+      "population": 162900,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:8d241c13-2fff-50e4-8752-29cd46b50b2c",
+      "name": "Tambura",
+      "operation": "add",
+      "gameName": "tambura",
+      "regionId": "ets2:region:southsudan",
+      "x": 110395.890625,
+      "z": 271854.22265625,
+      "population": 33800,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:68bc8f07-4d36-5971-bd6f-d32f6137ad9a",
+      "name": "Tonj",
+      "operation": "add",
+      "gameName": "tonj",
+      "regionId": "ets2:region:southsudan",
+      "x": 116945.55078125,
+      "z": 258118.53125,
+      "population": 39100,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:423d6f5d-e13e-5f26-aa3b-68dd028c4410",
+      "name": "Wau",
+      "operation": "add",
+      "gameName": "wau",
+      "regionId": "ets2:region:southsudan",
+      "x": 111318.84765625,
+      "z": 255781.5,
+      "population": 232400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:bdba69fb-bcae-58d7-b6c0-91e981afacee",
+      "name": "Yambio",
+      "operation": "add",
+      "gameName": "yambio",
+      "regionId": "ets2:region:southsudan",
+      "x": 116990.86328125,
+      "z": 278518.8359375,
+      "population": 102000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:74a30561-ed20-5880-8498-13c3dff98cbd",
+      "name": "Yei",
+      "operation": "add",
+      "gameName": "yei",
+      "regionId": "ets2:region:southsudan",
+      "x": 136459.46484375,
+      "z": 277861.4140625,
+      "population": 188000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:faa0de56-80dc-50e1-8826-ff896507c55c",
+      "name": "Abbeit",
+      "operation": "add",
+      "gameName": "abbeit",
+      "regionId": "ets2:region:southsudan",
+      "x": 139280.55859375,
+      "z": 219945.5078125,
+      "population": 137751,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:1fb8987b-c8e6-5bf8-9a1e-4807598f3744",
+      "name": "Baloish",
+      "operation": "add",
+      "gameName": "baloish",
+      "regionId": "ets2:region:southsudan",
+      "x": 141023.10546875,
+      "z": 229712.6328125,
+      "population": 49242,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:769f6ccb-9700-5cb4-9c8f-604247d83cfa",
+      "name": "Boro Medina",
+      "operation": "add",
+      "gameName": "boromedina",
+      "regionId": "ets2:region:southsudan",
+      "x": 88950.5546875,
+      "z": 254008.59765625,
+      "population": 54340,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:1407922b-417c-5220-b0eb-4362bff34ab5",
+      "name": "Gobur",
+      "operation": "add",
+      "gameName": "gobur",
+      "regionId": "ets2:region:southsudan",
+      "x": 139275.86328125,
+      "z": 275650.6171875,
+      "population": 89315,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:f88836c7-7fc5-52a9-809a-5e3bcf388778",
+      "name": "Kongor",
+      "operation": "add",
+      "gameName": "kongor",
+      "regionId": "ets2:region:southsudan",
+      "x": 136823.2109375,
+      "z": 251279.98046875,
+      "population": 85349,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:9af08bef-7305-507e-9e39-315db36b6bb1",
+      "name": "Mundri",
+      "operation": "add",
+      "gameName": "mundri",
+      "regionId": "ets2:region:southsudan",
+      "x": 129560.51953125,
+      "z": 268763.81640625,
+      "population": 33975,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:570c116a-54d9-5477-a52a-79d086371f7d",
+      "name": "Mvolo",
+      "operation": "add",
+      "gameName": "mvolo",
+      "regionId": "ets2:region:southsudan",
+      "x": 127988.7265625,
+      "z": 264895.8125,
+      "population": 48134,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    },
+    {
+      "id": "city:7ef3ce95-b7bf-5efe-9623-b126cfe250b8",
+      "name": "Nagero",
+      "operation": "add",
+      "gameName": "nagero",
+      "regionId": "ets2:region:southsudan",
+      "x": 111650.06640625,
+      "z": 265435.16015625,
+      "population": 10077,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5c5dc74f-40b2-55fa-8904-cbdce8ff55c1",
+        "station:4530a9f5-b23a-5ff2-8219-375321d555be"
+      ]
+    }
+  ]
+}

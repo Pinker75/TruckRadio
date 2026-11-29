@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "afghanistan",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:dd074992-33f9-5f9e-bf0f-abf4bbc228c2",
+      "gameName": "meymaneh",
+      "regionId": "ets2:region:afghanistan",
+      "x": 235075.0,
+      "z": 7018.21,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 108049,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:f1e93beb-23c3-595f-9cdc-cc1796dca11e",
+      "gameName": "herat",
+      "regionId": "ets2:region:afghanistan",
+      "x": 230968.0,
+      "z": 21861.7,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 612099,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:fab6a264-c747-5e9f-bbb0-9a623e917850",
+      "gameName": "andkhoy",
+      "regionId": "ets2:region:afghanistan",
+      "x": 232435.0,
+      "z": 1158.32,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 47857,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:fb11a264-d231-5ac4-8093-55846e96c956",
+      "gameName": "kandahar",
+      "regionId": "ets2:region:afghanistan",
+      "x": 254908.0,
+      "z": 23379.4,
+      "relativeWhitenoise": 0.8,
+      "operation": "update",
+      "population": 670912,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

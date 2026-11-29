@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "monaco",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:077ed488-e9f3-5902-af0e-beb3ded8e971",
+      "gameName": "monaco_city",
+      "regionId": "ets2:region:monaco",
+      "x": -13983.91,
+      "z": 38207.85,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 38857,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

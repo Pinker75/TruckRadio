@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "koreadpr",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:1726528f-ee49-5bbb-b73a-bb0f1201f5a6",
+      "gameName": "kaesong",
+      "regionId": "ets2:region:koreadpr",
+      "x": 350848.0,
+      "z": -246238.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 192578,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:57980e27-7cb4-58da-b24f-9f173e298179",
+      "gameName": "sinuiju",
+      "regionId": "ets2:region:koreadpr",
+      "x": 338946.0,
+      "z": -237533.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 334031,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:753b8104-183d-533c-b2ae-eb01247a303c",
+      "gameName": "pyongyang",
+      "regionId": "ets2:region:koreadpr",
+      "x": 344424.0,
+      "z": -243510.0,
+      "relativeWhitenoise": 0.8,
+      "operation": "update",
+      "population": 2581076,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:8612e0a5-c95e-5ce7-98c9-c278ef8501ea",
+      "gameName": "chongju",
+      "regionId": "ets2:region:koreadpr",
+      "x": 339880.0,
+      "z": -240720.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 102659,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:cd1b571e-77a0-5531-99f3-cfe35591ac64",
+      "gameName": "kaechon",
+      "regionId": "ets2:region:koreadpr",
+      "x": 340690.0,
+      "z": -243683.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 262389,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:dd414a73-01a6-57fc-93fe-cab718473c99",
+      "gameName": "nampo",
+      "regionId": "ets2:region:koreadpr",
+      "x": 345835.0,
+      "z": -240230.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 310864,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+name: Проблема со станцией
+description: Эфир недоступен, отличается или имеет неверную привязку
+title: "[Станция] "
+body:
+  - type: input
+    id: station
+    attributes:
+      label: Название и регион станции
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия TruckRadio
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что происходит
+      description: Время проверки, сообщение об ошибке, наличие проблемы у других станций.
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Официальный сайт станции

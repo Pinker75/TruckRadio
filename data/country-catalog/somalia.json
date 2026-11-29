@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "somalia",
+  "regions": [
+    {
+      "id": "ets2:region:somalia",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+      "operation": "add",
+      "name": "Radio Dayax FM",
+      "regionId": "ets2:region:somalia",
+      "regionName": "Сомали",
+      "url": "https://radio.serversom.com:8950/stream"
+    },
+    {
+      "id": "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+      "operation": "add",
+      "name": "Radio Al-Misbaax FM",
+      "regionId": "ets2:region:somalia",
+      "regionName": "Сомали",
+      "url": "https://radio.serversom.com:9330/stream"
+    },
+    {
+      "id": "station:de7e151e-013a-54de-ba2e-4363e2869345",
+      "operation": "add",
+      "name": "Radio Shifaa FM",
+      "regionId": "ets2:region:somalia",
+      "regionName": "Сомали",
+      "url": "https://radio.serversom.com:1030/stream"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:0d18be8c-1dfc-5326-b55b-ad36cf9f4c23",
+      "name": "Afmadow",
+      "operation": "add",
+      "gameName": "afmadow",
+      "regionId": "ets2:region:somalia",
+      "x": 228488.75390625,
+      "z": 278640.5703125,
+      "population": 53651,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:ac1946fa-c542-5dbd-b725-64b7669cc080",
+      "name": "Balcad",
+      "operation": "add",
+      "gameName": "balcad",
+      "regionId": "ets2:region:somalia",
+      "x": 247777.13671875,
+      "z": 260637.53515625,
+      "population": 186328,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:b5944d44-01df-5d17-a656-3345b5a23959",
+      "name": "Beledweyne",
+      "operation": "add",
+      "gameName": "beledweyne",
+      "regionId": "ets2:region:somalia",
+      "x": 240390.2734375,
+      "z": 239910.9296875,
+      "population": 291630,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:2be1d67f-438d-5f63-b51f-8c42abe9d39b",
+      "name": "Bulobarde",
+      "operation": "add",
+      "gameName": "bulobarde",
+      "regionId": "ets2:region:somalia",
+      "x": 242868.5078125,
+      "z": 250878.828125,
+      "population": 86959,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:85a15379-c632-5652-84a7-665952161dbd",
+      "name": "Buulo Mareer",
+      "operation": "add",
+      "gameName": "buulo",
+      "regionId": "ets2:region:somalia",
+      "x": 242753.234375,
+      "z": 270217.45703125,
+      "population": 141522,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:bf03869f-d510-59ec-b4a7-d40adc9ae6b4",
+      "name": "Cadaado",
+      "operation": "add",
+      "gameName": "cadaado",
+      "regionId": "ets2:region:somalia",
+      "x": 248268.5234375,
+      "z": 222137.74609375,
+      "population": 60300,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:6c2c0ff1-d2e5-507d-9075-df3d73f1bbd2",
+      "name": "Dhobley",
+      "operation": "add",
+      "gameName": "dhobley",
+      "regionId": "ets2:region:somalia",
+      "x": 222876.984375,
+      "z": 278227.69140625,
+      "population": 60829,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:e3ff3651-6489-5c40-b654-49fee58535e3",
+      "name": "Dusmareb",
+      "operation": "add",
+      "gameName": "dusmareb",
+      "regionId": "ets2:region:somalia",
+      "x": 246310.41796875,
+      "z": 232483.73828125,
+      "population": 51282,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:9afac55a-f6d7-5bab-b63f-cd2b33dbee6b",
+      "name": "Gaalkacyo",
+      "operation": "add",
+      "gameName": "gaalkacyo",
+      "regionId": "ets2:region:somalia",
+      "x": 253288.45703125,
+      "z": 210844.109375,
+      "population": 179699,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:69579bfb-379e-594a-acc4-a399f8e256b1",
+      "name": "Guriceel",
+      "operation": "add",
+      "gameName": "guriceel",
+      "regionId": "ets2:region:somalia",
+      "x": 243770.5234375,
+      "z": 233505.40234375,
+      "population": 109372,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:b3825254-9b2b-55ac-8716-587c5a1fe7c1",
+      "name": "Jilib",
+      "operation": "add",
+      "gameName": "jilib",
+      "regionId": "ets2:region:somalia",
+      "x": 234543.94140625,
+      "z": 280049.671875,
+      "population": 109094,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:19fd4991-99c7-5240-9f05-6713f842db40",
+      "name": "Muqdisho",
+      "operation": "add",
+      "gameName": "muqdisho",
+      "regionId": "ets2:region:somalia",
+      "x": 246685.53125,
+      "z": 264450.375,
+      "population": 4399430,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:f8891795-c949-5a6a-b7ec-f5310538e3ab",
+      "name": "Baardheere",
+      "operation": "add",
+      "gameName": "baardheere",
+      "regionId": "ets2:region:somalia",
+      "x": 241800.09375,
+      "z": 240139.57421875,
+      "population": 235214,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:b061cd0d-7662-53d1-882d-7eda7b6a667f",
+      "name": "Galinsoor",
+      "operation": "add",
+      "gameName": "galinsoor",
+      "regionId": "ets2:region:somalia",
+      "x": 247736.0625,
+      "z": 219081.640625,
+      "population": 18000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:71579542-e3ad-518c-8aef-0582f210dd0c",
+      "name": "Godinlabe",
+      "operation": "add",
+      "gameName": "godinlabe",
+      "regionId": "ets2:region:somalia",
+      "x": 249626.6171875,
+      "z": 225070.3125,
+      "population": 24000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:8529e0eb-31f7-51ae-a50b-a7590a37d09d",
+      "name": "Golweyn",
+      "operation": "add",
+      "gameName": "golweyn",
+      "regionId": "ets2:region:somalia",
+      "x": 243273.6328125,
+      "z": 269105.9375,
+      "population": 198301,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:ba29797b-b98d-5eb5-b839-3a23666e459e",
+      "name": "Haramka",
+      "operation": "add",
+      "gameName": "haramka",
+      "regionId": "ets2:region:somalia",
+      "x": 237078.57421875,
+      "z": 277944.17578125,
+      "population": 174819,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:520d5a07-ad13-5df0-a3bc-7d75b12d382a",
+      "name": "Jawiil",
+      "operation": "add",
+      "gameName": "jawiil",
+      "regionId": "ets2:region:somalia",
+      "x": 240378.34375,
+      "z": 238535.25,
+      "population": 235214,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:b1dd8d45-3753-5597-9547-f42116528374",
+      "name": "Mataban",
+      "operation": "add",
+      "gameName": "mataban",
+      "regionId": "ets2:region:somalia",
+      "x": 241820.08984375,
+      "z": 235662.34765625,
+      "population": 235214,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:feef09f5-b781-5644-aa9d-3a65bf72ad62",
+      "name": "Mirig",
+      "operation": "add",
+      "gameName": "mirig",
+      "regionId": "ets2:region:somalia",
+      "x": 246953.9140625,
+      "z": 229127.69921875,
+      "population": 144407,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:b0e570a9-3aa5-54f8-9ba4-4c3310fe6282",
+      "name": "Sadax Higlo",
+      "operation": "add",
+      "gameName": "sadax_higlo",
+      "regionId": "ets2:region:somalia",
+      "x": 250915.6640625,
+      "z": 217675.73046875,
+      "population": 389194,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    },
+    {
+      "id": "city:395f6b78-15c3-5c0b-b5fe-526f81f5cb67",
+      "name": "xaaji",
+      "operation": "add",
+      "gameName": "xaaji",
+      "regionId": "ets2:region:somalia",
+      "x": 251267.6953125,
+      "z": 257399.1328125,
+      "population": 86896,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:020ba625-fdf6-5b94-b1c2-18e2ff5f494b",
+        "station:e903fc31-b63b-5c43-9c80-caf7bc5dbef5",
+        "station:de7e151e-013a-54de-ba2e-4363e2869345"
+      ]
+    }
+  ]
+}

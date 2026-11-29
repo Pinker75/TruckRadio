@@ -1,0 +1,29 @@
+name: Ошибка приложения
+description: Подключение ETS2, воспроизведение, Auto или интерфейс
+title: "[Ошибка] "
+body:
+  - type: input
+    id: release
+    attributes:
+      label: Версия TruckRadio
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Версия ETS2 и набор карт
+      description: Укажите номер версии из диагностики и основные моды карты.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить
+      description: Действия, ожидаемый результат и фактическое поведение.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Текст ошибки или снимок окна
+      description: Перед приложением журналов уберите личные сведения.

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "kyrgyzstan",
+  "regions": [
+    {
+      "id": "ets2:region:kyrgyzstan",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:quper-kyrgyzstan:kg_kant",
+      "operation": "add",
+      "gameName": "kg_kant",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 241227.94921875,
+      "z": -52129.1484375,
+      "relativeWhitenoise": 1,
+      "population": 33120,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:89e77dd6-4a1c-5ef8-af7f-7cdacb1b0b8e",
+      "operation": "update",
+      "gameName": "bishkek",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 239874.0,
+      "z": -51816.5,
+      "relativeWhitenoise": 1,
+      "population": 1358661,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:aa249f75-3412-5c91-a629-21b19a8ecbb4",
+      "operation": "update",
+      "gameName": "darautkgn",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 247211.0,
+      "z": -32404.2,
+      "relativeWhitenoise": 1,
+      "population": 6819,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:cf5f04b4-bc1a-5f37-94e6-848839a9f8e6",
+      "operation": "update",
+      "gameName": "kgjalalbd",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 243214.0,
+      "z": -39637.0,
+      "relativeWhitenoise": 1,
+      "population": 189202,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:42873e9a-7f68-5408-b6d6-0606538be6eb",
+      "operation": "update",
+      "gameName": "kgmanas",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 238140.0,
+      "z": -51688.7,
+      "relativeWhitenoise": 1,
+      "population": 5592,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:b15dec51-713c-5b38-88ce-606735b4bdfa",
+      "operation": "update",
+      "gameName": "kgosh",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 244126.0,
+      "z": -37650.4,
+      "relativeWhitenoise": 1,
+      "population": 484937,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:3aed999d-2c61-5fa1-91b2-cd1749c02ed4",
+      "operation": "update",
+      "gameName": "sarytash",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 248967.0,
+      "z": -35481.4,
+      "relativeWhitenoise": 1,
+      "population": 2398,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:cbd58582-e1cb-52e5-b84a-9e7a4036ce2a",
+      "operation": "update",
+      "gameName": "suusamyr",
+      "regionId": "ets2:region:kyrgyzstan",
+      "x": 238739.0,
+      "z": -43650.3,
+      "relativeWhitenoise": 1,
+      "population": 2842,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

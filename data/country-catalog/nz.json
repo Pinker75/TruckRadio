@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "nz",
+  "regions": [
+    {
+      "id": "ets2:region:nz",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:ce6a8eca-d08c-5044-903b-78061b274065",
+      "name": "Raoul Island Station",
+      "operation": "add",
+      "gameName": "sj_raoul",
+      "regionId": "ets2:region:nz",
+      "x": 704656.734375,
+      "z": -762035.82421875,
+      "population": null,
+      "specialObject": true,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    }
+  ]
+}

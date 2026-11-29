@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "ethiopia",
+  "regions": [
+    {
+      "id": "ets2:region:ethiopia",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:f122284b-4c1a-5c1b-bbe5-289fc9729c4f",
+      "operation": "add",
+      "name": "Bisrat FM 101.1",
+      "regionId": "ets2:region:ethiopia",
+      "regionName": "Эфиопия",
+      "url": "https://bisratfm-atunwadigital.streamguys1.com/bisratfm"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:6a93bf46-9850-5e7d-b865-1000a9370c8c",
+      "name": "Ferfer",
+      "operation": "add",
+      "gameName": "ferfer",
+      "regionId": "ets2:region:ethiopia",
+      "x": 239759.5390625,
+      "z": 237840.7734375,
+      "population": 3369,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:bfb61ff8-8da3-55b1-8366-83d0756862f7",
+      "name": "Mustahil",
+      "operation": "add",
+      "gameName": "mustahil",
+      "regionId": "ets2:region:ethiopia",
+      "x": 235693.71875,
+      "z": 237530.0546875,
+      "population": 10022,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:f122284b-4c1a-5c1b-bbe5-289fc9729c4f"
+      ]
+    }
+  ]
+}

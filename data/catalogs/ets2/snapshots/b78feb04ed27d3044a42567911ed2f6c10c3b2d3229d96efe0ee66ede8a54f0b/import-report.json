@@ -1,0 +1,21 @@
+{
+  "cityArrays": 57,
+  "declaredCities": 2300,
+  "diagnosticCounts": {
+    "duplicate-gameName-retained": 192,
+    "no-station-list": 7,
+    "url-rejected": 1
+  },
+  "duplicateGameNamesRetained": 192,
+  "originalMergedCities": 2068,
+  "removedIdentityIds": [],
+  "schemaVersion": 1,
+  "sourceStationEntries": 2111,
+  "stationResults": {
+    "imported": 2109,
+    "rejected": 1,
+    "separator": 1
+  },
+  "streams": 2110,
+  "verifiedProfiles": 0
+}

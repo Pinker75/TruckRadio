@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "kenya",
+  "regions": [
+    {
+      "id": "ets2:region:kenya",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+      "operation": "add",
+      "name": "Kameme FM",
+      "regionId": "ets2:region:kenya",
+      "regionName": "Кения",
+      "url": "https://kamemefm-atunwadigital.streamguys1.com/kamemefm"
+    },
+    {
+      "id": "station:5c217858-c3b2-586f-840b-40976ae3c54c",
+      "operation": "add",
+      "name": "Radio Kaya",
+      "regionId": "ets2:region:kenya",
+      "regionName": "Кения",
+      "url": "https://usa9-vn.mixstream.net:8084/;"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:5fb7c0a9-d6a7-5465-bb48-da32b27b36a5",
+      "name": "Garissa",
+      "operation": "add",
+      "gameName": "garissa",
+      "regionId": "ets2:region:kenya",
+      "x": 207317.90625,
+      "z": 293222.234375,
+      "population": 163399,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:3962b8cf-bba0-5507-9687-be2a60018ab0",
+      "name": "Hagadera",
+      "operation": "add",
+      "gameName": "hagadera",
+      "regionId": "ets2:region:kenya",
+      "x": 217089.578125,
+      "z": 283873.6640625,
+      "population": 145449,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:55ecccec-fbf9-541a-afb1-a2fe656c2b8f",
+      "name": "Kisumu",
+      "operation": "add",
+      "gameName": "kisumu",
+      "regionId": "ets2:region:kenya",
+      "x": 174146.84765625,
+      "z": 303252.26171875,
+      "population": 397957,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:c124db39-416e-5b09-98e2-51a83d55db17",
+      "name": "Mombasa",
+      "operation": "add",
+      "gameName": "mombasa",
+      "regionId": "ets2:region:kenya",
+      "x": 222884.140625,
+      "z": 318860.52734375,
+      "population": 1208333,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:027227b7-758c-59ce-9380-115a23e41a27",
+      "name": "Nairobi",
+      "operation": "add",
+      "gameName": "nairobi",
+      "regionId": "ets2:region:kenya",
+      "x": 193360.99609375,
+      "z": 306276.125,
+      "population": 4397073,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:8eda286b-8256-510d-b90a-9ee3617eb6f2",
+      "name": "Nakuru",
+      "operation": "add",
+      "gameName": "nakuru",
+      "regionId": "ets2:region:kenya",
+      "x": 183410.9453125,
+      "z": 306121.234375,
+      "population": 570674,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:aa3e49ec-8210-599d-b5a5-56be40179f36",
+      "name": "Namanga",
+      "operation": "add",
+      "gameName": "namanga",
+      "regionId": "ets2:region:kenya",
+      "x": 194416.26953125,
+      "z": 315985.6484375,
+      "population": 14922,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:4a58dbb7-33b5-5371-8f28-4d357112e35f",
+      "name": "Voi",
+      "operation": "add",
+      "gameName": "voi",
+      "regionId": "ets2:region:kenya",
+      "x": 208567.1875,
+      "z": 316248.1796875,
+      "population": 53353,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:07923768-7068-5e2c-8a89-76589a3550be",
+      "name": "Bangali",
+      "operation": "add",
+      "gameName": "bangali",
+      "regionId": "ets2:region:kenya",
+      "x": 202451.6484375,
+      "z": 294980.8359375,
+      "population": 74255,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:c3c371b7-3ae2-5315-8395-1b16e5c0bdbe",
+      "name": "Liboi",
+      "operation": "add",
+      "gameName": "liboi",
+      "regionId": "ets2:region:kenya",
+      "x": 219593.28515625,
+      "z": 279781.96484375,
+      "population": 13015,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    },
+    {
+      "id": "city:e3e8e30d-f22c-5b14-aa4f-1a2c4c1abe0d",
+      "name": "Nguni",
+      "operation": "add",
+      "gameName": "nguni",
+      "regionId": "ets2:region:kenya",
+      "x": 200213.41015625,
+      "z": 296147.55078125,
+      "population": 33249,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:cdf2c824-9641-5c71-8d6a-ae0f61328127",
+        "station:5c217858-c3b2-586f-840b-40976ae3c54c"
+      ]
+    }
+  ]
+}

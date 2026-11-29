@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "tanzania",
+  "regions": [
+    {
+      "id": "ets2:region:tanzania",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:33772d55-d255-5b9b-8b94-6690770b7883",
+      "operation": "add",
+      "name": "Radio Kwizera",
+      "regionId": "ets2:region:tanzania",
+      "regionName": "Танзания",
+      "url": "https://uk4-vn.mixstream.net:8052/;listen.mp3"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:9b549775-d880-5787-a622-c90821f5d0ac",
+      "name": "Arusha",
+      "operation": "add",
+      "gameName": "arusha",
+      "regionId": "ets2:region:tanzania",
+      "x": 195414.640625,
+      "z": 321690.12890625,
+      "population": 617631,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:4fbce214-c437-5ca9-899c-9bd05b9cecb5",
+      "name": "Babati",
+      "operation": "add",
+      "gameName": "babati",
+      "regionId": "ets2:region:tanzania",
+      "x": 190110.8984375,
+      "z": 329389.83203125,
+      "population": 67445,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:c88ccb5d-f2d6-58a7-9d52-2893d464009f",
+      "name": "Bukoba",
+      "operation": "add",
+      "gameName": "bukoba",
+      "regionId": "ets2:region:tanzania",
+      "x": 151271.421875,
+      "z": 318869.546875,
+      "population": 144938,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:46141a23-5814-56c8-a7b3-087502e6137e",
+      "name": "Dodoma",
+      "operation": "add",
+      "gameName": "dodoma",
+      "regionId": "ets2:region:tanzania",
+      "x": 189464.859375,
+      "z": 350236.265625,
+      "population": 765179,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:03e41919-4f32-5cbc-8f93-54096602eaf6",
+      "name": "Iringa",
+      "operation": "add",
+      "gameName": "iringa",
+      "regionId": "ets2:region:tanzania",
+      "x": 181764.4921875,
+      "z": 364292.1328125,
+      "population": 202490,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:06c5a22a-5333-5c77-9027-d6ea13948b67",
+      "name": "Kasulu",
+      "operation": "add",
+      "gameName": "kasulu",
+      "regionId": "ets2:region:tanzania",
+      "x": 144187.33984375,
+      "z": 342950.9453125,
+      "population": 238321,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:fac17650-f5f0-5edf-9a28-afe2956b4744",
+      "name": "Kibondo",
+      "operation": "add",
+      "gameName": "kibondo",
+      "regionId": "ets2:region:tanzania",
+      "x": 147006.1484375,
+      "z": 334889.83203125,
+      "population": 27200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:8ced057e-1369-5aac-bc53-99ed9d018d78",
+      "name": "Kondoa",
+      "operation": "add",
+      "gameName": "kondoa",
+      "regionId": "ets2:region:tanzania",
+      "x": 189894.41015625,
+      "z": 339146.30078125,
+      "population": 80443,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:d3e5e58f-8ae5-5e59-a232-049a297ad30c",
+      "name": "Mafinga",
+      "operation": "add",
+      "gameName": "mafinga",
+      "regionId": "ets2:region:tanzania",
+      "x": 180717.36328125,
+      "z": 369946.79296875,
+      "population": 99305,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:e5c6b67f-1edd-5f2c-a358-07164781f4c4",
+      "name": "Makambako",
+      "operation": "add",
+      "gameName": "makambako",
+      "regionId": "ets2:region:tanzania",
+      "x": 178516.72265625,
+      "z": 375121.3359375,
+      "population": 116232,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:c0180cb2-c269-5bed-8ef7-36208dea1008",
+      "name": "Mbeya",
+      "operation": "add",
+      "gameName": "mbeya",
+      "regionId": "ets2:region:tanzania",
+      "x": 168447.26953125,
+      "z": 375898.12109375,
+      "population": 541603,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:2de4ccad-f56a-5c2d-83d1-7940e5cd9213",
+      "name": "Mpanda",
+      "operation": "add",
+      "gameName": "mpanda",
+      "regionId": "ets2:region:tanzania",
+      "x": 147952.109375,
+      "z": 358747.31640625,
+      "population": 204338,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:be995a95-336a-5315-bb4f-339932ba2c61",
+      "name": "Sumbawanga",
+      "operation": "add",
+      "gameName": "sumbawanga",
+      "regionId": "ets2:region:tanzania",
+      "x": 150401.3125,
+      "z": 371155.47265625,
+      "population": 182970,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:7d788c57-5684-5604-9b1b-0f878cf635e2",
+      "name": "Tunduma",
+      "operation": "add",
+      "gameName": "tunduma",
+      "regionId": "ets2:region:tanzania",
+      "x": 160975.1015625,
+      "z": 381650.42578125,
+      "population": 219309,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    },
+    {
+      "id": "city:49bf5648-af0b-5aa1-9e00-318e7cdcad6f",
+      "name": "Uvinza",
+      "operation": "add",
+      "gameName": "uvinza",
+      "regionId": "ets2:region:tanzania",
+      "x": 144746.359375,
+      "z": 349533.1171875,
+      "population": 43102,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:33772d55-d255-5b9b-8b94-6690770b7883"
+      ]
+    }
+  ]
+}

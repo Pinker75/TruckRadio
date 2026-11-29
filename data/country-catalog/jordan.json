@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "jordan",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:0c3016fa-5ed7-50b8-905e-a33ddabd706b",
+      "gameName": "zarka",
+      "regionId": "ets2:region:jordan",
+      "x": 118257.0,
+      "z": 90744.4,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 793209,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:2c6405b7-a499-5fec-8099-c609378e7e8e",
+      "gameName": "safawi",
+      "regionId": "ets2:region:jordan",
+      "x": 123366.0,
+      "z": 88165.9,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 3172,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:68e87cd1-79dc-5811-a8cb-b449c6fc21fa",
+      "gameName": "irbid",
+      "regionId": "ets2:region:jordan",
+      "x": 116337.0,
+      "z": 87668.7,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 627771,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6ae1d73b-fc3a-58df-bd5d-4eddaf7a0297",
+      "gameName": "jerash",
+      "regionId": "ets2:region:jordan",
+      "x": 116762.7,
+      "z": 89222.38,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 63361,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:837054ed-eb0b-5dd3-b7f9-f062f8f93fff",
+      "gameName": "madaba",
+      "regionId": "ets2:region:jordan",
+      "x": 117547.0,
+      "z": 92957.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 131535,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:8373d575-4029-55d3-b36f-9bdcb5f2d248",
+      "gameName": "aqaba",
+      "regionId": "ets2:region:jordan",
+      "x": 115676.0,
+      "z": 104015.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 201739,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:9d3c9fef-73d5-5a80-971a-ddbb29f30963",
+      "gameName": "mafraq",
+      "regionId": "ets2:region:jordan",
+      "x": 118322.0,
+      "z": 88451.3,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 145253,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:a46795f3-b2bb-5b6a-a932-b0dc4e9cef56",
+      "gameName": "ruwaished",
+      "regionId": "ets2:region:jordan",
+      "x": 127939.0,
+      "z": 84836.5,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 7851,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c47088ba-5964-5a1d-bc66-6a9660a1b863",
+      "gameName": "alkarak",
+      "regionId": "ets2:region:jordan",
+      "x": 117713.5,
+      "z": 96172.7,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 40232,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:eec033dc-e34e-58cb-9f2e-6c1956d1e05d",
+      "gameName": "amman",
+      "regionId": "ets2:region:jordan",
+      "x": 117997.0,
+      "z": 91263.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 4311387,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:f306454f-873e-5466-8735-0a5b6db9057e",
+      "gameName": "maan",
+      "regionId": "ets2:region:jordan",
+      "x": 118442.7,
+      "z": 100769.2,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 51367,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

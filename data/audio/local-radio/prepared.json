@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "sampleRate": 48000,
+  "channels": 2,
+  "format": "s16le",
+  "files": {
+    "whitestatic": {
+      "file": "whitestatic.pcm",
+      "bytes": 75242688,
+      "sha256": "89b1248fb5f805a3d491a0534d9cf2de5a95a14ad605860157059d969a5bd05d",
+      "sourceGitBlob": "3676a8cd70685e7840c7e7d3d2111301ea868f5e",
+      "sourceSha256": "a5f4d6d499fefa361f7f6a89dac226f56906e81df8e02b68464fdbfd3ce2c30d"
+    },
+    "radio_switch": {
+      "file": "radio_switch.pcm",
+      "bytes": 2588880,
+      "sha256": "65b03360c7ebd34f942730372e3e5f367132a02db2f4995eab46eea52def1951",
+      "sourceGitBlob": "4115d9faf1b60ca71d951901dad33423fd7b4246",
+      "sourceSha256": "6f0fcfaa78045e15124ba0768d682b62c659f1b6a4c094b94dfb6c3d9af5ebbf"
+    }
+  }
+}

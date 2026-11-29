@@ -1,0 +1,416 @@
+{
+  "afghanistan.json": [
+    "ets2:region:afghanistan"
+  ],
+  "albania.json": [
+    "ets2:region:albania"
+  ],
+  "algeria.json": [
+    "ets2:region:algeria"
+  ],
+  "andorra.json": [
+    "ets2:region:andorra"
+  ],
+  "argentina.json": [
+    "ets2:region:argentina"
+  ],
+  "armenia.json": [
+    "ets2:region:armenia"
+  ],
+  "austria.json": [
+    "ets2:region:austria"
+  ],
+  "azerbaijan.json": [
+    "ets2:region:azerbaijan"
+  ],
+  "belarus.json": [
+    "ets2:region:belarus"
+  ],
+  "belgium.json": [
+    "ets2:region:belgium-fr",
+    "ets2:region:belgium-nl"
+  ],
+  "benin.json": [
+    "ets2:region:benin"
+  ],
+  "bosnia.json": [
+    "ets2:region:bosnia"
+  ],
+  "botswana.json": [
+    "ets2:region:botswana"
+  ],
+  "bulgaria.json": [
+    "ets2:region:bulgaria"
+  ],
+  "burkinafaso.json": [
+    "ets2:region:burkinafaso"
+  ],
+  "cameroon.json": [
+    "ets2:region:cameroon"
+  ],
+  "canada.json": [
+    "ets2:region:iqaluit",
+    "ets2:region:newfoundland",
+    "ets2:region:novascotia",
+    "ets2:region:nunavut"
+  ],
+  "car.json": [
+    "ets2:region:car"
+  ],
+  "chad.json": [
+    "ets2:region:chad"
+  ],
+  "china.json": [
+    "ets2:region:china",
+    "ets2:region:china_hlj",
+    "ets2:region:china_jl",
+    "ets2:region:china_ln",
+    "ets2:region:china_xj"
+  ],
+  "comoros.json": [
+    "ets2:region:comoros"
+  ],
+  "croatia.json": [
+    "ets2:region:croatia"
+  ],
+  "cuba.json": [
+    "ets2:region:cuba"
+  ],
+  "cyprus.json": [
+    "ets2:region:cyprus",
+    "ets2:region:ncyprus"
+  ],
+  "czech.json": [
+    "ets2:region:czech"
+  ],
+  "denmark.json": [
+    "ets2:region:denmark"
+  ],
+  "egypt.json": [
+    "ets2:region:egypt"
+  ],
+  "equatorial-guinea.json": [
+    "ets2:region:equatorial_g"
+  ],
+  "estonia.json": [
+    "ets2:region:estonia"
+  ],
+  "ethiopia.json": [
+    "ets2:region:ethiopia"
+  ],
+  "faroe.json": [
+    "ets2:region:faroe"
+  ],
+  "finland.json": [
+    "ets2:region:aland",
+    "ets2:region:finland"
+  ],
+  "france.json": [
+    "ets2:region:france"
+  ],
+  "gambia.json": [
+    "ets2:region:gambia"
+  ],
+  "georgia.json": [
+    "ets2:region:georgia"
+  ],
+  "germany.json": [
+    "ets2:region:germany",
+    "ets2:region:germany-berlin",
+    "ets2:region:germany-br",
+    "ets2:region:germany-bremen",
+    "ets2:region:germany-bw",
+    "ets2:region:germany-hh",
+    "ets2:region:germany-hr",
+    "ets2:region:germany-koeln",
+    "ets2:region:germany-mdr",
+    "ets2:region:germany-muenchen",
+    "ets2:region:germany-mv",
+    "ets2:region:germany-ndr",
+    "ets2:region:germany-nds",
+    "ets2:region:germany-rbb",
+    "ets2:region:germany-rp",
+    "ets2:region:germany-sachsen",
+    "ets2:region:germany-sachsen_anhalt",
+    "ets2:region:germany-sh",
+    "ets2:region:germany-swr",
+    "ets2:region:germany-thueringen",
+    "ets2:region:germany-wdr"
+  ],
+  "ghana.json": [
+    "ets2:region:ghana"
+  ],
+  "gibraltar.json": [
+    "ets2:region:gibraltar"
+  ],
+  "greece.json": [
+    "ets2:region:greece",
+    "ets2:region:greece_argostoli",
+    "ets2:region:greece_athens",
+    "ets2:region:greece_chania",
+    "ets2:region:greece_chios",
+    "ets2:region:greece_corfu",
+    "ets2:region:greece_crete",
+    "ets2:region:greece_ert",
+    "ets2:region:greece_heraklion",
+    "ets2:region:greece_ioannina",
+    "ets2:region:greece_kavala",
+    "ets2:region:greece_mitilini",
+    "ets2:region:greece_rhodes",
+    "ets2:region:greece_thessaloniki"
+  ],
+  "greenland.json": [
+    "ets2:region:greenland"
+  ],
+  "guatemala.json": [
+    "ets2:region:guatemala"
+  ],
+  "hungary.json": [
+    "ets2:region:hungary"
+  ],
+  "indonesia.json": [
+    "ets2:region:indonesia"
+  ],
+  "iom.json": [
+    "ets2:region:iom"
+  ],
+  "iran.json": [
+    "ets2:region:iran"
+  ],
+  "iraq.json": [
+    "ets2:region:iraq"
+  ],
+  "ireland.json": [
+    "ets2:region:ireland"
+  ],
+  "israel.json": [
+    "ets2:region:israel"
+  ],
+  "italy.json": [
+    "ets2:region:italy"
+  ],
+  "japan.json": [
+    "ets2:region:japan",
+    "ets2:region:japan_ehime",
+    "ets2:region:japan_gifu",
+    "ets2:region:japan_hiroshima",
+    "ets2:region:japan_hokkaido",
+    "ets2:region:japan_ishikawa",
+    "ets2:region:japan_kitakyushu",
+    "ets2:region:japan_nagano",
+    "ets2:region:japan_niigata",
+    "ets2:region:japan_osaka",
+    "ets2:region:japan_tokushima",
+    "ets2:region:japan_tokyo",
+    "ets2:region:japan_toyama"
+  ],
+  "jordan.json": [
+    "ets2:region:jordan"
+  ],
+  "kazakhstan.json": [
+    "ets2:region:kazakhstan"
+  ],
+  "kenya.json": [
+    "ets2:region:kenya"
+  ],
+  "koreadpr.json": [
+    "ets2:region:koreadpr"
+  ],
+  "korearok.json": [
+    "ets2:region:korearok"
+  ],
+  "kosovo.json": [
+    "ets2:region:kosovo"
+  ],
+  "kyrgyzstan.json": [
+    "ets2:region:kyrgyzstan"
+  ],
+  "laos.json": [
+    "ets2:region:laos"
+  ],
+  "latvia.json": [
+    "ets2:region:latvia"
+  ],
+  "lebanon.json": [
+    "ets2:region:lebanon"
+  ],
+  "lesotho.json": [
+    "ets2:region:lesotho"
+  ],
+  "libya.json": [
+    "ets2:region:libya"
+  ],
+  "liecht.json": [
+    "ets2:region:liecht"
+  ],
+  "lithuania.json": [
+    "ets2:region:lithuania"
+  ],
+  "luxembourg.json": [
+    "ets2:region:luxembourg"
+  ],
+  "macedonia.json": [
+    "ets2:region:macedonia"
+  ],
+  "malaysia.json": [
+    "ets2:region:malaysia"
+  ],
+  "mali.json": [
+    "ets2:region:mali"
+  ],
+  "malta.json": [
+    "ets2:region:malta"
+  ],
+  "mauritania.json": [
+    "ets2:region:mauritania"
+  ],
+  "moldova.json": [
+    "ets2:region:moldova",
+    "ets2:region:moldova_chisinau"
+  ],
+  "monaco.json": [
+    "ets2:region:monaco"
+  ],
+  "montenegro.json": [
+    "ets2:region:montenegro"
+  ],
+  "morocco.json": [
+    "ets2:region:morocco"
+  ],
+  "myanmar.json": [
+    "ets2:region:myanmar"
+  ],
+  "netherlands.json": [
+    "ets2:region:netherlands"
+  ],
+  "niger.json": [
+    "ets2:region:niger"
+  ],
+  "nigeria.json": [
+    "ets2:region:nigeria"
+  ],
+  "norway.json": [
+    "ets2:region:norway"
+  ],
+  "nz.json": [
+    "ets2:region:nz"
+  ],
+  "pakistan.json": [
+    "ets2:region:pakistan"
+  ],
+  "palestine.json": [
+    "ets2:region:westbank"
+  ],
+  "papua-new-guinea.json": [
+    "ets2:region:papuang"
+  ],
+  "philippines.json": [
+    "ets2:region:philippines"
+  ],
+  "poland.json": [
+    "ets2:region:poland"
+  ],
+  "portugal.json": [
+    "ets2:region:portugal"
+  ],
+  "romania.json": [
+    "ets2:region:romania"
+  ],
+  "russia.json": [
+    "ets2:region:russia"
+  ],
+  "saudia.json": [
+    "ets2:region:saudia"
+  ],
+  "senegal.json": [
+    "ets2:region:senegal"
+  ],
+  "serbia.json": [
+    "ets2:region:serbia"
+  ],
+  "singapore.json": [
+    "ets2:region:singapore"
+  ],
+  "slovakia.json": [
+    "ets2:region:slovakia"
+  ],
+  "slovenia.json": [
+    "ets2:region:slovenia"
+  ],
+  "somalia.json": [
+    "ets2:region:somalia"
+  ],
+  "south-africa.json": [
+    "ets2:region:south-africa"
+  ],
+  "southsudan.json": [
+    "ets2:region:southsudan"
+  ],
+  "spain.json": [
+    "ets2:region:basque",
+    "ets2:region:catalonia",
+    "ets2:region:galicia",
+    "ets2:region:spain",
+    "ets2:region:spain-madrid",
+    "ets2:region:valencia"
+  ],
+  "special-regions.json": [
+    "ets2:region:christmas",
+    "ets2:region:halloween",
+    "ets2:region:intw"
+  ],
+  "sweden.json": [
+    "ets2:region:sweden"
+  ],
+  "switzerland.json": [
+    "ets2:region:switzerland-de",
+    "ets2:region:switzerland-fr",
+    "ets2:region:switzerland-it"
+  ],
+  "tajikistan.json": [
+    "ets2:region:tajikistan"
+  ],
+  "tanzania.json": [
+    "ets2:region:tanzania"
+  ],
+  "thailand.json": [
+    "ets2:region:thailand"
+  ],
+  "togo.json": [
+    "ets2:region:togo"
+  ],
+  "tunisia.json": [
+    "ets2:region:tunisia"
+  ],
+  "turkey.json": [
+    "ets2:region:turkey"
+  ],
+  "turkmenistan.json": [
+    "ets2:region:turkmenistan"
+  ],
+  "uganda.json": [
+    "ets2:region:uganda"
+  ],
+  "ukraine.json": [
+    "ets2:region:ukraine"
+  ],
+  "united-kingdom.json": [
+    "ets2:region:nireland",
+    "ets2:region:scotland",
+    "ets2:region:shetland",
+    "ets2:region:uk",
+    "ets2:region:wales"
+  ],
+  "uzbekistan.json": [
+    "ets2:region:uzbekistan"
+  ],
+  "vietnam.json": [
+    "ets2:region:vietnam"
+  ],
+  "westsahara.json": [
+    "ets2:region:westsahara"
+  ],
+  "zambia.json": [
+    "ets2:region:zambia"
+  ]
+}

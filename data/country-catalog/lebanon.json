@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "lebanon",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:094e49d4-ea12-58c5-b834-08747912698e",
+      "gameName": "nabatieh",
+      "regionId": "ets2:region:lebanon",
+      "x": 113769.0,
+      "z": 83721.5,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 52966,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:12684c5a-dd88-5068-9565-4e85a6d8d487",
+      "gameName": "baalbek",
+      "regionId": "ets2:region:lebanon",
+      "x": 115774.6,
+      "z": 79086.56,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 76199,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6a61f99e-df7b-570b-9838-3b473d4b61a0",
+      "gameName": "sayda",
+      "regionId": "ets2:region:lebanon",
+      "x": 112609.0,
+      "z": 82771.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 195095,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6b550721-c3b3-5459-8380-9e578cc8c78d",
+      "gameName": "beirut",
+      "regionId": "ets2:region:lebanon",
+      "x": 113037.0,
+      "z": 80662.3,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1263332,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:7fa2af40-30f9-5fa9-a99a-3439e20d5717",
+      "gameName": "tyr",
+      "regionId": "ets2:region:lebanon",
+      "x": 112294.0,
+      "z": 83905.7,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 124180,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:beeae23c-16c0-533c-8320-6d89de113a26",
+      "gameName": "tripolilb",
+      "regionId": "ets2:region:lebanon",
+      "x": 113601.0,
+      "z": 77400.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 335004,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:d1a5c21e-8d11-5908-a361-62f86f25ea12",
+      "gameName": "byblos",
+      "regionId": "ets2:region:lebanon",
+      "x": 113231.0,
+      "z": 79176.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 30985,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:dcc9052d-8812-5e58-a06e-f535c37521ee",
+      "gameName": "zahle",
+      "regionId": "ets2:region:lebanon",
+      "x": 114997.0,
+      "z": 80176.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 86149,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

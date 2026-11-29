@@ -1,0 +1,329 @@
+{
+  "scope": "Source notices for the declared native dependencies, including conditional build inputs",
+  "files": [
+    {
+      "file": "ffmpeg/COPYING.LGPLv2.1",
+      "sourceArchive": "ffmpeg-8.1.2.tar.xz",
+      "member": "ffmpeg-8.1.2/COPYING.LGPLv2.1",
+      "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+    },
+    {
+      "file": "ffmpeg/COPYING.GPLv2",
+      "sourceArchive": "ffmpeg-8.1.2.tar.xz",
+      "member": "ffmpeg-8.1.2/COPYING.GPLv2",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "file": "ffmpeg/COPYING.LGPLv3",
+      "sourceArchive": "ffmpeg-8.1.2.tar.xz",
+      "member": "ffmpeg-8.1.2/COPYING.LGPLv3",
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "file": "ffmpeg/COPYING.GPLv3",
+      "sourceArchive": "ffmpeg-8.1.2.tar.xz",
+      "member": "ffmpeg-8.1.2/COPYING.GPLv3",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "file": "ffmpeg/LICENSE.md",
+      "sourceArchive": "ffmpeg-8.1.2.tar.xz",
+      "member": "ffmpeg-8.1.2/LICENSE.md",
+      "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+    },
+    {
+      "file": "mpg123/COPYING",
+      "sourceArchive": "mpg123-1.33.6.tar.bz2",
+      "member": "mpg123-1.33.6/COPYING",
+      "sha256": "c22482728a634a8dfdb4ff72a96d4c1ed64cd8f3e79335c401751ac591609366"
+    },
+    {
+      "file": "mpg123/doc/LICENSE",
+      "sourceArchive": "mpg123-1.33.6.tar.bz2",
+      "member": "mpg123-1.33.6/doc/LICENSE",
+      "sha256": "cca79ea6fc0a7715e52450df2d86311f990e85067dd13f4d7f5a88d4fd23a07c"
+    },
+    {
+      "file": "gettext/COPYING",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/COPYING",
+      "sha256": "e79e9c8a0c85d735ff98185918ec94ed7d175efc377012787aebcf3b80f0d90b"
+    },
+    {
+      "file": "gettext/gettext-runtime/COPYING",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-runtime/COPYING",
+      "sha256": "7ef2cdfe58e0c0460657b6598b49af29d4e03c1e41cbaf0e1da1eb8ad74b95d0"
+    },
+    {
+      "file": "gettext/gettext-runtime/libasprintf/COPYING",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-runtime/libasprintf/COPYING",
+      "sha256": "03133addae5b99a6148c538300e6d97074453089be1423b741bd081f18e2b298"
+    },
+    {
+      "file": "gettext/gettext-tools/COPYING",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-tools/COPYING",
+      "sha256": "5d4cff30d5038f82a0edc79798456049b61e1752fdb7e9ab1f4bfb9fae3a7303"
+    },
+    {
+      "file": "gettext/libtextstyle/COPYING",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/libtextstyle/COPYING",
+      "sha256": "e79e9c8a0c85d735ff98185918ec94ed7d175efc377012787aebcf3b80f0d90b"
+    },
+    {
+      "file": "gettext/gettext-runtime/intl/COPYING.LIB",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-runtime/intl/COPYING.LIB",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "file": "gettext/gettext-runtime/libasprintf/COPYING.LIB",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-runtime/libasprintf/COPYING.LIB",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "file": "gettext/gettext-tools/tree-sitter-0.23.2/LICENSE",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-tools/tree-sitter-0.23.2/LICENSE",
+      "sha256": "5f9cf9fb6acb1972b35ae29119ce563bb60ec097656bc4b69b9bac2d04c7a147"
+    },
+    {
+      "file": "gettext/gettext-tools/tree-sitter-d-0.8.2/LICENSE",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-tools/tree-sitter-d-0.8.2/LICENSE",
+      "sha256": "ecf206b1a27e8e4ea07f1e1529cb111b4be5ce8420bd27b8269981d9c0c389f8"
+    },
+    {
+      "file": "gettext/gettext-tools/tree-sitter-go-0.23.4/LICENSE",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-tools/tree-sitter-go-0.23.4/LICENSE",
+      "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+    },
+    {
+      "file": "gettext/gettext-tools/tree-sitter-rust-0.23.2/LICENSE",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-tools/tree-sitter-rust-0.23.2/LICENSE",
+      "sha256": "31d5b6f4243d5c7c6e1c4ebbbb9f6407bd1457a08bcc4f706521710341acba36"
+    },
+    {
+      "file": "gettext/gettext-tools/tree-sitter-typescript-0.23.2/LICENSE",
+      "sourceArchive": "gettext-0.26.tar.xz",
+      "member": "gettext-0.26/gettext-tools/tree-sitter-typescript-0.23.2/LICENSE",
+      "sha256": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559"
+    },
+    {
+      "file": "gsm/COPYRIGHT",
+      "sourceArchive": "libgsm_1.0.13.tar.gz",
+      "member": "gsm-1.0-pl13/COPYRIGHT",
+      "sha256": "81c68a3374937ed9b5e4929c709e81a2c4b35b5d1f450ecf8c473e2daea46ff6"
+    },
+    {
+      "file": "iconv/COPYING.LIB",
+      "sourceArchive": "libiconv-1.17.tar.gz",
+      "member": "libiconv-1.17/COPYING.LIB",
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "file": "iconv/libcharset/COPYING.LIB",
+      "sourceArchive": "libiconv-1.17.tar.gz",
+      "member": "libiconv-1.17/libcharset/COPYING.LIB",
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "file": "iconv/COPYING",
+      "sourceArchive": "libiconv-1.17.tar.gz",
+      "member": "libiconv-1.17/COPYING",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "file": "lame/COPYING",
+      "sourceArchive": "lame-3.100.tar.gz",
+      "member": "lame-3.100/COPYING",
+      "sha256": "bfe4a52dc4645385f356a8e83cc54216a293e3b6f1cb4f79f5fc0277abf937fd"
+    },
+    {
+      "file": "lame/LICENSE",
+      "sourceArchive": "lame-3.100.tar.gz",
+      "member": "lame-3.100/LICENSE",
+      "sha256": "7a40cbd8818c57e5285e83c772a459a996d1662c824a879836b97b473c07cae4"
+    },
+    {
+      "file": "lame/debian/copyright",
+      "sourceArchive": "lame-3.100.tar.gz",
+      "member": "lame-3.100/debian/copyright",
+      "sha256": "1f27f9f698183275bd615c1140b7bf6e498750e9280597c6eb39790e54ae809b"
+    },
+    {
+      "file": "libxml2/Copyright",
+      "sourceArchive": "libxml2-2.15.3.tar.xz",
+      "member": "libxml2-2.15.3/Copyright",
+      "sha256": "5d4873884a890122a4b9b20ad56ac6f7da1d796a5bfcf04a427970ac96217626"
+    },
+    {
+      "file": "openjpeg/LICENSE",
+      "sourceArchive": "openjpeg-2.5.4.tar.gz",
+      "member": "openjpeg-2.5.4/LICENSE",
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+    },
+    {
+      "file": "openjpeg/thirdparty/astyle/LICENSE.md",
+      "sourceArchive": "openjpeg-2.5.4.tar.gz",
+      "member": "openjpeg-2.5.4/thirdparty/astyle/LICENSE.md",
+      "sha256": "2e8480e753b7a1d100c80920f4250b1bc9f93a18c6a5953c42b11445218cd0fb"
+    },
+    {
+      "file": "openjpeg/thirdparty/liblcms2/COPYING",
+      "sourceArchive": "openjpeg-2.5.4.tar.gz",
+      "member": "openjpeg-2.5.4/thirdparty/liblcms2/COPYING",
+      "sha256": "c725daac91a9259ce5e195683c0eeb797d345035c36ac5ba114c9fa80e11639a"
+    },
+    {
+      "file": "openjpeg/thirdparty/libpng/LICENSE",
+      "sourceArchive": "openjpeg-2.5.4.tar.gz",
+      "member": "openjpeg-2.5.4/thirdparty/libpng/LICENSE",
+      "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e"
+    },
+    {
+      "file": "zlib/LICENSE",
+      "sourceArchive": "zlib-1.3.2.tar.xz",
+      "member": "zlib-1.3.2/LICENSE",
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+    },
+    {
+      "file": "zlib/contrib/dotzlib/LICENSE_1_0.txt",
+      "sourceArchive": "zlib-1.3.2.tar.xz",
+      "member": "zlib-1.3.2/contrib/dotzlib/LICENSE_1_0.txt",
+      "sha256": "36266a8fd073568394cb81cdb2b124f7fdae2c64c1a7ed09db34b4d22efa2951"
+    },
+    {
+      "file": "zlib/contrib/minizip/LICENSE.Info-Zip",
+      "sourceArchive": "zlib-1.3.2.tar.xz",
+      "member": "zlib-1.3.2/contrib/minizip/LICENSE.Info-Zip",
+      "sha256": "fc686023047ce5ce3a18a9b8a777156f0e475929d3de06bac279f3c025d2b2ca"
+    },
+    {
+      "file": "d3d11/d3d11.h",
+      "sourceArchive": "d3d11.h",
+      "member": "d3d11.h",
+      "sha256": "7081da1c5bd126703f0d187f59a5a03464963285bef8cc9732e63cfa382b4374"
+    },
+    {
+      "file": "d3d11/d3d11_1.h",
+      "sourceArchive": "d3d11_1.h",
+      "member": "d3d11_1.h",
+      "sha256": "96eb5f5f75f002206d00c0a191d464d029c4d4175052bc36fac1b378ea65403d"
+    },
+    {
+      "file": "d3d11/d3d11_2.h",
+      "sourceArchive": "d3d11_2.h",
+      "member": "d3d11_2.h",
+      "sha256": "8fb822fe8c01a847851f25bceaf4a3106b3da51e4cc38eb7f35c6dbb25e324c7"
+    },
+    {
+      "file": "d3d11/d3d11_3.h",
+      "sourceArchive": "d3d11_3.h",
+      "member": "d3d11_3.h",
+      "sha256": "a02ce06264a437c6b823032e48c957b0ec09617a684161f99c87d3b64e4f90b8"
+    },
+    {
+      "file": "d3d11/d3d11_4.h",
+      "sourceArchive": "d3d11_4.h",
+      "member": "d3d11_4.h",
+      "sha256": "155ac8d7b8b03f417cd22cb918a2a128679bd626ac93765b0903a187e070cec3"
+    },
+    {
+      "file": "d3d11/dxgi1_2.h",
+      "sourceArchive": "dxgi1_2.h",
+      "member": "dxgi1_2.h",
+      "sha256": "2da68f9332da7a3a33fda1a2a76f378ce9fb0bbff038627db19cccf4fb20937f"
+    },
+    {
+      "file": "d3d11/dxgi1_3.h",
+      "sourceArchive": "dxgi1_3.h",
+      "member": "dxgi1_3.h",
+      "sha256": "f72123d319a4aa9e817a1d832dbfc3099fc831e2241c6d23ba7f71a4de9bef61"
+    },
+    {
+      "file": "d3d11/dxgi1_4.h",
+      "sourceArchive": "dxgi1_4.h",
+      "member": "dxgi1_4.h",
+      "sha256": "cae975f1bdc9178118f3f53f7450e65be1a4dbd55b509c3c7c6cc3d85ce974ee"
+    },
+    {
+      "file": "d3d11/dxgi1_5.h",
+      "sourceArchive": "dxgi1_5.h",
+      "member": "dxgi1_5.h",
+      "sha256": "87a05e82915e74aef4aa59d8cd8e7b7138fbcfc9524560843be4d04d79e9504d"
+    },
+    {
+      "file": "d3d11/dxgi1_6.h",
+      "sourceArchive": "dxgi1_6.h",
+      "member": "dxgi1_6.h",
+      "sha256": "dc281e86f5668ebab17a6c9004d346b39106254f9d8001ce7f21fdf955295abd"
+    },
+    {
+      "file": "d3d11/dxgitype.h",
+      "sourceArchive": "dxgitype.h",
+      "member": "dxgitype.h",
+      "sha256": "dc69a0690da9a11dbe09c20796434e12d9b22d57f684b4379001ced8b06a95d4"
+    },
+    {
+      "file": "d3d11/dxgicommon.h",
+      "sourceArchive": "dxgicommon.h",
+      "member": "dxgicommon.h",
+      "sha256": "051251d8e0a62434fe00fdb2dc32b6809927ec2aa3001ba0b65d5fc8ff64d254"
+    },
+    {
+      "file": "d3d11/dxgidebug.h",
+      "sourceArchive": "dxgidebug.h",
+      "member": "dxgidebug.h",
+      "sha256": "4fd1b4e618a43fad4a5d7eccd5c1417f7d446a42da263b26ff3a72feb2320aa0"
+    },
+    {
+      "file": "d3d11/dxgiformat.h",
+      "sourceArchive": "dxgiformat.h",
+      "member": "dxgiformat.h",
+      "sha256": "69958f34f46d3d05572deaf840b187fb0987ad6f4308321723903111bf957eb5"
+    },
+    {
+      "file": "d3d11/dxgi.h",
+      "sourceArchive": "dxgi.h",
+      "member": "dxgi.h",
+      "sha256": "b131631e9c8566a7a633687c8a9cba16d3c296cebb17dabc4b213d81b518cede"
+    },
+    {
+      "file": "gcrypt/COPYING",
+      "sourceArchive": "libgcrypt-1.12.2.tar.bz2",
+      "member": "libgcrypt-1.12.2/COPYING",
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    {
+      "file": "gcrypt/COPYING.LIB",
+      "sourceArchive": "libgcrypt-1.12.2.tar.bz2",
+      "member": "libgcrypt-1.12.2/COPYING.LIB",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "file": "gcrypt/LICENSES",
+      "sourceArchive": "libgcrypt-1.12.2.tar.bz2",
+      "member": "libgcrypt-1.12.2/LICENSES",
+      "sha256": "289f9561592dbcee8f1f9a1aca26df3cb0dbf3a989dbdd08effac19a8192c834"
+    },
+    {
+      "file": "gpg-error/COPYING",
+      "sourceArchive": "libgpg-error-1.61.tar.bz2",
+      "member": "libgpg-error-1.61/COPYING",
+      "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c"
+    },
+    {
+      "file": "gpg-error/COPYING.LIB",
+      "sourceArchive": "libgpg-error-1.61.tar.bz2",
+      "member": "libgpg-error-1.61/COPYING.LIB",
+      "sha256": "a9bdde5616ecdd1e980b44f360600ee8783b1f99b8cc83a2beb163a0a390e861"
+    }
+  ]
+}

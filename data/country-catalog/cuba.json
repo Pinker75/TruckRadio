@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "cuba",
+  "regions": [
+    {
+      "id": "ets2:region:cuba",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:a3b7890e-f656-5bc0-b1b6-56ba3d1777f6",
+      "operation": "add",
+      "name": "CMKC Radio Revolución",
+      "regionId": "ets2:region:cuba",
+      "regionName": "Куба",
+      "url": "https://icecast.teveo.cu/C9vVPN7h"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:daeeece1-3e9d-5e4d-9bb3-58443cac001d",
+      "name": "Nueva Gerona",
+      "operation": "add",
+      "gameName": "n_gerona",
+      "regionId": "ets2:region:cuba",
+      "x": -411788.66015625,
+      "z": -163483.59765625,
+      "population": 45555,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:a3b7890e-f656-5bc0-b1b6-56ba3d1777f6"
+      ]
+    },
+    {
+      "id": "city:a686e507-1f40-575a-b235-51cb695c147e",
+      "name": "Santiago de Cuba",
+      "operation": "add",
+      "gameName": "santiago_c",
+      "regionId": "ets2:region:cuba",
+      "x": -412513.65625,
+      "z": -120758.0703125,
+      "population": 431448,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:a3b7890e-f656-5bc0-b1b6-56ba3d1777f6"
+      ]
+    }
+  ]
+}

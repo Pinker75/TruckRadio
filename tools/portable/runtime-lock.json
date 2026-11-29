@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "runtime": "10.0.15",
+  "packages": [
+    {
+      "file": "microsoft.netcore.app.runtime.win-x64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.win-x64/10.0.15/microsoft.netcore.app.runtime.win-x64.10.0.15.nupkg",
+      "bytes": 39989758,
+      "sha256": "7423f58917342b9e4bf276fb164d5726d2c90fe2fe989c552b9e39056256a035"
+    },
+    {
+      "file": "microsoft.windowsdesktop.app.runtime.win-x64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windowsdesktop.app.runtime.win-x64/10.0.15/microsoft.windowsdesktop.app.runtime.win-x64.10.0.15.nupkg",
+      "bytes": 39196103,
+      "sha256": "a036c174bac57a716e21dedccf96459804e4d8d8c31a08e3a8de649bf7684497"
+    },
+    {
+      "file": "microsoft.aspnetcore.app.runtime.win-x64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.win-x64/10.0.15/microsoft.aspnetcore.app.runtime.win-x64.10.0.15.nupkg",
+      "bytes": 12795364,
+      "sha256": "d2a18c23269c91106c7d87695600f7fc25d56672dcdb9c59ed947f8f71611a72"
+    },
+    {
+      "file": "microsoft.net.illink.tasks.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.net.illink.tasks/10.0.15/microsoft.net.illink.tasks.10.0.15.nupkg",
+      "bytes": 1533411,
+      "sha256": "214a4264933e9143fc1c39ba31e37640d03b6b71b4ec834c21d2bc07987f2ed9"
+    },
+    {
+      "file": "microsoft.netcore.app.host.win-x64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.host.win-x64/10.0.15/microsoft.netcore.app.host.win-x64.10.0.15.nupkg",
+      "bytes": 5800874,
+      "sha256": "41d6989224d9e273880072041c0fa7a2d8c92f1cf11e989e8967d3d589a066ad"
+    }
+  ]
+}

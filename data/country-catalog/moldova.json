@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "moldova",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:133d8be7-8ac1-5178-8cdf-0880be54c59a",
+      "gameName": "giurgiulesti",
+      "regionId": "ets2:region:moldova",
+      "x": 70050.16,
+      "z": 23286.54,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1936,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:15fe1a79-b59d-52e5-81fc-0d90544fc1bf",
+      "gameName": "chisinau",
+      "regionId": "ets2:region:moldova_chisinau",
+      "x": 70134.7,
+      "z": 16235.3,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 567038,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:1ca1b51e-acb1-5fc5-b214-e1524dcbd73d",
+      "gameName": "balt",
+      "regionId": "ets2:region:moldova",
+      "x": 65974.94,
+      "z": 12548.63,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 90954,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:58474de0-c441-5573-8eac-2568622f2fa2",
+      "gameName": "ribnita",
+      "regionId": "ets2:region:moldova",
+      "x": 70193.56,
+      "z": 11954.1,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 41157,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:7949f40e-39c3-5c58-ae2c-0458e832d4c4",
+      "gameName": "chisina",
+      "regionId": "ets2:region:moldova",
+      "x": 70370.05,
+      "z": 16015.29,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 567038,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:88da449f-76ad-5807-bea5-4e69fd7bfaf4",
+      "gameName": "chisinau",
+      "regionId": "ets2:region:moldova",
+      "x": 70134.7,
+      "z": 16235.3,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 567038,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:da939646-e8b0-5df5-bc6d-c8880f12666b",
+      "gameName": "tiraspol",
+      "regionId": "ets2:region:moldova",
+      "x": 73208.3,
+      "z": 17308.2,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 124957,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:daa1a7c0-e262-5025-81f4-30fba1283c02",
+      "gameName": "balti",
+      "regionId": "ets2:region:moldova",
+      "x": 66036.4,
+      "z": 12143.2,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 90954,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

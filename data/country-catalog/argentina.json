@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "argentina",
+  "regions": [
+    {
+      "id": "ets2:region:argentina",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:2c0ef9c9-da0a-5ea0-a409-360ef9802a96",
+      "operation": "add",
+      "name": "LU20 Radio Chubut",
+      "regionId": "ets2:region:argentina",
+      "regionName": "Аргентина",
+      "url": "https://streaming1.locucionar.com/proxy/radiochubut?mp=/stream"
+    },
+    {
+      "id": "station:ee90796c-159c-5984-a5a5-f86f4cc38cea",
+      "operation": "add",
+      "name": "FM El Chubut 90.1",
+      "regionId": "ets2:region:argentina",
+      "regionName": "Аргентина",
+      "url": "https://radios.streamingdha.com.ar:9382/;"
+    },
+    {
+      "id": "station:d192f8f8-ab34-5944-867a-693fb6fd5f90",
+      "operation": "add",
+      "name": "Radio Trelew Noticias 96.9",
+      "regionId": "ets2:region:argentina",
+      "regionName": "Аргентина",
+      "url": "https://radios.lu17.com:8400/rtn"
+    },
+    {
+      "id": "station:dbe2dbf7-1cab-5e89-9129-756768efac52",
+      "operation": "add",
+      "name": "Aspen 102.3",
+      "regionId": "ets2:region:argentina",
+      "regionName": "Аргентина",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3"
+    },
+    {
+      "id": "station:bbb05b5a-cfac-5072-80c4-2ca892cee1fe",
+      "operation": "add",
+      "name": "Cosquín Rock Radio",
+      "regionId": "ets2:region:argentina",
+      "regionName": "Аргентина",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:c28574eb-0223-5716-b50d-cd0bee269245",
+      "name": "Puerto Madryn",
+      "operation": "add",
+      "gameName": "pto_madryn",
+      "regionId": "ets2:region:argentina",
+      "x": -843731.78125,
+      "z": 99509.44140625,
+      "population": 97625,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2c0ef9c9-da0a-5ea0-a409-360ef9802a96",
+        "station:dbe2dbf7-1cab-5e89-9129-756768efac52",
+        "station:bbb05b5a-cfac-5072-80c4-2ca892cee1fe"
+      ]
+    },
+    {
+      "id": "city:0f4e9624-fd05-54c0-a359-7648c322d671",
+      "name": "Rawson",
+      "operation": "add",
+      "gameName": "rawson",
+      "regionId": "ets2:region:argentina",
+      "x": -854093.60546875,
+      "z": 102062.87890625,
+      "population": 27157,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2c0ef9c9-da0a-5ea0-a409-360ef9802a96",
+        "station:dbe2dbf7-1cab-5e89-9129-756768efac52",
+        "station:bbb05b5a-cfac-5072-80c4-2ca892cee1fe"
+      ]
+    },
+    {
+      "id": "city:ffc090c5-2bf5-571e-828a-07ecba09cde3",
+      "name": "Trelew",
+      "operation": "add",
+      "gameName": "trelew",
+      "regionId": "ets2:region:argentina",
+      "x": -855285.29296875,
+      "z": 98174.62890625,
+      "population": 104657,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2c0ef9c9-da0a-5ea0-a409-360ef9802a96",
+        "station:ee90796c-159c-5984-a5a5-f86f4cc38cea",
+        "station:d192f8f8-ab34-5944-867a-693fb6fd5f90",
+        "station:dbe2dbf7-1cab-5e89-9129-756768efac52",
+        "station:bbb05b5a-cfac-5072-80c4-2ca892cee1fe"
+      ]
+    }
+  ]
+}

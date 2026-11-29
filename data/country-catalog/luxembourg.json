@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "luxembourg",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:9d97c24c-5f4b-554e-bdac-2981272356b4",
+      "gameName": "luxembourg",
+      "regionId": "ets2:region:luxembourg",
+      "x": -16345.31,
+      "z": 3665.301,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 137696,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

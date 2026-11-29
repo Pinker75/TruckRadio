@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "uganda",
+  "regions": [
+    {
+      "id": "ets2:region:uganda",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:e49e7f83-3bbf-5752-9c61-c1514d0a1fd9",
+      "operation": "add",
+      "name": "107.9 Pearl Fm",
+      "regionId": "ets2:region:uganda",
+      "regionName": "Уганда",
+      "url": "https://dc4.serverse.com/proxy/pearlfm/stream"
+    },
+    {
+      "id": "station:daf8e60e-019e-5e92-b300-9ec62d475888",
+      "operation": "add",
+      "name": "BUDDU FM",
+      "regionId": "ets2:region:uganda",
+      "regionName": "Уганда",
+      "url": "https://dc4.serverse.com/proxy/ccmxrgub/stream"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:41c27927-c33f-5234-b193-ec5b0cecb17b",
+      "name": "Gulu",
+      "operation": "add",
+      "gameName": "gulu",
+      "regionId": "ets2:region:uganda",
+      "x": 150789.703125,
+      "z": 287041.3125,
+      "population": 233271,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e49e7f83-3bbf-5752-9c61-c1514d0a1fd9",
+        "station:daf8e60e-019e-5e92-b300-9ec62d475888"
+      ]
+    },
+    {
+      "id": "city:d4c3d68f-9c43-588b-ac23-f9d21a34280c",
+      "name": "Kampala",
+      "operation": "add",
+      "gameName": "kampala",
+      "regionId": "ets2:region:uganda",
+      "x": 159153.80859375,
+      "z": 304819.25390625,
+      "population": 1509750,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e49e7f83-3bbf-5752-9c61-c1514d0a1fd9",
+        "station:daf8e60e-019e-5e92-b300-9ec62d475888"
+      ]
+    },
+    {
+      "id": "city:e519ba6d-2f6a-546d-ae6c-94d5813ab495",
+      "name": "Masaka",
+      "operation": "add",
+      "gameName": "masaka",
+      "regionId": "ets2:region:uganda",
+      "x": 151017.83984375,
+      "z": 308480.96484375,
+      "population": 294166,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e49e7f83-3bbf-5752-9c61-c1514d0a1fd9",
+        "station:daf8e60e-019e-5e92-b300-9ec62d475888"
+      ]
+    }
+  ]
+}

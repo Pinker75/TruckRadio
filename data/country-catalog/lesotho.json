@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "lesotho",
+  "regions": [
+    {
+      "id": "ets2:region:lesotho",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:add87d87-3e47-5b45-bb6b-8fc1d74cad06",
+      "operation": "add",
+      "name": "Radio Maria Lesotho",
+      "regionId": "ets2:region:lesotho",
+      "regionName": "Лесото",
+      "url": "https://dreamsiteradiocp5.com/proxy/rmlesotho?mp=/stream"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:f00493f2-5746-5c41-af3d-28bedb637b7f",
+      "name": "Maseru",
+      "operation": "add",
+      "gameName": "maseru",
+      "regionId": "ets2:region:lesotho",
+      "x": 112449.703125,
+      "z": 570957.75390625,
+      "population": 356420,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:add87d87-3e47-5b45-bb6b-8fc1d74cad06"
+      ]
+    }
+  ]
+}

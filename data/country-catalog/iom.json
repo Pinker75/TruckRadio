@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "iom",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:1ab06e77-b804-5f8a-af07-849b6930590f",
+      "gameName": "ramsey",
+      "regionId": "ets2:region:iom",
+      "x": -53660.9,
+      "z": -36755.5,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 8288,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:b85dab3c-346c-5174-beb5-b1f67da8c347",
+      "gameName": "douglas",
+      "regionId": "ets2:region:iom",
+      "x": -54292.5,
+      "z": -35572.3,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 26677,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

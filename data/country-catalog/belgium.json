@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "belgium",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:1138580d-07e4-5568-9076-302ac50048f7",
+      "gameName": "antwerp",
+      "regionId": "ets2:region:belgium-nl",
+      "x": -21700.68,
+      "z": -5680.766,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 562002,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:249b1378-2be8-53de-8828-245170cd0960",
+      "gameName": "liege",
+      "regionId": "ets2:region:belgium-fr",
+      "x": -17144.41,
+      "z": -844.0664,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 197323,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:4cc4811f-577a-50c9-a8c9-52dbbb5000aa",
+      "gameName": "fays_veneurs",
+      "regionId": "ets2:region:belgium-fr",
+      "x": -20063.18,
+      "z": 2115.648,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 593,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:518db19f-4691-512b-8e5d-476928257094",
+      "gameName": "brugge",
+      "regionId": "ets2:region:belgium-nl",
+      "x": -26592.49,
+      "z": -5502.55,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 120283,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:56a9301b-d3e4-5f97-905b-a33ab0bdfc2e",
+      "gameName": "gouvy",
+      "regionId": "ets2:region:belgium-fr",
+      "x": -17143.51,
+      "z": 714.6016,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1229,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:67fa6da2-88ed-5e12-830c-ab9fe72e0621",
+      "gameName": "brussel",
+      "regionId": "ets2:region:belgium-fr",
+      "x": -22100.25,
+      "z": -2415.148,
+      "relativeWhitenoise": 0.9,
+      "operation": "update",
+      "population": 198314,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:dada21b5-d0dc-5cc5-92f6-27bcc6bb0764",
+      "gameName": "brussel",
+      "regionId": "ets2:region:belgium-nl",
+      "x": -22100.25,
+      "z": -2415.148,
+      "relativeWhitenoise": 0.9,
+      "operation": "update",
+      "population": 198314,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

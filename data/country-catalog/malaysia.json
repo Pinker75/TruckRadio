@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "malaysia",
+  "regions": [
+    {
+      "id": "ets2:region:malaysia",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:0b545593-27e1-5c24-ad35-5fd1a13bd914",
+      "operation": "add",
+      "name": "RTM Nasional FM",
+      "regionId": "ets2:region:malaysia",
+      "regionName": "Малайзия",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FMAAC"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:a9674df7-9497-5029-aa07-3fcf5f10d1df",
+      "name": "Alor Gajah",
+      "operation": "add",
+      "gameName": "alorgajah",
+      "regionId": "ets2:region:malaysia",
+      "x": 544436.2578125,
+      "z": -53691.59765625,
+      "population": 17688,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:7f968046-e9ed-5fc5-8872-bf6efe9109cf",
+      "name": "Alor Setar",
+      "operation": "add",
+      "gameName": "alorsetar",
+      "regionId": "ets2:region:malaysia",
+      "x": 512961.859375,
+      "z": -51428.703125,
+      "population": 254800,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:2faf9bdf-da5c-56b6-b249-a4e8a3dbbe7e",
+      "name": "Ayer Keroh",
+      "operation": "add",
+      "gameName": "ayerkeroh",
+      "regionId": "ets2:region:malaysia",
+      "x": 545658.85546875,
+      "z": -53949.97265625,
+      "population": 27746,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:e97a3ebd-df66-5fa1-afa3-7292703f06d5",
+      "name": "Batu Pahat",
+      "operation": "add",
+      "gameName": "batupahat",
+      "regionId": "ets2:region:malaysia",
+      "x": 550350.36328125,
+      "z": -57502.37890625,
+      "population": 152200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:21838af9-2e6b-5879-8679-1f4a34642604",
+      "name": "Butterworth",
+      "operation": "add",
+      "gameName": "butterworth",
+      "regionId": "ets2:region:malaysia",
+      "x": 517788.921875,
+      "z": -49620.65234375,
+      "population": 123900,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:697f7a62-92f3-5a3d-abb7-3127ff173f73",
+      "name": "George Town",
+      "operation": "add",
+      "gameName": "georgemy",
+      "regionId": "ets2:region:malaysia",
+      "x": 517616.4375,
+      "z": -49136.203125,
+      "population": 198300,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:0f6bf064-810c-552b-a042-0a82978301fd",
+      "name": "Ipoh",
+      "operation": "add",
+      "gameName": "ipoh",
+      "regionId": "ets2:region:malaysia",
+      "x": 525554.47265625,
+      "z": -52086.35546875,
+      "population": 665600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:5ba58495-ea9e-5ab1-a259-f83073b43d45",
+      "name": "Jitra",
+      "operation": "add",
+      "gameName": "jitra",
+      "regionId": "ets2:region:malaysia",
+      "x": 512216.0859375,
+      "z": -52227.0625,
+      "population": 75900,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:1b4756db-248c-54d4-be09-97b2a74914ef",
+      "name": "Johor Bahru",
+      "operation": "add",
+      "gameName": "johorbahru",
+      "regionId": "ets2:region:malaysia",
+      "x": 555311.95703125,
+      "z": -62729.015625,
+      "population": 809900,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:7736a6b5-a511-55ae-9f67-640c80a6c4d2",
+      "name": "Kangar",
+      "operation": "add",
+      "gameName": "kangar",
+      "regionId": "ets2:region:malaysia",
+      "x": 510165.71875,
+      "z": -51241.4765625,
+      "population": 95200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:441214a5-8140-577b-9964-90f6d38c6526",
+      "name": "Klang",
+      "operation": "add",
+      "gameName": "klang",
+      "regionId": "ets2:region:malaysia",
+      "x": 537500.5546875,
+      "z": -49784.99609375,
+      "population": 826400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:3877e6c0-44a1-5ff4-a0e0-a7562571f52b",
+      "name": "Kluang",
+      "operation": "add",
+      "gameName": "kluang",
+      "regionId": "ets2:region:malaysia",
+      "x": 550067.1875,
+      "z": -60961.3359375,
+      "population": 159600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:2d86f7e4-f872-545c-8ad7-6d4a33bac9e8",
+      "name": "Kuah",
+      "operation": "add",
+      "gameName": "kuah",
+      "regionId": "ets2:region:malaysia",
+      "x": 509854.9296875,
+      "z": -47086.828125,
+      "population": 77700,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:872aaebf-ae4b-570c-9a90-9e2ddb4079fc",
+      "name": "Kuala Kangsar",
+      "operation": "add",
+      "gameName": "kualakangsar",
+      "regionId": "ets2:region:malaysia",
+      "x": 523827.22265625,
+      "z": -51504.92578125,
+      "population": 32468,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:ea3d3c4d-0a48-5773-88e3-a11c642968f6",
+      "name": "Kuala Lumpur",
+      "operation": "add",
+      "gameName": "kualalumpur",
+      "regionId": "ets2:region:malaysia",
+      "x": 537421.37109375,
+      "z": -52332.24609375,
+      "population": 1982112,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:1f0f811b-c4d5-5293-90a3-bf26e82db8ec",
+      "name": "Kuala Pilah",
+      "operation": "add",
+      "gameName": "kualapilah",
+      "regionId": "ets2:region:malaysia",
+      "x": 541918.265625,
+      "z": -54995.859375,
+      "population": 18105,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:bd8bddd4-64bb-5fa0-9052-cccb78e25579",
+      "name": "Kuantan",
+      "operation": "add",
+      "gameName": "kuantan",
+      "regionId": "ets2:region:malaysia",
+      "x": 536986.1640625,
+      "z": -65600.16796875,
+      "population": 384300,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:f3d8e49c-2e40-51dc-9e9d-8dc8db6e4c84",
+      "name": "Kulai",
+      "operation": "add",
+      "gameName": "kulai",
+      "regionId": "ets2:region:malaysia",
+      "x": 553497.46875,
+      "z": -62277.84375,
+      "population": 136400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:d7a9ea49-2114-5274-9a97-1fac643d3048",
+      "name": "Lundu",
+      "operation": "add",
+      "gameName": "lundu",
+      "regionId": "ets2:region:malaysia",
+      "x": 568463.3046875,
+      "z": -108139.0703125,
+      "population": 1987,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:de0b4af3-e2ab-5c75-91f7-d6b99a461eef",
+      "name": "Melaka",
+      "operation": "add",
+      "gameName": "melaka",
+      "regionId": "ets2:region:malaysia",
+      "x": 545884.7890625,
+      "z": -53506.5703125,
+      "population": 181400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:3d3fa394-67bf-51cc-9282-122f31da7ba2",
+      "name": "Muar",
+      "operation": "add",
+      "gameName": "muar",
+      "regionId": "ets2:region:malaysia",
+      "x": 547846.0390625,
+      "z": -55531.91796875,
+      "population": 121100,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:b752ea1e-101d-51d4-a5a3-15f00c34c6ff",
+      "name": "Parit Raja",
+      "operation": "add",
+      "gameName": "paritraja",
+      "regionId": "ets2:region:malaysia",
+      "x": 550685.7578125,
+      "z": -58808.84765625,
+      "population": 16953,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:b711b944-7ee4-5073-afe4-d1343c859c86",
+      "name": "Pekan",
+      "operation": "add",
+      "gameName": "pekan",
+      "regionId": "ets2:region:malaysia",
+      "x": 539449.76953125,
+      "z": -65222,
+      "population": 27667,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:64319248-9fd9-595e-ba30-6be3031ad0cf",
+      "name": "Pontian Kecil",
+      "operation": "add",
+      "gameName": "pontian",
+      "regionId": "ets2:region:malaysia",
+      "x": 554176.91796875,
+      "z": -59920.234375,
+      "population": 40675,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:279f7718-5e9a-551b-9829-6a55616560fd",
+      "name": "Port Dickson",
+      "operation": "add",
+      "gameName": "portdickson",
+      "regionId": "ets2:region:malaysia",
+      "x": 542453.2578125,
+      "z": -51381.53515625,
+      "population": 78300,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:52a34d83-81e1-5714-a433-fae442e95e50",
+      "name": "Putrajaya",
+      "operation": "add",
+      "gameName": "putrajaya",
+      "regionId": "ets2:region:malaysia",
+      "x": 538991.99609375,
+      "z": -51571.34375,
+      "population": 109202,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:6ee5e663-f57d-5494-a187-dcab2acd2337",
+      "name": "Rawang",
+      "operation": "add",
+      "gameName": "rawang",
+      "regionId": "ets2:region:malaysia",
+      "x": 535866.11328125,
+      "z": -52083.2265625,
+      "population": 98600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:e8dbc7b5-9bda-558f-868b-2dfd98a41edb",
+      "name": "Sematan",
+      "operation": "add",
+      "gameName": "sematan",
+      "regionId": "ets2:region:malaysia",
+      "x": 567321.75390625,
+      "z": -107785.421875,
+      "population": 1203,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:61efa609-7404-538e-b074-b232acdc1db7",
+      "name": "Seremban",
+      "operation": "add",
+      "gameName": "seremban",
+      "regionId": "ets2:region:malaysia",
+      "x": 541227.8828125,
+      "z": -52941.2578125,
+      "population": 374400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:2e75368f-c041-59ea-9ae5-d9df0b912f09",
+      "name": "Sungai Petani",
+      "operation": "add",
+      "gameName": "sungaipetani",
+      "regionId": "ets2:region:malaysia",
+      "x": 516503.4765625,
+      "z": -50870.58203125,
+      "population": 195100,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:f8ff7441-0600-5349-aa86-e21cd320e02d",
+      "name": "Taiping",
+      "operation": "add",
+      "gameName": "taiping",
+      "regionId": "ets2:region:malaysia",
+      "x": 522774.41015625,
+      "z": -50379.66796875,
+      "population": 245200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:b70251c2-98aa-5a55-983a-1ebf54d4fd9e",
+      "name": "Tampin",
+      "operation": "add",
+      "gameName": "tampin",
+      "regionId": "ets2:region:malaysia",
+      "x": 543662.54296875,
+      "z": -54215.34765625,
+      "population": 22329,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:5751465d-9e83-536d-b81b-a5ab0e9d90fe",
+      "name": "Tangkak",
+      "operation": "add",
+      "gameName": "tangkak",
+      "regionId": "ets2:region:malaysia",
+      "x": 545972.0625,
+      "z": -55813.6484375,
+      "population": 26925,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:7f6a9772-24fe-5cab-a750-24ded4a87d1f",
+      "name": "Kukup",
+      "operation": "add",
+      "gameName": "kukup",
+      "regionId": "ets2:region:malaysia",
+      "x": 555763.94140625,
+      "z": -59938.765625,
+      "population": 1400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:49afa497-93ea-5204-ab8c-19114a901e25",
+      "name": "Rembau",
+      "operation": "add",
+      "gameName": "rembau",
+      "regionId": "ets2:region:malaysia",
+      "x": 542717.14453125,
+      "z": -53790.58984375,
+      "population": 5129,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:da6a9558-d8e8-5c9c-92d4-5e4d5dcf0dc5",
+      "name": "Linggi",
+      "operation": "add",
+      "gameName": "linggi",
+      "regionId": "ets2:region:malaysia",
+      "x": 543110.578125,
+      "z": -52641.8203125,
+      "population": 1322,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:5ed8d7b7-f6e2-586f-937c-babd264078fa",
+      "name": "Pendang",
+      "operation": "add",
+      "gameName": "pendang",
+      "regionId": "ets2:region:malaysia",
+      "x": 514210.8671875,
+      "z": -52107.76953125,
+      "population": 17211,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:09b15386-16cb-5c37-9225-957451fc5588",
+      "name": "Yan",
+      "operation": "add",
+      "gameName": "yan",
+      "regionId": "ets2:region:malaysia",
+      "x": 514792.8203125,
+      "z": -50773.93359375,
+      "population": 15457,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:0949434b-9122-56e4-88df-190ac7afc005",
+      "name": "Jasin",
+      "operation": "add",
+      "gameName": "jasin",
+      "regionId": "ets2:region:malaysia",
+      "x": 545272.75,
+      "z": -55034.12109375,
+      "population": 18564,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:906401df-be4f-5c32-9aba-b15be1bdf295",
+      "name": "Kuala Rompin",
+      "operation": "add",
+      "gameName": "kualarompin",
+      "regionId": "ets2:region:malaysia",
+      "x": 544349.54296875,
+      "z": -63758.4296875,
+      "population": 98065,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    },
+    {
+      "id": "city:0af9059d-8368-571d-85de-0505633ebaad",
+      "name": "Mersing",
+      "operation": "add",
+      "gameName": "mersing",
+      "regionId": "ets2:region:malaysia",
+      "x": 548676.12890625,
+      "z": -65529.91796875,
+      "population": 78195,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0b545593-27e1-5c24-ad35-5fd1a13bd914"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "path": "libvlc.dll",
+    "sha256": "c0b1bedbc8e11267b39111733920a6af73d08791e333e4f8902eaffe4daf6db9",
+    "bytes": 192448,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later"
+  },
+  {
+    "path": "libvlccore.dll",
+    "sha256": "c089f281affe1e85c61edd5996c2b496191f82fa5cdc7ef709b0c09bf754cdbe",
+    "bytes": 3019712,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later"
+  },
+  {
+    "path": "plugins/access/libimem_plugin.dll",
+    "sha256": "aab9aaf551e5fd91766abd17fad948b20756db1d8bb99fcaa37bc2234b0b6fe0",
+    "bytes": 41920,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/access/imem-access.c",
+        "sha256": "17b34fb6ce775e441d029f83658e0f7abb1b98cd38e557521330d831be864635",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/demux/libes_plugin.dll",
+    "sha256": "cc66f7049ce954b13a9a99bbdd304f6360c7e9d124242a6cb689affc74eba5a4",
+    "bytes": 73664,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/demux/mpeg/es.c",
+        "sha256": "8f280eda1e4fa06881f0df6f0c1582a83ac6e7a6dc5f493d72537823503427b7",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/demux/libmp4_plugin.dll",
+    "sha256": "33f66fed655d7ddf12141fad4c49f978bb1c947bda859f5954453187fad53e2a",
+    "bytes": 331200,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/demux/mp4/mp4.c",
+        "sha256": "e9df988be9e2a1b59ee7298c1b97bf97e432a217ee1768d917cedd6619cd9335",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/demux/libts_plugin.dll",
+    "sha256": "4f4d41d69431e63474ed80f3a4d5d31ff168467444629b2a2a17bda572d3710e",
+    "bytes": 625600,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/demux/mpeg/ts.c",
+        "sha256": "5c16ba85f9f6c1f50604e45c209d1d5dec503c8c95fe6e7c2036e95555fbb519",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/codec/libavcodec_plugin.dll",
+    "sha256": "f8af2239f1a1fa99e2b808af852e87a72447c51134a96bfe4ef538629702744e",
+    "bytes": 18907072,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/codec/avcodec/avcodec.c",
+        "sha256": "19a14a7e8ac3fe39c0d5d6825c6b73a77d9b32a7a31c8cd5f0083a368c602593",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/codec/libmpg123_plugin.dll",
+    "sha256": "339370c848df5883a58b14294146dbd70646893d76d4db819a4983efd4a12a01",
+    "bytes": 373184,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/codec/mpg123.c",
+        "sha256": "70b6406438b2eda364b0efd13cc4fb693449ba7cec24e7f80c952df39c3efb16",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/packetizer/libpacketizer_mpeg4audio_plugin.dll",
+    "sha256": "198c3eb393b6377c481855047f5599eb6db5248f679121cfbe753d9a9f735a55",
+    "bytes": 71616,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/packetizer/mpeg4audio.c",
+        "sha256": "bf8da11950c23dbe272b811b789a5054ef5ec9973686ce0c14fd9e7f1f864d03",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/packetizer/libpacketizer_mpegaudio_plugin.dll",
+    "sha256": "780f243d32cad7ba5ab7b975b529ae7afe6c9f68edbcae912f583373d28431ff",
+    "bytes": 49088,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/packetizer/mpegaudio.c",
+        "sha256": "460d262dd37d6b36677aaf5ebe2c066d7e9599e0170e5844706cf7b3b7dcff8b",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/audio_output/libamem_plugin.dll",
+    "sha256": "fe78b17bf47230cdfca5e957645f1c1622a372ebe66916d2056d2a05f2a8cc37",
+    "bytes": 44480,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/audio_output/amem.c",
+        "sha256": "89ce7d6fdc33f78a0f631a2024110e5af9152de3b06ee24354e509e5bbfbead2",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/audio_filter/libaudio_format_plugin.dll",
+    "sha256": "99a7d96950c8010d644997a2cb8f97081e43ac7471445ebbdf177f7d876437ce",
+    "bytes": 67008,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/audio_filter/converter/format.c",
+        "sha256": "3e31f854a175a50fb6b758dd3b464cdecce2ca88eeb62fe4e5a1e71975e8f9ed",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/audio_filter/libugly_resampler_plugin.dll",
+    "sha256": "d4ef539c13027e41803d1113c75dffba997fcf54e8b9d681bebb5bd662fd9238",
+    "bytes": 41920,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/audio_filter/resampler/ugly.c",
+        "sha256": "f1093126e073e40d7dabda1420e015fdbb8ffe9d60986292a461ea57f8b0d325",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/stream_filter/libprefetch_plugin.dll",
+    "sha256": "fc3295355a649e77b5a638c6d0e5f8f4406a1fab725a007567d2b7c07d9fadde",
+    "bytes": 47040,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/stream_filter/prefetch.c",
+        "sha256": "5563b01f1c2269112dd8ba5025ca021f195e3c2705a5fed7b5e49699ab3d62b0",
+        "lgplHeader": true
+      }
+    ]
+  },
+  {
+    "path": "plugins/stream_filter/libskiptags_plugin.dll",
+    "sha256": "e912f1faf2db86459448cebd9f0670eca628384a88e4c02e916d5349bd19052c",
+    "bytes": 42944,
+    "package": "VideoLAN.LibVLC.Windows 3.0.24",
+    "declaredLicense": "LGPL-2.1-or-later",
+    "binaryLicense": "Licensed under the terms of the GNU Lesser General Public License, version 2.1 or later.",
+    "sourceEvidence": [
+      {
+        "url": "https://raw.githubusercontent.com/videolan/vlc/3.0.24/modules/stream_filter/skiptags.c",
+        "sha256": "7c37f1296489b6c976afe299bf0512a826e5e153d25990d7308f0057ea71a98e",
+        "lgplHeader": true
+      }
+    ]
+  }
+]

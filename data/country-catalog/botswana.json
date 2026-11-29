@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "botswana",
+  "regions": [
+    {
+      "id": "ets2:region:botswana",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:acf5988c-abb8-5c9d-ad55-8dcec899752f",
+      "operation": "add",
+      "name": "Duma FM",
+      "regionId": "ets2:region:botswana",
+      "regionName": "Ботсвана",
+      "url": "http://s3.voscast.com:10076/stream"
+    },
+    {
+      "id": "station:63176ec3-2e96-5d60-bbb4-25c79badd901",
+      "operation": "add",
+      "name": "Yarona FM",
+      "regionId": "ets2:region:botswana",
+      "regionName": "Ботсвана",
+      "url": "https://iceant.antfarm.co.za/yarona"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:da229458-3ab7-57c7-aac3-9725cc0d507e",
+      "name": "Charles Hill",
+      "operation": "add",
+      "gameName": "charleshill",
+      "regionId": "ets2:region:botswana",
+      "x": 52894.45703125,
+      "z": 507117.890625,
+      "population": 5164,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:97156784-f837-5bf6-835a-c4232e37e43b",
+      "name": "Francistown",
+      "operation": "add",
+      "gameName": "francistown",
+      "regionId": "ets2:region:botswana",
+      "x": 114105.08984375,
+      "z": 493740.7578125,
+      "population": 103417,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:264ff354-96ec-5868-a354-bed3e0440f97",
+      "name": "Gaborone",
+      "operation": "add",
+      "gameName": "gaborone",
+      "regionId": "ets2:region:botswana",
+      "x": 97819.265625,
+      "z": 528103.5078125,
+      "population": 246325,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:c229ee05-0cc0-5e9a-9cb1-05c302f5da9a",
+      "name": "Ghanzi",
+      "operation": "add",
+      "gameName": "ghanzi",
+      "regionId": "ets2:region:botswana",
+      "x": 66789.33984375,
+      "z": 500827.59765625,
+      "population": 19012,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:0bd92e73-3922-573a-b8dd-7d37d8b47378",
+      "name": "Gumare",
+      "operation": "add",
+      "gameName": "gumare",
+      "regionId": "ets2:region:botswana",
+      "x": 73593.16796875,
+      "z": 482765.5390625,
+      "population": 11572,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:f958b546-071e-5e20-984c-446c097e96d2",
+      "name": "Hukuntsi",
+      "operation": "add",
+      "gameName": "hukuntsi",
+      "regionId": "ets2:region:botswana",
+      "x": 64766.546875,
+      "z": 519751.171875,
+      "population": 5224,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:4a393ba1-e89d-5ead-997c-ec793b6ce70d",
+      "name": "Jwaneng",
+      "operation": "add",
+      "gameName": "jwaneng",
+      "regionId": "ets2:region:botswana",
+      "x": 88157.24609375,
+      "z": 525456.1875,
+      "population": 18784,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:d011b8f4-828a-5687-8c79-6477fce47896",
+      "name": "Kang",
+      "operation": "add",
+      "gameName": "kang",
+      "regionId": "ets2:region:botswana",
+      "x": 72781.96875,
+      "z": 516150.09765625,
+      "population": 6764,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:9f28d1bb-3488-5310-9166-84b2a66c0677",
+      "name": "Kanye",
+      "operation": "add",
+      "gameName": "kanye",
+      "regionId": "ets2:region:botswana",
+      "x": 94228.32421875,
+      "z": 528861.69921875,
+      "population": 48028,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:a4b7f525-8895-5b25-abe9-726adf48d445",
+      "name": "Kazungula",
+      "operation": "add",
+      "gameName": "kazungula",
+      "regionId": "ets2:region:botswana",
+      "x": 96238.9765625,
+      "z": 466312.8203125,
+      "population": 8704,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:f88968d4-98a7-5822-b1b4-1b0dbe969a8c",
+      "name": "Letlhakane",
+      "operation": "add",
+      "gameName": "letlhakane",
+      "regionId": "ets2:region:botswana",
+      "x": 97025.83984375,
+      "z": 497271.69921875,
+      "population": 36404,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:0bdda473-b313-51c6-a53d-7492eda802c9",
+      "name": "Letlhakeng",
+      "operation": "add",
+      "gameName": "letlhakeng",
+      "regionId": "ets2:region:botswana",
+      "x": 91555.125,
+      "z": 520943.24609375,
+      "population": 8343,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:5c8ecdae-dfca-5b7d-b718-d81307aaf719",
+      "name": "Mahalapye",
+      "operation": "add",
+      "gameName": "mahalapye",
+      "regionId": "ets2:region:botswana",
+      "x": 108801.7109375,
+      "z": 512339.62890625,
+      "population": 48431,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:0d49f7da-ea76-58f2-bcbe-c9a6eaea04cd",
+      "name": "Maun",
+      "operation": "add",
+      "gameName": "maun",
+      "regionId": "ets2:region:botswana",
+      "x": 80836.37109375,
+      "z": 486701.42578125,
+      "population": 85350,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:f9b57fed-7b42-52f1-8157-f6362691dac9",
+      "name": "Mmashoro",
+      "operation": "add",
+      "gameName": "mmashoro",
+      "regionId": "ets2:region:botswana",
+      "x": 101569.77734375,
+      "z": 499161.57421875,
+      "population": 2939,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:ed6890af-e243-592b-8779-4d4dc0640fbd",
+      "name": "Molepolole",
+      "operation": "add",
+      "gameName": "molepolole",
+      "regionId": "ets2:region:botswana",
+      "x": 95435.74609375,
+      "z": 523327.1015625,
+      "population": 74861,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:9d2fa575-1bbc-5c80-a32e-e330ccfafbca",
+      "name": "Motopi",
+      "operation": "add",
+      "gameName": "motopi",
+      "regionId": "ets2:region:botswana",
+      "x": 88291.5859375,
+      "z": 488786.359375,
+      "population": 1272,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:6b3b6a97-fc96-59a0-8064-9258964fe02d",
+      "name": "Nata",
+      "operation": "add",
+      "gameName": "nata",
+      "regionId": "ets2:region:botswana",
+      "x": 103155.53515625,
+      "z": 487047.6328125,
+      "population": 7779,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:e7c0d0d4-f5a1-5a50-a935-ea4b9185a1a2",
+      "name": "Orapa",
+      "operation": "add",
+      "gameName": "orapa",
+      "regionId": "ets2:region:botswana",
+      "x": 94276.54296875,
+      "z": 496705.87109375,
+      "population": 8648,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:c4e54a94-8d42-5418-af5c-27ba5bb5ce03",
+      "name": "Palapye",
+      "operation": "add",
+      "gameName": "palapye",
+      "regionId": "ets2:region:botswana",
+      "x": 112353.546875,
+      "z": 506271.1875,
+      "population": 52636,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:842d2cb9-3c65-5d72-a0f3-6b70d7840f2a",
+      "name": "Sepupa",
+      "operation": "add",
+      "gameName": "sepupa",
+      "regionId": "ets2:region:botswana",
+      "x": 71088.59375,
+      "z": 477126.984375,
+      "population": 2090,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:788ea353-b8e5-530e-97ab-9f0fc65b70e2",
+      "name": "Serowe",
+      "operation": "add",
+      "gameName": "serowe",
+      "regionId": "ets2:region:botswana",
+      "x": 104724.140625,
+      "z": 504527.4296875,
+      "population": 55676,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:0b328231-cdbe-5fc0-985a-7650402b9396",
+      "name": "Shakawe",
+      "operation": "add",
+      "gameName": "shakawe",
+      "regionId": "ets2:region:botswana",
+      "x": 68726.828125,
+      "z": 472213.0390625,
+      "population": 10589,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:63176ec3-2e96-5d60-bbb4-25c79badd901"
+      ]
+    },
+    {
+      "id": "city:59b5505d-f81b-5ba1-8e25-5a3ad9c1b74d",
+      "name": "Tshabong",
+      "operation": "add",
+      "gameName": "tshabong",
+      "regionId": "ets2:region:botswana",
+      "x": 70147.59765625,
+      "z": 538870.76171875,
+      "population": 11651,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:acf5988c-abb8-5c9d-ad55-8dcec899752f"
+      ]
+    },
+    {
+      "id": "city:25a8588a-85a6-5d69-af69-23b4c8009cc0",
+      "name": "Werda",
+      "operation": "add",
+      "gameName": "werda",
+      "regionId": "ets2:region:botswana",
+      "x": 76906.05859375,
+      "z": 531388.796875,
+      "population": 3349,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "albania",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:4560b7b5-bd14-567b-bfc7-c497fbfd50ed",
+      "gameName": "vlorë",
+      "regionId": "ets2:region:albania",
+      "x": 36890.57,
+      "z": 57259.23,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 66320,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:54c69cce-03cc-5125-b548-fe71df41390d",
+      "gameName": "durrës",
+      "regionId": "ets2:region:albania",
+      "x": 36191.71,
+      "z": 52037.69,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 101728,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:8c4ba20b-2b90-5c97-91fb-6576574cd8ab",
+      "gameName": "fier",
+      "regionId": "ets2:region:albania",
+      "x": 38304.82,
+      "z": 55012.76,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 52926,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c3b679b6-b4e8-5f36-ae2b-7aa3900bba83",
+      "gameName": "sarande",
+      "regionId": "ets2:region:albania",
+      "x": 39013.13,
+      "z": 61010.47,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 16400,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:fcb61be9-8c65-5689-b84c-677e63e3d87e",
+      "gameName": "tirana",
+      "regionId": "ets2:region:albania",
+      "x": 38274.93,
+      "z": 51343.19,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 389323,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

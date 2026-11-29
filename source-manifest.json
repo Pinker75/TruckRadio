@@ -1,0 +1,2739 @@
+{
+  "baseCommit": "de807911e55a911dcb8f58d48921f90548203cb3",
+  "includesUncommittedChanges": true,
+  "licenseApproved": true,
+  "cleanCheckoutBuildVerified": false,
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "bytes": 1044,
+      "sha256": "40f69676c2a85722dd921aa0ecbd8f2b23313a02770e0bd7c1bf19f964242ee8"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/station.yml",
+      "bytes": 853,
+      "sha256": "09b09ab0a1792bce5047b282322e64130f3d55c381fee28c081fcda27e18cf6a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1649,
+      "sha256": "eb430e63d966408c74d152a0431e282cbb38aa95170598aae4158ce98f3fbccf"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 2065,
+      "sha256": "6bd65949dc413cdef2652caa9152a6fc4f416cf3c880132f0e04aeb5bb889d76"
+    },
+    {
+      "path": "GAME_COMPATIBILITY.md",
+      "bytes": 7669,
+      "sha256": "10c24ab513c1fa74006e88d20429a5f3921307c1e0cd0de1244ee8e8e9f4bf84"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 15938,
+      "sha256": "2728888d62a600aac5c21481270989fe0576311c8c583423e1cf4e87d086db06"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9381,
+      "sha256": "72932d6c14bc8954f7f315b1ecf32a3fcfbdc14d48913daeab8d192103a22d74"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 5601,
+      "sha256": "1e4e5cecbd697a050874c51b768154afe6f0ca7e470b20086c0ba106ab202025"
+    },
+    {
+      "path": "data/audio/local-radio/README.md",
+      "bytes": 2463,
+      "sha256": "2728033d0a756d61f607328d638a435ec42875b2306501dc7a2924201074ceda"
+    },
+    {
+      "path": "data/audio/local-radio/prepared.json",
+      "bytes": 778,
+      "sha256": "50e5b1e3789055424f8fa8380b83722b47e026752dbd6fcb20f346513996043c"
+    },
+    {
+      "path": "data/audio/local-radio/radio_switch.mp3",
+      "bytes": 162979,
+      "sha256": "6f0fcfaa78045e15124ba0768d682b62c659f1b6a4c094b94dfb6c3d9af5ebbf"
+    },
+    {
+      "path": "data/audio/local-radio/whitestatic.mp3",
+      "bytes": 3569439,
+      "sha256": "a5f4d6d499fefa361f7f6a89dac226f56906e81df8e02b68464fdbfd3ce2c30d"
+    },
+    {
+      "path": "data/catalogs/ets2/NOTICES.md",
+      "bytes": 2833,
+      "sha256": "5deee841b9224835b7ebb929be9fc97cfdada039eca1c52503db865b69f35ace"
+    },
+    {
+      "path": "data/catalogs/ets2/current.json",
+      "bytes": 107,
+      "sha256": "7d64ab1431845360aed69a1bcd69af284d609da23686b1c538ea3134a85c0fed"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd/catalog.json",
+      "bytes": 4632576,
+      "sha256": "dbcb52779058fb00a72c2b70e27752483fc0c8795ef61369c0c2db5f7ae01c88"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd/identity-ledger.json",
+      "bytes": 961558,
+      "sha256": "a025f573cd0ce8238c08afccb22f4547a410247bf85e5403d3d46ec2aec1015f"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd/import-report.json",
+      "bytes": 448,
+      "sha256": "ba11c9540f46890328c0d969467eb9f959c7a2eec3e6d7e901a24e2051e46d6e"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd/manifest.json",
+      "bytes": 321,
+      "sha256": "04d64d27dac0cc1c709640572a6c7afe1f289b8b1c02804cdae3fe843fc616dc"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/b78feb04ed27d3044a42567911ed2f6c10c3b2d3229d96efe0ee66ede8a54f0b/catalog.json",
+      "bytes": 4602605,
+      "sha256": "579f6625290a1dda0f18d723d0b8f2cc694b88e83398dd2abe4ce3b987e7d9ea"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/b78feb04ed27d3044a42567911ed2f6c10c3b2d3229d96efe0ee66ede8a54f0b/identity-ledger.json",
+      "bytes": 961558,
+      "sha256": "a025f573cd0ce8238c08afccb22f4547a410247bf85e5403d3d46ec2aec1015f"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/b78feb04ed27d3044a42567911ed2f6c10c3b2d3229d96efe0ee66ede8a54f0b/import-report.json",
+      "bytes": 448,
+      "sha256": "ba11c9540f46890328c0d969467eb9f959c7a2eec3e6d7e901a24e2051e46d6e"
+    },
+    {
+      "path": "data/catalogs/ets2/snapshots/b78feb04ed27d3044a42567911ed2f6c10c3b2d3229d96efe0ee66ede8a54f0b/manifest.json",
+      "bytes": 321,
+      "sha256": "10f9da8f8353071f69e0f000f82991b2ee02b0207409362867e813d7577d385b"
+    },
+    {
+      "path": "data/catalogs/ets2/upstream-LICENSE.md",
+      "bytes": 15938,
+      "sha256": "2728888d62a600aac5c21481270989fe0576311c8c583423e1cf4e87d086db06"
+    },
+    {
+      "path": "data/country-catalog/README.md",
+      "bytes": 2565,
+      "sha256": "f6669775ea237633c25d3b2cf5382bf4781ed00b9daca246739292dbdba00911"
+    },
+    {
+      "path": "data/country-catalog/afghanistan.json",
+      "bytes": 1632,
+      "sha256": "089f041e470774cc4773685ec8bf05d95d5d5dc2eb3e109b74637014b12f5473"
+    },
+    {
+      "path": "data/country-catalog/albania.json",
+      "bytes": 1944,
+      "sha256": "46646937414f934c133e6c79e1cb84300a778ffaf2f79789c62eed4ab97b352e"
+    },
+    {
+      "path": "data/country-catalog/algeria.json",
+      "bytes": 37919,
+      "sha256": "95ab807da00f67838aba93ee04b4f1ed7274f7f7e5aef22c11c6617ff29c1b0f"
+    },
+    {
+      "path": "data/country-catalog/andorra.json",
+      "bytes": 604,
+      "sha256": "17f0e271a99992d6046856268e2d9988d5dc831ee64eba14feae95fa59ea2174"
+    },
+    {
+      "path": "data/country-catalog/argentina.json",
+      "bytes": 3637,
+      "sha256": "4517cd67d3f1283355d7045059ffb5332f12c0f43a058d6749a99a5aa3658d31"
+    },
+    {
+      "path": "data/country-catalog/armenia.json",
+      "bytes": 941,
+      "sha256": "be18f6e9bb4a964190021c9225399fac33f6d0c3bef3f583f09ccf0fbde64249"
+    },
+    {
+      "path": "data/country-catalog/austria.json",
+      "bytes": 5347,
+      "sha256": "d97e9659033124b7c987905a6a67fa03d2bf4c9452f20148eaaf755198b34e79"
+    },
+    {
+      "path": "data/country-catalog/azerbaijan.json",
+      "bytes": 4407,
+      "sha256": "a33ee1d17fbd3eff41fc2d2888668d9ee70268b3b7a683f61eb41062f0d47c65"
+    },
+    {
+      "path": "data/country-catalog/belarus.json",
+      "bytes": 6642,
+      "sha256": "510b1b129765f7dd77d1e277f574304d9ccf5d413112d1973acf6fe02936c4f0"
+    },
+    {
+      "path": "data/country-catalog/belgium.json",
+      "bytes": 2657,
+      "sha256": "3f4ddc94f17a0e2613f15619cecfad2cd1257505f8594d62266b0721492e265c"
+    },
+    {
+      "path": "data/country-catalog/benin.json",
+      "bytes": 5314,
+      "sha256": "b4b7bb4335716f57a701288999874b8ba3c67e22d7ef458b5111a4383c5a9d9f"
+    },
+    {
+      "path": "data/country-catalog/bosnia.json",
+      "bytes": 3352,
+      "sha256": "2c24ef0e9bd69718b1f33337285706010cd99c842af33e552721b5b9c6e66b12"
+    },
+    {
+      "path": "data/country-catalog/botswana.json",
+      "bytes": 11461,
+      "sha256": "415afd40f2761515b1d1dac6266b2369c8a7d599849eb846cde9cb328548752c"
+    },
+    {
+      "path": "data/country-catalog/bulgaria.json",
+      "bytes": 7697,
+      "sha256": "1c4c16e04794cd50f2f8212346702fbd4a3b647b6197e8cc6458a1c1cfa4a048"
+    },
+    {
+      "path": "data/country-catalog/burkinafaso.json",
+      "bytes": 3731,
+      "sha256": "b0e4d27d4bd6c61daae79a6f815823f1c3c043f4c87d0623b2c3b57e883e5234"
+    },
+    {
+      "path": "data/country-catalog/cameroon.json",
+      "bytes": 1714,
+      "sha256": "161f5617ee681081f05f0258fc5f393b1b8af6a957c7b0a7fec501ea539de9d2"
+    },
+    {
+      "path": "data/country-catalog/canada.json",
+      "bytes": 4676,
+      "sha256": "e735a47680baf13d1ff882beb3cbfdf5af027e581237ff40d1e2fa5b2cce0e3f"
+    },
+    {
+      "path": "data/country-catalog/car.json",
+      "bytes": 5795,
+      "sha256": "0a394bc4b503ee51649e084fdeb2cdcfc8825648819904885d0d1207d59fbc65"
+    },
+    {
+      "path": "data/country-catalog/chad.json",
+      "bytes": 3251,
+      "sha256": "0b383be43d00e1b1739377b801ca979aa27d12508cafc2b45dba9e9d9082cd34"
+    },
+    {
+      "path": "data/country-catalog/china.json",
+      "bytes": 25595,
+      "sha256": "c679a53bdc5c544a17ff76e1d0153e17f36cd374ce9120196e71376aec75e7c5"
+    },
+    {
+      "path": "data/country-catalog/comoros.json",
+      "bytes": 1081,
+      "sha256": "85f6512fcfc1d11d99a7a8a387b739b49c03ed1c6c865c0a037b6e017a2c59a0"
+    },
+    {
+      "path": "data/country-catalog/croatia.json",
+      "bytes": 4376,
+      "sha256": "3c42ba3ea44eefea68fc8e9438dcb50e87eba26d91c6591d7de7de9186679a0a"
+    },
+    {
+      "path": "data/country-catalog/cuba.json",
+      "bytes": 1494,
+      "sha256": "87be8e3d04d157923e39606b821cf9541dd2f0ed8bc7666fc1aa2ed0e01e3e54"
+    },
+    {
+      "path": "data/country-catalog/cyprus.json",
+      "bytes": 2271,
+      "sha256": "bee8a3c745135bb87f7b86158b46f90bac0ea0cc9f46338c18ae53090f79ece2"
+    },
+    {
+      "path": "data/country-catalog/czech.json",
+      "bytes": 12142,
+      "sha256": "e68583fe77547ecd9e29c7e1307322d5f6a385317ec613ad83a89b47158f4538"
+    },
+    {
+      "path": "data/country-catalog/denmark.json",
+      "bytes": 8552,
+      "sha256": "5d0385e37ab164201e52a59b9d1d1277c245d91100e91ef3c42107ae1b2fe4eb"
+    },
+    {
+      "path": "data/country-catalog/egypt.json",
+      "bytes": 9666,
+      "sha256": "dec245ec5e0d4dd9559d5fcccfe4e5f09b69831dad4e8b34ebd3ace8683cb021"
+    },
+    {
+      "path": "data/country-catalog/equatorial-guinea.json",
+      "bytes": 1557,
+      "sha256": "f4d03f19fb5f774ba29d3a52c200cc44b35ee077bccadf85800156940c61e3aa"
+    },
+    {
+      "path": "data/country-catalog/estonia.json",
+      "bytes": 30104,
+      "sha256": "c82c6aacd259d3ed85a0908dc7774e9a634d2a97b7af4ba1d04351397e010c5c"
+    },
+    {
+      "path": "data/country-catalog/ethiopia.json",
+      "bytes": 1447,
+      "sha256": "7657cea537cc84f18820383e04db0ad72478fb5e256b3a6cf7aca788911fbc10"
+    },
+    {
+      "path": "data/country-catalog/faroe.json",
+      "bytes": 6127,
+      "sha256": "a75ae9089cdfc87b82b365ec2955250e934fcf4e41423a50ef6ce8de927ae5e1"
+    },
+    {
+      "path": "data/country-catalog/finland.json",
+      "bytes": 17217,
+      "sha256": "4852d7e053d65e2e3100372433c9dfecae4fdfeb350a5ff5f925d961ab072290"
+    },
+    {
+      "path": "data/country-catalog/france.json",
+      "bytes": 27372,
+      "sha256": "e99c0b5607258d78e5cae5946414e6a9f0078d2a0441f69bc3e4a974852c6f5c"
+    },
+    {
+      "path": "data/country-catalog/gambia.json",
+      "bytes": 3656,
+      "sha256": "d44813740405e7c8f914a63d4a40d06c8fccc3cd6c410ce557b20b976e6e5085"
+    },
+    {
+      "path": "data/country-catalog/georgia.json",
+      "bytes": 7818,
+      "sha256": "da929398036a1690c6ec233df5a1979ccbfb72d2deb8b1fb346094164a325572"
+    },
+    {
+      "path": "data/country-catalog/germany.json",
+      "bytes": 51892,
+      "sha256": "6f183f68b41b363795c19e7733381e054a1064a64f41942c9308cd838ac2b9ed"
+    },
+    {
+      "path": "data/country-catalog/ghana.json",
+      "bytes": 3190,
+      "sha256": "66e09fa31b3b60011782ec4d48d6dd50d01efc4fe311b99ad434bae912f4925a"
+    },
+    {
+      "path": "data/country-catalog/gibraltar.json",
+      "bytes": 610,
+      "sha256": "f9b85c7e5131a66f933803596f79afffbd79006e379059f666f4a20b7fe5c542"
+    },
+    {
+      "path": "data/country-catalog/greece.json",
+      "bytes": 11461,
+      "sha256": "2870d508c8610ee6a17145fd6c6898f7ff67f92127c0a8403b3904ece36fc7d9"
+    },
+    {
+      "path": "data/country-catalog/greenland.json",
+      "bytes": 2641,
+      "sha256": "3cdae08dee7ac41e011c9a9ff16af6712fde3e1a226791328fd7998e07192860"
+    },
+    {
+      "path": "data/country-catalog/guatemala.json",
+      "bytes": 1092,
+      "sha256": "1781d307ece664ccc9136ef6716b7bc34baa2765f8f94ac6ef6bcbc57fc34600"
+    },
+    {
+      "path": "data/country-catalog/hungary.json",
+      "bytes": 4407,
+      "sha256": "badcda43fbfd52bd07a897c95be5929c9f484facae2a6155d23bac40d33eac97"
+    },
+    {
+      "path": "data/country-catalog/indonesia.json",
+      "bytes": 2983,
+      "sha256": "161db37d5487fc699b939a5219e157cceebb50eb864320a9bcd4a5fd65d55e73"
+    },
+    {
+      "path": "data/country-catalog/iom.json",
+      "bytes": 925,
+      "sha256": "0da45cb6bb176fd938281def14fa1b60eeafd689ab5c8a0bc8dadf0f6807a03c"
+    },
+    {
+      "path": "data/country-catalog/iran.json",
+      "bytes": 3583,
+      "sha256": "aa3b7544778a3c771ae35e76946daaadb8836cbd9af3cf69aec680dc1535c4a5"
+    },
+    {
+      "path": "data/country-catalog/iraq.json",
+      "bytes": 2251,
+      "sha256": "261b50fec72922effbe92a9b4dbd623e706864bb5c21afa1936b24a1ca75b300"
+    },
+    {
+      "path": "data/country-catalog/ireland.json",
+      "bytes": 7866,
+      "sha256": "c8569fa881e42f8dbfb32919496177fe6922de0b44300d30a0a551f0c72f127e"
+    },
+    {
+      "path": "data/country-catalog/israel.json",
+      "bytes": 6950,
+      "sha256": "d0e46e24a4b824a2186a986ac5569bab326af0032b26df5e269af17a480e2e69"
+    },
+    {
+      "path": "data/country-catalog/italy.json",
+      "bytes": 20517,
+      "sha256": "400ecf6ec99698b2ac4cdadce3d995d9622e71ce55c25d9fdcd3da3b95ec24db"
+    },
+    {
+      "path": "data/country-catalog/japan.json",
+      "bytes": 21987,
+      "sha256": "e35a3498c296bfedadc2683e6ae7636d63cd6e6d16d2630e438941019058f611"
+    },
+    {
+      "path": "data/country-catalog/jordan.json",
+      "bytes": 3935,
+      "sha256": "0065199a4394a660b0ed766708bbf27ad83ff894d27bde08bf835d3851479332"
+    },
+    {
+      "path": "data/country-catalog/kazakhstan.json",
+      "bytes": 29027,
+      "sha256": "a2d9007cb804ab0f468382c3223d8d1404633789b494f68373069d5ea178cb3d"
+    },
+    {
+      "path": "data/country-catalog/kenya.json",
+      "bytes": 6239,
+      "sha256": "4d4730dd6e792908e44399f39f3f69f430a5f281234bbc452911c708bdf11837"
+    },
+    {
+      "path": "data/country-catalog/koreadpr.json",
+      "bytes": 2305,
+      "sha256": "c514dd67fcc62e68d290e32a62e19d2beb60fbf2e770cb1e4586d412a5902870"
+    },
+    {
+      "path": "data/country-catalog/korearok.json",
+      "bytes": 1957,
+      "sha256": "7eb7d81d584eac6e037d883f8be769813128dad6f2fb1b74a73c6666b1901497"
+    },
+    {
+      "path": "data/country-catalog/kosovo.json",
+      "bytes": 606,
+      "sha256": "462e4b8690b0c58de9a6d082f33ef8182b3d2d6e709f6bacdf530a1143ff651a"
+    },
+    {
+      "path": "data/country-catalog/kyrgyzstan.json",
+      "bytes": 3068,
+      "sha256": "eb9af6589c4d6612797c334d6febcf9df90b4a992a75648df8ddddd77f8b191d"
+    },
+    {
+      "path": "data/country-catalog/laos.json",
+      "bytes": 7227,
+      "sha256": "30d8b90128e7675a28fbb95d06066ab4585df387fa10ad758c42fcd74e784753"
+    },
+    {
+      "path": "data/country-catalog/latvia.json",
+      "bytes": 28939,
+      "sha256": "4726d47a464a936fb5cbe0b93ac9e3441f0ac852a3d261f1a926379f45677f0b"
+    },
+    {
+      "path": "data/country-catalog/lebanon.json",
+      "bytes": 2946,
+      "sha256": "bf1ae8792ce1f35e5ea9d283b983c3de782acb7b597b6dc439f3ce65ff22893d"
+    },
+    {
+      "path": "data/country-catalog/lesotho.json",
+      "bytes": 1076,
+      "sha256": "4dcac5dcc008a1aa91ed592122c3f4aee383c35efe15c66b7a6da43180822e57"
+    },
+    {
+      "path": "data/country-catalog/libya.json",
+      "bytes": 7298,
+      "sha256": "783a91a73eabf6d624e753e62e74cae13828356b96bcf24be74ef3f27784d3dc"
+    },
+    {
+      "path": "data/country-catalog/liecht.json",
+      "bytes": 599,
+      "sha256": "42f4ef9957d74e239767be2aeaf75ce8b7581b1edc397aad058edd4052c704dd"
+    },
+    {
+      "path": "data/country-catalog/lithuania.json",
+      "bytes": 4781,
+      "sha256": "dfbaa6c20969d007bb92b4c20c5342f977d3384b899a5a4f4687d766387632d4"
+    },
+    {
+      "path": "data/country-catalog/luxembourg.json",
+      "bytes": 614,
+      "sha256": "5cbb0a3c4965962ec48bc657d84c8dc18c6b0b0c1fd28590df23f539eb4adefb"
+    },
+    {
+      "path": "data/country-catalog/macedonia.json",
+      "bytes": 942,
+      "sha256": "af305c7944dd1de37ec8dbe6ac3f17728a51fdff91fe8f21340a2a947d7090cf"
+    },
+    {
+      "path": "data/country-catalog/malaysia.json",
+      "bytes": 18269,
+      "sha256": "1cca22d972e8ae8eb896b943f006c52488f4bf3a83e249fcddb15852d33eb7ff"
+    },
+    {
+      "path": "data/country-catalog/mali.json",
+      "bytes": 16720,
+      "sha256": "063f702f539c5f2ed159b620b2087b929b5e031ff7baf6733b3c52f94859cda4"
+    },
+    {
+      "path": "data/country-catalog/malta.json",
+      "bytes": 965,
+      "sha256": "0afa220f92c36693023114e5a78b9b7680d50c40c0a70c03404da9a39491b934"
+    },
+    {
+      "path": "data/country-catalog/manifest/country-files.json",
+      "bytes": 8519,
+      "sha256": "dea384a8b495929e685f760ad2debd2c896722a551c4491ce9e79c54b8e312af"
+    },
+    {
+      "path": "data/country-catalog/mauritania.json",
+      "bytes": 12011,
+      "sha256": "bac07565bde224cffd2fb7035868cd97eb8ca9eb7655e1235cc61182142d243c"
+    },
+    {
+      "path": "data/country-catalog/moldova.json",
+      "bytes": 2961,
+      "sha256": "ec6a45ef63097344384126660762f7895cf8aa2928063a52f52ef21866689fbb"
+    },
+    {
+      "path": "data/country-catalog/monaco.json",
+      "bytes": 606,
+      "sha256": "2a30bbfa2cc5d8067ce40701cc0e97d852a8119c7554f9c7ac204edb42df1743"
+    },
+    {
+      "path": "data/country-catalog/montenegro.json",
+      "bytes": 1631,
+      "sha256": "154ce2722934f84bc98bd17fdc98552cab2841052ddf4a680ff24aa9b33b65d0"
+    },
+    {
+      "path": "data/country-catalog/morocco.json",
+      "bytes": 27618,
+      "sha256": "0700e5b5e8119f22c04943791eedd1a58458061f0515efe91e8d4f06074c40cd"
+    },
+    {
+      "path": "data/country-catalog/myanmar.json",
+      "bytes": 30663,
+      "sha256": "08f3d3afefacc015e02b673a7a5ad3f904947f1541366af2fbe0838f46478e4f"
+    },
+    {
+      "path": "data/country-catalog/netherlands.json",
+      "bytes": 4721,
+      "sha256": "f6f1d3e75992d832ae628e8ef9a446a27455a39567a10b8aff761e0cabe880a1"
+    },
+    {
+      "path": "data/country-catalog/niger.json",
+      "bytes": 7043,
+      "sha256": "046d17d2fe013dd7d34b6db98ecc987174bbab44410c8610628b2ae8b954f1e9"
+    },
+    {
+      "path": "data/country-catalog/nigeria.json",
+      "bytes": 6926,
+      "sha256": "9fed019a9cb3810a76a89a6f1d7ad9b72058f78c9af58723904ec454ded95778"
+    },
+    {
+      "path": "data/country-catalog/norway.json",
+      "bytes": 22857,
+      "sha256": "fcfb8d8c283c2104c75809561f307d6335ab95e044518a6d045eb94b15e58699"
+    },
+    {
+      "path": "data/country-catalog/nz.json",
+      "bytes": 717,
+      "sha256": "579690fc6922cad9f423a1d6f83e5562a768945ed04f9f9b4e326c1cdae3fccf"
+    },
+    {
+      "path": "data/country-catalog/pakistan.json",
+      "bytes": 5325,
+      "sha256": "a66e40c46732efb22f5033ad2fdbff58f9a8261f2e489abb6c40d0f66a47bbdc"
+    },
+    {
+      "path": "data/country-catalog/palestine.json",
+      "bytes": 1645,
+      "sha256": "fd4bdb570993dec08b5394fe744d04b7f81fa147a632df131992f275c28db4f4"
+    },
+    {
+      "path": "data/country-catalog/papua-new-guinea.json",
+      "bytes": 1512,
+      "sha256": "ad100437bc7908e7ea851b52fcab5172b08336cc74b1fe8480c4d45e373afcc9"
+    },
+    {
+      "path": "data/country-catalog/philippines.json",
+      "bytes": 1083,
+      "sha256": "af46c92ac3d2d49a8704ade4ebad2b0047bc36c87b17a1791744340df8f087d7"
+    },
+    {
+      "path": "data/country-catalog/poland.json",
+      "bytes": 25662,
+      "sha256": "1032db0bc73778ffea9829a255239e7f3895e85821f68baefbcf94d6013356d5"
+    },
+    {
+      "path": "data/country-catalog/portugal.json",
+      "bytes": 6769,
+      "sha256": "bf3ce2ebc32548b9b44e6a1f457c8a200999641fbf282a6adaa35312c055ef1d"
+    },
+    {
+      "path": "data/country-catalog/romania.json",
+      "bytes": 16687,
+      "sha256": "76828b4908bf33192f024179b6fac349bc401a484e8034284dfd56d14664bedd"
+    },
+    {
+      "path": "data/country-catalog/russia.json",
+      "bytes": 959400,
+      "sha256": "6325edaee370425d93d0ef163cac975922307d948a7cb4215ef86137062a502f"
+    },
+    {
+      "path": "data/country-catalog/saudia.json",
+      "bytes": 3683,
+      "sha256": "65466bc8b544bfb969e6e6792628d0d256debcc61eae167037b70198460b808f"
+    },
+    {
+      "path": "data/country-catalog/senegal.json",
+      "bytes": 4543,
+      "sha256": "72f5ead5bafb7309b19c836795f0ac6cdcf6427f21d612087b44b9b92d5edf02"
+    },
+    {
+      "path": "data/country-catalog/serbia.json",
+      "bytes": 2282,
+      "sha256": "b8bc0034d6f3647dd5b402b7fbe095a8a10e0acb54d303c20a3ee1d4836316c7"
+    },
+    {
+      "path": "data/country-catalog/singapore.json",
+      "bytes": 1107,
+      "sha256": "a7569d417bc310c43a51ebc32c11843afe40df07cdad03cfbd921de8a4b02518"
+    },
+    {
+      "path": "data/country-catalog/slovakia.json",
+      "bytes": 4853,
+      "sha256": "64fb0d18774d03e46141d418fdd85f43c13a322bc3007d92047b0f3ec8364a2c"
+    },
+    {
+      "path": "data/country-catalog/slovenia.json",
+      "bytes": 1953,
+      "sha256": "9a5851c28d46de891f70fd40485d720ad0abf9b46e0f3f13042f69bf3b550b3b"
+    },
+    {
+      "path": "data/country-catalog/somalia.json",
+      "bytes": 13236,
+      "sha256": "4e1915c50f0664ea35e1bd02eff007c98ff7aee6332d1335ee164b7955f1a913"
+    },
+    {
+      "path": "data/country-catalog/south-africa.json",
+      "bytes": 52336,
+      "sha256": "9d8523671c2757e674afee2d0629ff5244a5b909d3e6f102bcdb1bdb359d2bc8"
+    },
+    {
+      "path": "data/country-catalog/southsudan.json",
+      "bytes": 11774,
+      "sha256": "e9ef833863dcacc0fc579e1bd333a2fe0364924401785aa4c18863f38b8c0495"
+    },
+    {
+      "path": "data/country-catalog/spain.json",
+      "bytes": 29880,
+      "sha256": "ba0c952ce240bde155a9a7e697f9698f0eee0d2972ede0a7f19ed972c22a337f"
+    },
+    {
+      "path": "data/country-catalog/special-regions.json",
+      "bytes": 2248,
+      "sha256": "f143f29da162c8e440b963594c5bb7820b4fe6d6edf7a8522323d793e9edd1b1"
+    },
+    {
+      "path": "data/country-catalog/sweden.json",
+      "bytes": 18308,
+      "sha256": "16529673e031adadf6581b9f0a40f6b7ec7006ab48f02abdfac9cb937aef4ac0"
+    },
+    {
+      "path": "data/country-catalog/switzerland.json",
+      "bytes": 3375,
+      "sha256": "b10bceb229a7aad503f86ca9e918ce47496ad7b9392da9f4830030ea79774d4a"
+    },
+    {
+      "path": "data/country-catalog/tajikistan.json",
+      "bytes": 3073,
+      "sha256": "c8a138174bbbd518561f3d9e1fc4efd8dfc2ff0588d70a63f230173de7d88f43"
+    },
+    {
+      "path": "data/country-catalog/tanzania.json",
+      "bytes": 7146,
+      "sha256": "e51ded9b9c70786c444d1a176fd36c9a507d5e2356606b1d4e9183426ac43188"
+    },
+    {
+      "path": "data/country-catalog/thailand.json",
+      "bytes": 24679,
+      "sha256": "4171125985772686682c4f30a0e510e903d0902a94fd18316a10c88ec3e61acb"
+    },
+    {
+      "path": "data/country-catalog/togo.json",
+      "bytes": 1034,
+      "sha256": "048bbd857fe1b66c3e32b1572c0f903660d31c4a5023b2f8848086d893666700"
+    },
+    {
+      "path": "data/country-catalog/tunisia.json",
+      "bytes": 7938,
+      "sha256": "337124c0743aa4f78eb6aaf5ffb8564600f1d863916968b3692c100c5020bcab"
+    },
+    {
+      "path": "data/country-catalog/turkey.json",
+      "bytes": 26058,
+      "sha256": "89b68a7027ed5bec0f9fc16f94c14233db5a76f644c4486ebd29147033af4a9b"
+    },
+    {
+      "path": "data/country-catalog/turkmenistan.json",
+      "bytes": 6894,
+      "sha256": "61d74bdc7e367c24b8a64cc3c99501cb7191d22ed503e980afcf42dfd4a09705"
+    },
+    {
+      "path": "data/country-catalog/uganda.json",
+      "bytes": 2359,
+      "sha256": "d5a967b00dd3469622409a7b8c617f6d54c64e333d024d294abb090922f0e0b1"
+    },
+    {
+      "path": "data/country-catalog/ukraine.json",
+      "bytes": 27082,
+      "sha256": "b4fa84026cdfb11a8c705f07fd73bc452ed8cca69d6373767e5b9723b522bfca"
+    },
+    {
+      "path": "data/country-catalog/united-kingdom.json",
+      "bytes": 49506,
+      "sha256": "aa7047e1497b13b6915c34aedd34f09ebc02295e49bb3c7967e71e3242fc2e3c"
+    },
+    {
+      "path": "data/country-catalog/uzbekistan.json",
+      "bytes": 5422,
+      "sha256": "b30d111e8acc2a4a2d6cc3885b15746e597c2720eafae68d977cf0972e6bc017"
+    },
+    {
+      "path": "data/country-catalog/vietnam.json",
+      "bytes": 35370,
+      "sha256": "1354d5ab7c0913e4df8053d8b0b71e1be35c8a979b255cafab4ed35bd6aee5c5"
+    },
+    {
+      "path": "data/country-catalog/westsahara.json",
+      "bytes": 2426,
+      "sha256": "ced244db5ae49b5a8c214b5174caeb00b1890dcb3ae806eef87803333fdfc87c"
+    },
+    {
+      "path": "data/country-catalog/zambia.json",
+      "bytes": 5334,
+      "sha256": "1f569e53804a0d026a2ad91c3a30377eef69c33b1d2a179c807e78230cb761f4"
+    },
+    {
+      "path": "data/geography/ets2-quper-expanded-v1.json",
+      "bytes": 2014,
+      "sha256": "954ed933b4fc83f8be0a410988d2eefc86e529bebb000b320703e22c5d33ccbb"
+    },
+    {
+      "path": "data/geography/ets2-quper-japan-translation-v1.json",
+      "bytes": 316,
+      "sha256": "8919bf429b8c1ded9d3460e7c98ec2b584f75ea5f73f76d0863d1fce1c467538"
+    },
+    {
+      "path": "data/playback/verified-formats.json",
+      "bytes": 139068,
+      "sha256": "67ad8742e1c47a6085f1fff170517c695834ba8edbaa0ba038c391b2194145d5"
+    },
+    {
+      "path": "data/schemas/catalog.schema.json",
+      "bytes": 11561,
+      "sha256": "35c54ccaad3d879facbeb08caffd25456119b1b1ae4bfdbbfc753a9ca06b9b3a"
+    },
+    {
+      "path": "data/schemas/identity-ledger.schema.json",
+      "bytes": 1185,
+      "sha256": "7d8ac7e95f60e72f7f8593ab17cb9c3a4f7f5a329f2d6bc9007111e109911162"
+    },
+    {
+      "path": "data/schemas/reconciliation.schema.json",
+      "bytes": 1237,
+      "sha256": "dfe2324eb039b41a0dd969f5901003af0c53db647c26b2f970c650c281098171"
+    },
+    {
+      "path": "docs/binding-rebuild.md",
+      "bytes": 4266,
+      "sha256": "2c1301b8c8c03be7e978cc9401f8f1670cf3c0f2a4d9d31e352d7c1936cd62a0"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "bytes": 2866,
+      "sha256": "d8ddb233753c2354949f278362d70d9ec2d13b3a66ab69c6447f36f12475edb5"
+    },
+    {
+      "path": "docs/development.md",
+      "bytes": 5521,
+      "sha256": "903ba6a486b39202dca7f34a79a40dad18fce14e720bb27d694ff74cdcca5738"
+    },
+    {
+      "path": "docs/getting-started.md",
+      "bytes": 6203,
+      "sha256": "1f372c6cd7be12bea4031832bd9486352cfd901fa58c76d9fb29b92b1afdc043"
+    },
+    {
+      "path": "docs/images/README.md",
+      "bytes": 2053,
+      "sha256": "dca1715e5df2640c6830c23ff508b97957fa932cb670a2786203e57f211e52b5"
+    },
+    {
+      "path": "docs/images/player.png",
+      "bytes": 21184,
+      "sha256": "a76c07c32d7dfac2fdc6966695664b29b4f8b769962fee9cab9c24c4bbf0e797"
+    },
+    {
+      "path": "docs/images/radio-hud.png",
+      "bytes": 4491,
+      "sha256": "f27033c5403b16d13f450561ce371b60839edb289ac880fe3f90fc0bd9f4a6f3"
+    },
+    {
+      "path": "docs/images/stations.png",
+      "bytes": 27053,
+      "sha256": "efe35bdf8d6063860a906d892b9f7f457f4a49ae9fcd7159526b681a0f1a6da2"
+    },
+    {
+      "path": "docs/native-sources.md",
+      "bytes": 3943,
+      "sha256": "ab71592cbdde116bc33a5a872b75c3470935902abca4d127247c7fed9ca9fcbf"
+    },
+    {
+      "path": "docs/releases/v1.0.0.md",
+      "bytes": 3136,
+      "sha256": "490b1e84222d90517d1478a0c05867397844f7210e9309252e8f1227a85bc365"
+    },
+    {
+      "path": "docs/releasing.md",
+      "bytes": 3369,
+      "sha256": "fc797a6e88c50eda97644ce5240d3edb5d390e7c1538faaabece12c2fa2cf31e"
+    },
+    {
+      "path": "docs/story.md",
+      "bytes": 10874,
+      "sha256": "f6c9396ae2ea8b3e73b519d66ef49973747cf94ae7f9d327ff04f0908054ef61"
+    },
+    {
+      "path": "lab/stage1/evidence/audio-min-license-summary.md",
+      "bytes": 2163,
+      "sha256": "bde4dafb7c4e25d3db3ea0decbba71308ac5c623f1ec023c1a692d700cc27ad0"
+    },
+    {
+      "path": "lab/stage1/evidence/audio-min-manifest.json",
+      "bytes": 8929,
+      "sha256": "ecd02a5e3fb9ffc5c79e35a160c0ebd58a3ac85ec11192be3ed2f9825b8569eb"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/Dotnet-third-party-notices.txt",
+      "bytes": 78887,
+      "sha256": "deb4427a295e1ed474b0d81c5a0d972c1b550b9a715cda939cdfa9236b1b418f"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/FFmpeg-license.txt",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/LLVM-license.txt",
+      "bytes": 15141,
+      "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/LibVLCSharp-3.10.2-LICENSE",
+      "bytes": 26526,
+      "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/LibVLCSharp-3.10.2.nuspec",
+      "bytes": 7123,
+      "sha256": "05f3272b016425a775c0da90de35e031b142fa09b031358cc8a9219dd3e4108d"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/SCS-SDK-license.txt",
+      "bytes": 1084,
+      "sha256": "8ed617d400ada21adc0211cf4893f96cc44f4948a9ac632bc918a12e15991a18"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/VideoLAN.LibVLC.Windows-3.0.24.nuspec",
+      "bytes": 1206,
+      "sha256": "f8991e02b5479f7d36f92a6389fdb514316d8d237887be296eeaa0567e5f9776"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/dotnet-supported-os.md",
+      "bytes": 7009,
+      "sha256": "168f8bf76fdcaad9a1083ce5a96329291c17ef4c51e850b99c83f6e0457963f7"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/upstream-plugin-MIT.txt",
+      "bytes": 1091,
+      "sha256": "bd3179a0f2d786c5f7bfc692d4f517500ee04c4f9612db4509567961b191e57b"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/vlc-3.0.24-COPYING",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/vlc-3.0.24-COPYING.LIB",
+      "bytes": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "path": "lab/stage1/evidence/licenses/vlc-3.0.24-x264-header.c",
+      "bytes": 59760,
+      "sha256": "6c5b3000a43ad36899c068ca2e32c7cbdfbb39a61de690e4c0a4fb3fd1f23054"
+    },
+    {
+      "path": "lab/stage1/native/fixtures.cpp",
+      "bytes": 2097,
+      "sha256": "d57d428d94ba1918f32d61cb8d547219a96cdc7c55b8440d8f906748a98fd944"
+    },
+    {
+      "path": "lab/stage1/telemetry-fixtures/ats.bin",
+      "bytes": 32768,
+      "sha256": "f2324c80d7544c4b19b2fbfe186e5f756aa288014ad65c24a8870f418063d60d"
+    },
+    {
+      "path": "lab/stage1/telemetry-fixtures/ets2.bin",
+      "bytes": 32768,
+      "sha256": "655fcc31958cc73725dd12efbdcdde7988f2ab0e0c942b8831a7ccead9393b3b"
+    },
+    {
+      "path": "lab/stage1/telemetry-fixtures/nonfinite.bin",
+      "bytes": 32768,
+      "sha256": "e0414890998dfba8802265a88b091f47860495f5d8549e96dc63e753676c9022"
+    },
+    {
+      "path": "lab/stage1/telemetry-fixtures/origin.bin",
+      "bytes": 32768,
+      "sha256": "e75bced0b7895b99c357c360ee02c33cbe5eeebe896d112957003a1e965ec3a5"
+    },
+    {
+      "path": "lab/stage1/telemetry-fixtures/paused.bin",
+      "bytes": 32768,
+      "sha256": "2b6666a779792e92f0133d134271de46023c145b51ae4d9ea4c73772b81f84a3"
+    },
+    {
+      "path": "lab/stage1/telemetry-fixtures/unknown-revision.bin",
+      "bytes": 32768,
+      "sha256": "596751d6f5c4f9816655cad96e9a0577442b825eeae33de7ee9cf96f094e7af5"
+    },
+    {
+      "path": "licenses/bridge/COPYING.MinGW-w64-runtime.txt",
+      "bytes": 12155,
+      "sha256": "1db8da07b436c68833c0673ffee3d9fcb2526047f3820b81661865dfedc79a1f"
+    },
+    {
+      "path": "licenses/bridge/COPYING.MinGW-w64.txt",
+      "bytes": 5905,
+      "sha256": "f38e6194bd3bfa1b654f118e5acefe0aead437bbe669eee43957ccc65a7127f1"
+    },
+    {
+      "path": "licenses/bridge/COPYING.winpthreads.txt",
+      "bytes": 2883,
+      "sha256": "63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177"
+    },
+    {
+      "path": "licenses/bridge/SOURCES.json",
+      "bytes": 1011,
+      "sha256": "8360a71c338541b410ead1c7b9dfb950b438c90b73c6e7226801837a21355907"
+    },
+    {
+      "path": "licenses/bridge/llvm-mingw-LICENSE.TXT",
+      "bytes": 15141,
+      "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+    },
+    {
+      "path": "licenses/native-dependencies/SOURCES.json",
+      "bytes": 12780,
+      "sha256": "8b4d4e6e0029b73d895f14b5dd91b8cfeaa26d9d920f17665e5fcba7dbc7e4ac"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/d3d11.h",
+      "bytes": 463136,
+      "sha256": "7081da1c5bd126703f0d187f59a5a03464963285bef8cc9732e63cfa382b4374"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/d3d11_1.h",
+      "bytes": 249308,
+      "sha256": "96eb5f5f75f002206d00c0a191d464d029c4d4175052bc36fac1b378ea65403d"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/d3d11_2.h",
+      "bytes": 133328,
+      "sha256": "8fb822fe8c01a847851f25bceaf4a3106b3da51e4cc38eb7f35c6dbb25e324c7"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/d3d11_3.h",
+      "bytes": 285631,
+      "sha256": "a02ce06264a437c6b823032e48c957b0ec09617a684161f99c87d3b64e4f90b8"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/d3d11_4.h",
+      "bytes": 147769,
+      "sha256": "155ac8d7b8b03f417cd22cb918a2a128679bd626ac93765b0903a187e070cec3"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgi.h",
+      "bytes": 98855,
+      "sha256": "b131631e9c8566a7a633687c8a9cba16d3c296cebb17dabc4b213d81b518cede"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgi1_2.h",
+      "bytes": 89657,
+      "sha256": "2da68f9332da7a3a33fda1a2a76f378ce9fb0bbff038627db19cccf4fb20937f"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgi1_3.h",
+      "bytes": 82385,
+      "sha256": "f72123d319a4aa9e817a1d832dbfc3099fc831e2241c6d23ba7f71a4de9bef61"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgi1_4.h",
+      "bytes": 59125,
+      "sha256": "cae975f1bdc9178118f3f53f7450e65be1a4dbd55b509c3c7c6cc3d85ce974ee"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgi1_5.h",
+      "bytes": 61562,
+      "sha256": "87a05e82915e74aef4aa59d8cd8e7b7138fbcfc9524560843be4d04d79e9504d"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgi1_6.h",
+      "bytes": 60963,
+      "sha256": "dc281e86f5668ebab17a6c9004d346b39106254f9d8001ce7f21fdf955295abd"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgicommon.h",
+      "bytes": 2138,
+      "sha256": "051251d8e0a62434fe00fdb2dc32b6809927ec2aa3001ba0b65d5fc8ff64d254"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgidebug.h",
+      "bytes": 3850,
+      "sha256": "4fd1b4e618a43fad4a5d7eccd5c1417f7d446a42da263b26ff3a72feb2320aa0"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgiformat.h",
+      "bytes": 5098,
+      "sha256": "69958f34f46d3d05572deaf840b187fb0987ad6f4308321723903111bf957eb5"
+    },
+    {
+      "path": "licenses/native-dependencies/d3d11/dxgitype.h",
+      "bytes": 2281,
+      "sha256": "dc69a0690da9a11dbe09c20796434e12d9b22d57f684b4379001ced8b06a95d4"
+    },
+    {
+      "path": "licenses/native-dependencies/ffmpeg/COPYING.GPLv2",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "licenses/native-dependencies/ffmpeg/COPYING.GPLv3",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "licenses/native-dependencies/ffmpeg/COPYING.LGPLv2.1",
+      "bytes": 26517,
+      "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+    },
+    {
+      "path": "licenses/native-dependencies/ffmpeg/COPYING.LGPLv3",
+      "bytes": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "licenses/native-dependencies/ffmpeg/LICENSE.md",
+      "bytes": 4346,
+      "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+    },
+    {
+      "path": "licenses/native-dependencies/gcrypt/COPYING",
+      "bytes": 17984,
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    {
+      "path": "licenses/native-dependencies/gcrypt/COPYING.LIB",
+      "bytes": 26419,
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "path": "licenses/native-dependencies/gcrypt/LICENSES",
+      "bytes": 14713,
+      "sha256": "289f9561592dbcee8f1f9a1aca26df3cb0dbf3a989dbdd08effac19a8192c834"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/COPYING",
+      "bytes": 35151,
+      "sha256": "e79e9c8a0c85d735ff98185918ec94ed7d175efc377012787aebcf3b80f0d90b"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-runtime/COPYING",
+      "bytes": 495,
+      "sha256": "7ef2cdfe58e0c0460657b6598b49af29d4e03c1e41cbaf0e1da1eb8ad74b95d0"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-runtime/intl/COPYING.LIB",
+      "bytes": 26419,
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-runtime/libasprintf/COPYING",
+      "bytes": 65,
+      "sha256": "03133addae5b99a6148c538300e6d97074453089be1423b741bd081f18e2b298"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-runtime/libasprintf/COPYING.LIB",
+      "bytes": 26419,
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-tools/COPYING",
+      "bytes": 78,
+      "sha256": "5d4cff30d5038f82a0edc79798456049b61e1752fdb7e9ab1f4bfb9fae3a7303"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-tools/tree-sitter-0.23.2/LICENSE",
+      "bytes": 1085,
+      "sha256": "5f9cf9fb6acb1972b35ae29119ce563bb60ec097656bc4b69b9bac2d04c7a147"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-tools/tree-sitter-d-0.8.2/LICENSE",
+      "bytes": 1040,
+      "sha256": "ecf206b1a27e8e4ea07f1e1529cb111b4be5ce8420bd27b8269981d9c0c389f8"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-tools/tree-sitter-go-0.23.4/LICENSE",
+      "bytes": 1080,
+      "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-tools/tree-sitter-rust-0.23.2/LICENSE",
+      "bytes": 1080,
+      "sha256": "31d5b6f4243d5c7c6e1c4ebbbb9f6407bd1457a08bcc4f706521710341acba36"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/gettext-tools/tree-sitter-typescript-0.23.2/LICENSE",
+      "bytes": 1080,
+      "sha256": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559"
+    },
+    {
+      "path": "licenses/native-dependencies/gettext/libtextstyle/COPYING",
+      "bytes": 35151,
+      "sha256": "e79e9c8a0c85d735ff98185918ec94ed7d175efc377012787aebcf3b80f0d90b"
+    },
+    {
+      "path": "licenses/native-dependencies/gpg-error/COPYING",
+      "bytes": 18002,
+      "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c"
+    },
+    {
+      "path": "licenses/native-dependencies/gpg-error/COPYING.LIB",
+      "bytes": 26527,
+      "sha256": "a9bdde5616ecdd1e980b44f360600ee8783b1f99b8cc83a2beb163a0a390e861"
+    },
+    {
+      "path": "licenses/native-dependencies/gsm/COPYRIGHT",
+      "bytes": 1450,
+      "sha256": "81c68a3374937ed9b5e4929c709e81a2c4b35b5d1f450ecf8c473e2daea46ff6"
+    },
+    {
+      "path": "licenses/native-dependencies/iconv/COPYING",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "licenses/native-dependencies/iconv/COPYING.LIB",
+      "bytes": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "path": "licenses/native-dependencies/iconv/libcharset/COPYING.LIB",
+      "bytes": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "path": "licenses/native-dependencies/lame/COPYING",
+      "bytes": 25284,
+      "sha256": "bfe4a52dc4645385f356a8e83cc54216a293e3b6f1cb4f79f5fc0277abf937fd"
+    },
+    {
+      "path": "licenses/native-dependencies/lame/LICENSE",
+      "bytes": 487,
+      "sha256": "7a40cbd8818c57e5285e83c772a459a996d1662c824a879836b97b473c07cae4"
+    },
+    {
+      "path": "licenses/native-dependencies/lame/debian/copyright",
+      "bytes": 2303,
+      "sha256": "1f27f9f698183275bd615c1140b7bf6e498750e9280597c6eb39790e54ae809b"
+    },
+    {
+      "path": "licenses/native-dependencies/libxml2/Copyright",
+      "bytes": 1314,
+      "sha256": "5d4873884a890122a4b9b20ad56ac6f7da1d796a5bfcf04a427970ac96217626"
+    },
+    {
+      "path": "licenses/native-dependencies/mpg123/COPYING",
+      "bytes": 40718,
+      "sha256": "c22482728a634a8dfdb4ff72a96d4c1ed64cd8f3e79335c401751ac591609366"
+    },
+    {
+      "path": "licenses/native-dependencies/mpg123/doc/LICENSE",
+      "bytes": 957,
+      "sha256": "cca79ea6fc0a7715e52450df2d86311f990e85067dd13f4d7f5a88d4fd23a07c"
+    },
+    {
+      "path": "licenses/native-dependencies/openjpeg/LICENSE",
+      "bytes": 2112,
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+    },
+    {
+      "path": "licenses/native-dependencies/openjpeg/thirdparty/astyle/LICENSE.md",
+      "bytes": 1094,
+      "sha256": "2e8480e753b7a1d100c80920f4250b1bc9f93a18c6a5953c42b11445218cd0fb"
+    },
+    {
+      "path": "licenses/native-dependencies/openjpeg/thirdparty/liblcms2/COPYING",
+      "bytes": 1078,
+      "sha256": "c725daac91a9259ce5e195683c0eeb797d345035c36ac5ba114c9fa80e11639a"
+    },
+    {
+      "path": "licenses/native-dependencies/openjpeg/thirdparty/libpng/LICENSE",
+      "bytes": 5345,
+      "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e"
+    },
+    {
+      "path": "licenses/native-dependencies/zlib/LICENSE",
+      "bytes": 1002,
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+    },
+    {
+      "path": "licenses/native-dependencies/zlib/contrib/dotzlib/LICENSE_1_0.txt",
+      "bytes": 1359,
+      "sha256": "36266a8fd073568394cb81cdb2b124f7fdae2c64c1a7ed09db34b4d22efa2951"
+    },
+    {
+      "path": "licenses/native-dependencies/zlib/contrib/minizip/LICENSE.Info-Zip",
+      "bytes": 3509,
+      "sha256": "fc686023047ce5ce3a18a9b8a777156f0e475929d3de06bac279f3c025d2b2ca"
+    },
+    {
+      "path": "licenses/runtime/SOURCES.json",
+      "bytes": 804,
+      "sha256": "ec24ceb41034bdd1f0b374071f2e551f7c78bf626e531ce55202d02e6caab065"
+    },
+    {
+      "path": "licenses/runtime/dotnet-runtime-LICENSE.txt",
+      "bytes": 1139,
+      "sha256": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b"
+    },
+    {
+      "path": "licenses/runtime/dotnet-runtime-ThirdPartyNotices.txt",
+      "bytes": 78041,
+      "sha256": "6d15e10a101c6bfff2ab4429ed061bf76c456fc4b23ad6b03e0d0f8377148a21"
+    },
+    {
+      "path": "licenses/runtime/windowsdesktop-LICENSE.txt",
+      "bytes": 1137,
+      "sha256": "a89886665765362eb77e0f8e26602c924520041d1711b2eedc136434fe4d01ab"
+    },
+    {
+      "path": "references/quper-260-geography-comparison.json",
+      "bytes": 196823,
+      "sha256": "f1efba069a7bbe44e8f5aa3be7e8cba196049fcdbe9b8daae2b2387b8995c6aa"
+    },
+    {
+      "path": "references/quper-mega-boosty-map-161.txt",
+      "bytes": 18121,
+      "sha256": "5761b755e7e5eca7444c87444c3a0bbbd4e751133a8200bf6f72517765dfabbb"
+    },
+    {
+      "path": "references/quper-retrieval.json",
+      "bytes": 598,
+      "sha256": "4d53036eae0915d7c831857e80b77b1bdfb32b73778c79b86edec7e2f45275f0"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input/Makefile",
+      "bytes": 511,
+      "sha256": "4d91cf48ac6213708ecf9814a532c9e2ff5d4764323c4a98fbee4a68af2a438e"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input/input.cpp",
+      "bytes": 8400,
+      "sha256": "791a1ae0de9ba48204bc4a2c72d820949b9f76429326aa0056d9564f1375d373"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input/input.def",
+      "bytes": 94,
+      "sha256": "b984fdbe0b9684c2c5288307333e925ba2389b966f24db13fd1699360fb17e83"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input/input.sln",
+      "bytes": 1229,
+      "sha256": "2323c62bf362eae61216fe942aa9c9bf429444d26d34129ef8a230867a85230c"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input/input.vcproj",
+      "bytes": 6782,
+      "sha256": "b4ce53bb8e312a9bd762171f8a2e85a88c7d63fe50cf30f81b0ea9f7220700aa"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input_semantical/Makefile",
+      "bytes": 522,
+      "sha256": "b5a873e21773dad5d291829badeea6cda0c544ae3e53bfaf369ba828c6612a6b"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input_semantical/input_semantical.cpp",
+      "bytes": 2495,
+      "sha256": "6ff35f7fa73ee401fda3da0a4c473b33dc11af4e2b6501289a46b2d23cf79cba"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input_semantical/input_semantical.def",
+      "bytes": 105,
+      "sha256": "a99b4bc54db1e0cea76a136108d156614640f4528693c3aab2c80c262984f59f"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input_semantical/input_semantical.sln",
+      "bytes": 1251,
+      "sha256": "82398b8b513326d5b56920943da928cfa3c458b8292cb05d0a8f4566ee3b19a2"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/input_semantical/input_semantical.vcproj",
+      "bytes": 6859,
+      "sha256": "dc875d24d1b40d3a9a5a243676e6d000f2ba7e8abfc1ac551711957e3808436c"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry/Makefile",
+      "bytes": 515,
+      "sha256": "25307f4bacb5d6ddf6d4d37a2ec89dbc22b5b1fb76f1f7ac5e671cd1140305fe"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry/telemetry.cpp",
+      "bytes": 16188,
+      "sha256": "79b9c14a2a53932c55313a6ed44c26609d79943b26626a44f353147650be821c"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry/telemetry.def",
+      "bytes": 114,
+      "sha256": "81016cb8e7decb06849d47d88fac035bc9c15d6519171c2daf203638d78c5e0b"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry/telemetry.sln",
+      "bytes": 1237,
+      "sha256": "19895c72252e2865456045c34d54f63d2311d31553c8219d875d9bdb740f9ce0"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry/telemetry.vcproj",
+      "bytes": 6882,
+      "sha256": "5a4d58ddd47a35cf272c6191885d33e8ce107e21bcec449d28e5a4b392c9ea25"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_mem/telemetry_mem.cpp",
+      "bytes": 16834,
+      "sha256": "b2b8c1265458c0da9c5ff054574d3ab463c1eba6e51a30264915623009a1f3f7"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_mem/telemetry_mem.def",
+      "bytes": 118,
+      "sha256": "b489a3c99a3c0fb87fd92aaea85d5f950ca1d88c58bb2a075b6a5b9556bd50de"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_mem/telemetry_mem.sln",
+      "bytes": 1245,
+      "sha256": "1fce574d48511e2401543e68aa5649cb9c90c88a25780ea4d6501e4813095adc"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_mem/telemetry_mem.vcproj",
+      "bytes": 6910,
+      "sha256": "7259a6c35630372f183bfe52e610212f5d6b4bd275c95eda3334360df97fe777"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_position/Makefile",
+      "bytes": 524,
+      "sha256": "0add7d8b53aff85753663dac36ed9641ca59f43c544de98c63a62528e2ea25e1"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_position/telemetry_position.cpp",
+      "bytes": 13852,
+      "sha256": "35b7744c9ffb0d67233a58c5cd27b1cfa93bab657b6cd0229544890ad4000b98"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_position/telemetry_position.def",
+      "bytes": 123,
+      "sha256": "1149dc3367924e975c07e80976fd8bbdc57a18f384f6054d4115080cf1b323a3"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_position/telemetry_position.sln",
+      "bytes": 1255,
+      "sha256": "575e95cef02330130257418960caf863c381367aee56881e687a8d5d1db39d41"
+    },
+    {
+      "path": "references/scs-sdk-1.16/examples/telemetry_position/telemetry_position.vcproj",
+      "bytes": 6945,
+      "sha256": "024881cdbd3ff7e4730eba6b85851ef65e8acd3fda2426201465b11a43e45be9"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/amtrucks/scssdk_ats.h",
+      "bytes": 327,
+      "sha256": "e16d91f78643966f8230b8635f459c55c84c5bbef4b59ab115c31430589299ca"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/amtrucks/scssdk_input_ats.h",
+      "bytes": 660,
+      "sha256": "a2f0b5e06e45df1299ddf4a6b2ce1c3a3e245bf6741324547fc8829459a94e8b"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/amtrucks/scssdk_telemetry_ats.h",
+      "bytes": 3824,
+      "sha256": "89f563fef3e912c2421b21659013b0d7fec94ac3cec6af4894c32f4faf327091"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/common/scssdk_telemetry_common_channels.h",
+      "bytes": 2274,
+      "sha256": "e3f484d81e50beb9096b936ef4bb6ee05cd9e23e63be52b629cd8e7fdf3a9836"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/common/scssdk_telemetry_common_configs.h",
+      "bytes": 18197,
+      "sha256": "061cedca6e097e4882442d1e0e8375c14a37c47511762c961298ecd0df742a5f"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/common/scssdk_telemetry_common_gameplay_events.h",
+      "bytes": 5076,
+      "sha256": "9b6a84a5a2963082ee006727959f7eb2f54b16b5d06537c2e8af2085e1f48f67"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/common/scssdk_telemetry_job_common_channels.h",
+      "bytes": 497,
+      "sha256": "221add2ee3e0e062ab0b000c184311cb9fd6ec95c3b9bdaf7e5068525a3fc8d3"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/common/scssdk_telemetry_trailer_common_channels.h",
+      "bytes": 3007,
+      "sha256": "e10a46c2570b0204ecb1e87f0904437391f203e0b68949f0b872be7785b978c9"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/common/scssdk_telemetry_truck_common_channels.h",
+      "bytes": 19478,
+      "sha256": "24b8bed3d6f20815d0ef17acdf7b2997fee47476a376e671147adb3dabd538ce"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/eurotrucks2/scssdk_eut2.h",
+      "bytes": 334,
+      "sha256": "af3bc5c41712e72c14ce0e1a0c3d95ff54a56642a11b3adf6f5f05e38b5ccb31"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/eurotrucks2/scssdk_input_eut2.h",
+      "bytes": 668,
+      "sha256": "b182eef75ddffe086ab882c7cffa71e21d6b6ea47dd3c9152463d0435c6d4777"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/eurotrucks2/scssdk_telemetry_eut2.h",
+      "bytes": 6277,
+      "sha256": "03bfcf0a57d9937da0e156f0c83ab215404ae889ae49a89aeee74bedb98d0a23"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk.h",
+      "bytes": 6875,
+      "sha256": "654786bd7e56a0781fa5ec472055507025a006521460a87e66bf5c6a1ebbda0d"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk_input.h",
+      "bytes": 2379,
+      "sha256": "5b9eef02c71c0a4d3451098f428efebf3c4a754995bfdce61b3cb3b6fad90083"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk_input_device.h",
+      "bytes": 5216,
+      "sha256": "d7ac46dd4710e21e9f3978ece7d95cdced9e2134e60966c056a03057f3926684"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk_input_event.h",
+      "bytes": 2261,
+      "sha256": "9edb684be08a09454ff003cbe433794ddff992ceadc18b881f78378d21b2b0fb"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk_telemetry.h",
+      "bytes": 3379,
+      "sha256": "a5515e92828a3ce7988f0b445ed04e2b5cd7b599222afd49b2626d2a6dfa542c"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk_telemetry_channel.h",
+      "bytes": 4303,
+      "sha256": "a142757d699887e25f6ad098dfee064aecd5336abe05e4745c3e72f3dca40c72"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk_telemetry_event.h",
+      "bytes": 7526,
+      "sha256": "6ce58c76a5e92b9f545010e78186998eb53524f15a6761e4c65e472e5bb400f0"
+    },
+    {
+      "path": "references/scs-sdk-1.16/include/scssdk_value.h",
+      "bytes": 6101,
+      "sha256": "ba2ce4719023e6d95dc35b8c3dfff0afc961ab97c377695483affb5d3120b056"
+    },
+    {
+      "path": "references/scs-sdk-1.16/readme.txt",
+      "bytes": 8779,
+      "sha256": "ac3fea613352762f404d404048780d73c7f38b3b98715f115174fcd41bc36716"
+    },
+    {
+      "path": "references/scs-sdk-1.16/sdk_license.txt",
+      "bytes": 1064,
+      "sha256": "da45ffca18f44f1fd26b4fb8da8767bbf0f052799c60838c1e8fbee4fbe07b50"
+    },
+    {
+      "path": "source/ets2-local-radio/LICENSE.md",
+      "bytes": 15938,
+      "sha256": "2728888d62a600aac5c21481270989fe0576311c8c583423e1cf4e87d086db06"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/LICENSE",
+      "bytes": 1091,
+      "sha256": "bd3179a0f2d786c5f7bfc692d4f517500ee04c4f9612db4509567961b191e57b"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs-telemetry/inc/log.hpp",
+      "bytes": 220,
+      "sha256": "64ad416e0d48d8de46aee292cf05285cb9bd205f86d444402f1aa38bcabd37fb"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs-telemetry/inc/scs-telemetry-common.hpp",
+      "bytes": 14679,
+      "sha256": "3ff9fc9070874f2ea770eb1405f8c600b3af8aa707f10a4a83232db5a4b75d5e"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs-telemetry/inc/scs_config_handlers.hpp",
+      "bytes": 4178,
+      "sha256": "307d5b83e5cac952ce334e0935a0abfe086b4f41d5a84d8861d54753d2610c9d"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs-telemetry/inc/scs_gameplay_event_handlers.hpp",
+      "bytes": 1656,
+      "sha256": "95b9436e2567365551d6f2586e9f75bc8cfe5e57310657a4284c93a230608f7a"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs-telemetry/inc/sharedmemory.hpp",
+      "bytes": 1034,
+      "sha256": "44680d67b7557117cb4f393ce4bb2ab657aaa035192aad1b94e0b7e0d4b2206b"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/amtrucks/scssdk_ats.h",
+      "bytes": 349,
+      "sha256": "2f4b984552a0fb643b0598f7abea2c022f3f820f93f324e24e9affb60c952319"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/amtrucks/scssdk_input_ats.h",
+      "bytes": 691,
+      "sha256": "f5d59641fdaa2291a7e28a0bcd129ef112b088222118041ca8b633863586abfc"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/amtrucks/scssdk_telemetry_ats.h",
+      "bytes": 3459,
+      "sha256": "747785cf3b4f7d69a48d7f398b3888ea8ea5a6449a09db87ce97b89e44dc3974"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/common/scssdk_telemetry_common_channels.h",
+      "bytes": 1931,
+      "sha256": "528212a34853a9cc934f58c34151b8bd3e2a38b067bf72715817666b3b94b893"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/common/scssdk_telemetry_common_configs.h",
+      "bytes": 16954,
+      "sha256": "a248c8013dab167550dab6fb6ac750b2dd5123c415987aff79fb0219ec25b8ac"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/common/scssdk_telemetry_common_gameplay_events.h",
+      "bytes": 4659,
+      "sha256": "2263a7efcc9fe9eef2c34ec60d2a9eeb96883ade14395b65dbe54f3d3173a44f"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/common/scssdk_telemetry_job_common_channels.h",
+      "bytes": 521,
+      "sha256": "b732535826382d232fff731c8061a1ebe3a9673eb35f7901a2c07372b7394a41"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/common/scssdk_telemetry_trailer_common_channels.h",
+      "bytes": 3087,
+      "sha256": "7fe09be471a39e8e63d7c21128c95bb1565c98dfb83c6bb7cec0fd75c1107af4"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/common/scssdk_telemetry_truck_common_channels.h",
+      "bytes": 20244,
+      "sha256": "5b265a6fc5f601d4fa14f6f2b2c14840fb83fe3fa3ccbf9c76db31c054d41ce7"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/eurotrucks2/scssdk_eut2.h",
+      "bytes": 356,
+      "sha256": "b020066412a367887245eb924c38fc7abb050a8a3376a8166128aec4579b9b49"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/eurotrucks2/scssdk_input_eut2.h",
+      "bytes": 699,
+      "sha256": "85842c7820d1da3e97ea947fe2c65a396231be86be1f8d9b2b51c9dc2b03df8f"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/eurotrucks2/scssdk_telemetry_eut2.h",
+      "bytes": 5926,
+      "sha256": "7eed5b599e5480526ec9eb66278baf70d3bf55fea1b2125207b9d44e83dd1fab"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk.h",
+      "bytes": 6879,
+      "sha256": "68f3801796129eff6e4ad109ef20c4121c749101a19b7d24df0a195d01e993b5"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk_input.h",
+      "bytes": 2463,
+      "sha256": "f9fc6102cb4c301caa2d185f8d5ec30b60aa0428969ecd253487f7126c700567"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk_input_device.h",
+      "bytes": 5404,
+      "sha256": "9a9de05cea3ef0b3e63ab3e16c05b6383a8caba07cbc5b560d77be52a5775be1"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk_input_event.h",
+      "bytes": 2329,
+      "sha256": "11c0dab87dccd467e7195f165486accd6ebdc38e3bae1fb6162fa1b81df7881e"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk_telemetry.h",
+      "bytes": 3486,
+      "sha256": "f43ff40200a3cfec37293d9f588b8ab9296c29386ff9c26b3e172ccdef4aa52e"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk_telemetry_channel.h",
+      "bytes": 4407,
+      "sha256": "d17770736cddbcc6b3ea263ffc142a5f9c1b0a6160d49bbc4896f0833389f95a"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk_telemetry_event.h",
+      "bytes": 7765,
+      "sha256": "8b7cdba56b1c923965a758bdbbc2669b8a7f136160b5511a12b5507d053159be"
+    },
+    {
+      "path": "source/ets2-local-radio/plugin/scs_sdk/include/scssdk_value.h",
+      "bytes": 6348,
+      "sha256": "8b10af3baf7199b0405ddc5da3e970ead2fe91f7765dd658bdccabd2d584866d"
+    },
+    {
+      "path": "source/ets2-local-radio/web/cities/cities-ets2.js",
+      "bytes": 489321,
+      "sha256": "b4a213ce2e2eb21ab9eda2ee49611fbbcb2ddaded464c0cef37b6965142f1568"
+    },
+    {
+      "path": "source/ets2-local-radio/web/stations/stations-europe.js",
+      "bytes": 450692,
+      "sha256": "9d344a475577dd0bfed4cd536385b9ed286b8da3a59784575fd1db75a4614669"
+    },
+    {
+      "path": "src/TruckRadio.Application/Contracts.cs",
+      "bytes": 3981,
+      "sha256": "1774361efed24bd92afc2a499449f41a62ff870bee382bf14dc1b09090ca32a5"
+    },
+    {
+      "path": "src/TruckRadio.Application/GameCompatibility.cs",
+      "bytes": 465,
+      "sha256": "d136116f771e861a2dd0ecf210cd46720250ce8e696a84bcac1aeb198b06951e"
+    },
+    {
+      "path": "src/TruckRadio.Application/README.md",
+      "bytes": 13233,
+      "sha256": "267359b6f2a06bfacf5e8802ed7ae94febedfc940ee47c9d01becd551ba268e6"
+    },
+    {
+      "path": "src/TruckRadio.Application/RadioCoordinator.cs",
+      "bytes": 24462,
+      "sha256": "644dfe5fc87b0fccc233175cb48101d681b17d8c79220b47eeb669cdcc461814"
+    },
+    {
+      "path": "src/TruckRadio.Application/RecoveryBudget.cs",
+      "bytes": 1486,
+      "sha256": "2c5b9368a889756031438d5ad2ee9caf1e6e723c8c285b92efafccbe11960bde"
+    },
+    {
+      "path": "src/TruckRadio.Application/Replay.cs",
+      "bytes": 758,
+      "sha256": "e7e9b5edf96bb74a2193af8e1bfdb63fb7b0d172eba7239707527927f7dd9ef7"
+    },
+    {
+      "path": "src/TruckRadio.Application/Telemetry.cs",
+      "bytes": 5354,
+      "sha256": "c4f6dbb889d854c07a52d9914c7369c5149eb0478ebcc98fcff8fffac87b69ec"
+    },
+    {
+      "path": "src/TruckRadio.Application/TruckRadio.Application.csproj",
+      "bytes": 403,
+      "sha256": "9ca9ca0a7cf44572621e3d652b984cbc44bb6f7b122cafb1ff61a3b14bb50df1"
+    },
+    {
+      "path": "src/TruckRadio.Audio/AudioContracts.cs",
+      "bytes": 1076,
+      "sha256": "83bee8cb83d713ffb6a06c606508a1303585c60ecbeb0bc9c0c8e6890f01b805"
+    },
+    {
+      "path": "src/TruckRadio.Audio/AudioCoordinatorHost.cs",
+      "bytes": 1966,
+      "sha256": "4e596bdcb6c784917e448d431074ab0ec617eccc210c0c1f201a42d77628d713"
+    },
+    {
+      "path": "src/TruckRadio.Audio/AudioFailure.cs",
+      "bytes": 2554,
+      "sha256": "10d45c18396eeafafabba30be42406d62310967e9f47eb5a40c2250fe4d2d383"
+    },
+    {
+      "path": "src/TruckRadio.Audio/AudioService.cs",
+      "bytes": 15101,
+      "sha256": "0227bfe9169af8b21ac20b2cbcec90da70d5ad4fb1f4f101fe771231c202c3f2"
+    },
+    {
+      "path": "src/TruckRadio.Audio/ControlledHttp.cs",
+      "bytes": 7635,
+      "sha256": "05fd98c6459a0c792be29c57ecdd4ee8ce02c9636a4ef509d32d83863f1b9a0b"
+    },
+    {
+      "path": "src/TruckRadio.Audio/ControlledInput.cs",
+      "bytes": 17812,
+      "sha256": "7e216b3d299d6f2b32d7ddddcab517bba7aa545509c4cd493f77cfee292b150c"
+    },
+    {
+      "path": "src/TruckRadio.Audio/IPcmOutput.cs",
+      "bytes": 420,
+      "sha256": "a717be99ce9eabfcbe716ce9c98a3de482e38106ef65ad2443c786f62cf40c6c"
+    },
+    {
+      "path": "src/TruckRadio.Audio/LICENSE.MPL-2.0.md",
+      "bytes": 15938,
+      "sha256": "2728888d62a600aac5c21481270989fe0576311c8c583423e1cf4e87d086db06"
+    },
+    {
+      "path": "src/TruckRadio.Audio/MixedAudioPlayer.cs",
+      "bytes": 12065,
+      "sha256": "70f3052d39dd0d90677957a06e7ca372ebd66b12aad0d359afca656df8fd1edd"
+    },
+    {
+      "path": "src/TruckRadio.Audio/NativeAudioBundle.cs",
+      "bytes": 2867,
+      "sha256": "db2687dd4636abc1c89b3870faf2f5373f9f0160825972be84d041b26ffaa846"
+    },
+    {
+      "path": "src/TruckRadio.Audio/OriginalRadioNoise.cs",
+      "bytes": 3302,
+      "sha256": "1f4753ff4ab4cd3a4514ad60efcece81cc04c129c193a47fac3c1d40c1797811"
+    },
+    {
+      "path": "src/TruckRadio.Audio/README.md",
+      "bytes": 15614,
+      "sha256": "7959d3a421d0a203453a1d9e95925c5b45af88d96b7b5b2ca742aa171f983c68"
+    },
+    {
+      "path": "src/TruckRadio.Audio/ReceptionMixer.cs",
+      "bytes": 9468,
+      "sha256": "97b0280fbb11f8f44926ee53e656cae8638e04ae5fcbb4fb7bca4011519e126e"
+    },
+    {
+      "path": "src/TruckRadio.Audio/StreamFormatDetector.cs",
+      "bytes": 2832,
+      "sha256": "3169856c352de1a83946e67d220ab78092a0fce9937a7fd8732f8cd35ebd1256"
+    },
+    {
+      "path": "src/TruckRadio.Audio/THIRD_PARTY_NOTICES.md",
+      "bytes": 2677,
+      "sha256": "af4f56feac0a6874d521937b0ac31dc4ec8146a939ec46ac89e7e07a3f6c477a"
+    },
+    {
+      "path": "src/TruckRadio.Audio/TruckRadio.Audio.csproj",
+      "bytes": 916,
+      "sha256": "bf18c196e3ca515002ff7bdae4efd3ad53742f12281be9a8dd9800cfd0d8059b"
+    },
+    {
+      "path": "src/TruckRadio.Audio/WaveOutPcmOutput.cs",
+      "bytes": 6008,
+      "sha256": "2b4f2246171e62268707db80d9c48be340bc32256162a535a08bd5bc0326292f"
+    },
+    {
+      "path": "src/TruckRadio.Data/CatalogPackage.cs",
+      "bytes": 15625,
+      "sha256": "dba0ed4249438a8a23143e75d5ffb2b56f82e100942bba774282976ad6b48443"
+    },
+    {
+      "path": "src/TruckRadio.Data/CentralAsiaGeographyCorrection.cs",
+      "bytes": 4406,
+      "sha256": "ee7fe5db4c121ed66acb0df3018d3692e4a5227a8f5dace0d35871cfe2865859"
+    },
+    {
+      "path": "src/TruckRadio.Data/CountryCatalogs.cs",
+      "bytes": 9918,
+      "sha256": "0720730948e095f0f0d81bee772108ded15ed57998ce4ab4c923c9cf77884615"
+    },
+    {
+      "path": "src/TruckRadio.Data/GeographyPreset.cs",
+      "bytes": 3241,
+      "sha256": "746604cad7be4a8e47b67e627e2172d2b6ea193f23100c321bdefe11fde3e041"
+    },
+    {
+      "path": "src/TruckRadio.Data/JapanGeographyCorrection.cs",
+      "bytes": 2958,
+      "sha256": "4105aa9ecd1bd6826c91c1bcec3477ad99330bc36a2d3ee7038fbaf33c6d39bc"
+    },
+    {
+      "path": "src/TruckRadio.Data/JsonContract.cs",
+      "bytes": 4185,
+      "sha256": "bfbaddf399553d85d74f4a6588caca637c776779544fa09ecb1b1d6c20e44d5a"
+    },
+    {
+      "path": "src/TruckRadio.Data/KazakhstanGeographyAddition.cs",
+      "bytes": 5531,
+      "sha256": "61cdf1e90c403a9a38d8dcaa699528675a5ae57a3cd3357d065d00b6ff8261c6"
+    },
+    {
+      "path": "src/TruckRadio.Data/KyrgyzstanGeographyAddition.cs",
+      "bytes": 4768,
+      "sha256": "2eabb846b2f1c27f1f10bf36ff14a298f21ac317787463bf51a1022e7ad2f2ee"
+    },
+    {
+      "path": "src/TruckRadio.Data/PopulationRadius.cs",
+      "bytes": 1390,
+      "sha256": "896bb2ba528ff99cee6400a8bae817f53ca202386b0dd057249da33439f9c8e8"
+    },
+    {
+      "path": "src/TruckRadio.Data/README.md",
+      "bytes": 2639,
+      "sha256": "d46924c8a751bbf17f79367dbdf6d595da0a2ede6be6d0e0223f907839383e3d"
+    },
+    {
+      "path": "src/TruckRadio.Data/RussiaCoordinatesCorrection.cs",
+      "bytes": 3951,
+      "sha256": "6d274c5ee87f627fd75e8b2761dc3632d3b148cc6c0a4b221fee894112cd7282"
+    },
+    {
+      "path": "src/TruckRadio.Data/TransmitRadioAddition.cs",
+      "bytes": 4402,
+      "sha256": "ffb15a8e523880d59cf0d63b48bb5b0694b409dfbea76e35de97ab622510df1c"
+    },
+    {
+      "path": "src/TruckRadio.Data/TruckRadio.Data.csproj",
+      "bytes": 590,
+      "sha256": "14c5e9a3be2b2e47340fae28e09d088302dcc9a577043ce15b5247279973479d"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/App.xaml",
+      "bytes": 402,
+      "sha256": "6f2dc6e9391069346285b17c6b5d2e80b96b1db5ae5e971213c2b16f4c79bed7"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/App.xaml.cs",
+      "bytes": 8577,
+      "sha256": "cd3061ca3ac6dfb8e78231b443985c6840d6cd0e2999f27b82f353d0beb8c644"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/Assets/TruckRadio-preview.png",
+      "bytes": 3341,
+      "sha256": "9b4908eeb204da3d359d4d576055374f4afb7f51bc800dec291bf21decc43bfb"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/Assets/TruckRadio.ico",
+      "bytes": 8261,
+      "sha256": "5eef51842bf7ddbcb54dd0233224b8f004d85720fc876f66e3f94a79b13d81de"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/AudioFailureJournal.cs",
+      "bytes": 3446,
+      "sha256": "3ce6a6dc19a5dd8300c5ee0986a926cb71a00d9ef8433a5d1d95822b230d7da2"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/AuxiliaryWindow.xaml",
+      "bytes": 9697,
+      "sha256": "1cee467ad5284765934d8be7c384242b79e0e6e5bce87a909f8cc0f00915db6d"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/AuxiliaryWindow.xaml.cs",
+      "bytes": 3263,
+      "sha256": "0abf6c1fa19d6ea6d53d93f10fa2c90c7f1c0de73146568543a5f06aafc0beef"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/BoundedLog.cs",
+      "bytes": 3181,
+      "sha256": "d5fe80ad682641c07dcbc098a2b3a679e569ce7995beb3a42a4fb16e71091ab5"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/DesktopEnvironment.cs",
+      "bytes": 5537,
+      "sha256": "ae0f035a53bb490eaea447b67aa6f03a3310f525a982eea900522142c27ca16d"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/DesktopSettingsStore.cs",
+      "bytes": 6675,
+      "sha256": "96d84589904da4bc3b4e083dc81feba91ac555a5f041e411899abf230233ffa5"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/EnvironmentInterruption.cs",
+      "bytes": 99,
+      "sha256": "0e6fc816f1c9e12fce2e0db8adb2861a784ed01648c8fcd191544fd099024d4c"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/FavoriteStationsStore.cs",
+      "bytes": 3068,
+      "sha256": "6a1b2d2cd060f8e9065939878dbc8739973c198c432559dd844e652cd21dc90c"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/GameConnectionSettings.cs",
+      "bytes": 10919,
+      "sha256": "b5f03d83da233586010a99e1769b6e28010dca055244c724bc8bc180c174aa86"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/GameDiscovery.cs",
+      "bytes": 5901,
+      "sha256": "fb33457dfd6bc694946af02940dbff9996162edd23625d5d7aba2d52e148667e"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/GameExecutable.cs",
+      "bytes": 1785,
+      "sha256": "500bdd34c4149648fad5eae55e2702556bcadf629a9ad2131dd5fb8c3e105940"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/Hotkeys.cs",
+      "bytes": 9865,
+      "sha256": "780d1125df7aa55a605f9520d507a45195f7474deb94532ed8e5e4da0788a83c"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/MainWindow.xaml",
+      "bytes": 7412,
+      "sha256": "51766ee1537ba8e0cafd68ca63f291b05ec5c5eb0d7f2ece26895c61c38fafcb"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/MainWindow.xaml.cs",
+      "bytes": 8143,
+      "sha256": "94aa266e60d8ed815c922f27125ae2ed8ed2c5841d6585a27bc5554c298b04b9"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/PilotProcess.cs",
+      "bytes": 1385,
+      "sha256": "1f1fe66e79a4f32ad4f5e17a7adb0cdd62045d12093ac3ebcb11dbf096ff1a68"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/PlayerWindow.cs",
+      "bytes": 1264,
+      "sha256": "4410e8409f62660a7b199addf158ba9a9595b3ef75bf0e0e32dcaf328d475407"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/README.md",
+      "bytes": 7371,
+      "sha256": "e0e6a306788d951fdcf6440dfc5f82b45b6567a92a8cbc8d4271f4cf15d167fa"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/RadioHudWindow.xaml",
+      "bytes": 2259,
+      "sha256": "e13cae9c9f8fd4ea9db21afc66f44b1f26c821fa415c7afad6da3349ed7410bc"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/RadioHudWindow.xaml.cs",
+      "bytes": 4728,
+      "sha256": "50cebd946a67e81c6dbcdf10a05a9adb432090e9d2c0f2265f5ad5055f9efac8"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/RadioSession.cs",
+      "bytes": 11607,
+      "sha256": "724360fbf2b6c4cd852560cf776a5e10e7d841b3679575dfa9d561879dbcf25c"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/RadioViewModel.cs",
+      "bytes": 43407,
+      "sha256": "b96d69f1160dcfd25e1a18260c56f3e6e088d9d6bedf4329a6752aae5627b98e"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/RunDiagnostics.cs",
+      "bytes": 3377,
+      "sha256": "d19392e89f10a52801f016d193b9662cd846a0a6b5a3d5779df3fd8f6414d008"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/StationReception.cs",
+      "bytes": 1674,
+      "sha256": "cc74d5501621aaaa4a722fd09d5f54e433a14af195f57820e31da394d8bbe891"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/Theme.xaml",
+      "bytes": 16368,
+      "sha256": "f723c915f677377861c52e8925cf2baef953eb056550624b2268ac7b4aea32a6"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/TruckRadio.Desktop.csproj",
+      "bytes": 1178,
+      "sha256": "97b4f463f2df2aa76fe1332b378678062696ff32791ec67854f5c82e530d8943"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/VerifiedStreamFormats.cs",
+      "bytes": 1568,
+      "sha256": "a5302446db90908a1fa2a7212f90019b52063b4ad38b2f919af7a9f909f12b6f"
+    },
+    {
+      "path": "src/TruckRadio.Desktop/app.manifest",
+      "bytes": 594,
+      "sha256": "12c25041ef327cdc248863fdf2d002f23ce95fc202cdeaacbbedfda8b123e359"
+    },
+    {
+      "path": "src/TruckRadio.Domain/CatalogProjection.cs",
+      "bytes": 6629,
+      "sha256": "9ed326f7e9640ec78b19e6d54dace88e71fff21163c5c0d4b838d4ead5d0f192"
+    },
+    {
+      "path": "src/TruckRadio.Domain/Coverage.cs",
+      "bytes": 11237,
+      "sha256": "40033d7a9c86f4c48382ea39b9ff0e8157165219992a214f990c9d557c5e6d55"
+    },
+    {
+      "path": "src/TruckRadio.Domain/LICENSE.md",
+      "bytes": 15938,
+      "sha256": "2728888d62a600aac5c21481270989fe0576311c8c583423e1cf4e87d086db06"
+    },
+    {
+      "path": "src/TruckRadio.Domain/README.md",
+      "bytes": 10770,
+      "sha256": "a020bb70764ccd31b8d4dff67448ed59d4304c980987f0d4ad905995883ec9d1"
+    },
+    {
+      "path": "src/TruckRadio.Domain/Reception.cs",
+      "bytes": 3156,
+      "sha256": "0022eec53f57af23534d5f380846c5f7747d19686ffcfdbc0571b116aa310bcf"
+    },
+    {
+      "path": "src/TruckRadio.Domain/TruckRadio.Domain.csproj",
+      "bytes": 301,
+      "sha256": "92bee13e03562fbdcd471b297af5d9eff17c4c85e588ebb10382e5e8f7916407"
+    },
+    {
+      "path": "src/TruckRadio.LabHost/Program.cs",
+      "bytes": 7906,
+      "sha256": "857e605e556061022871429210021cd34f873b6cda72c6112974aaf2f59334f4"
+    },
+    {
+      "path": "src/TruckRadio.LabHost/README.md",
+      "bytes": 6768,
+      "sha256": "8752534ba2010364de23a9c7a728f1bcff9dd16bb06f02e132591a1ac18a7b3a"
+    },
+    {
+      "path": "src/TruckRadio.LabHost/TruckRadio.LabHost.csproj",
+      "bytes": 391,
+      "sha256": "2949ea8d87c0057f5f6742ae52f69e354e8f5c8af24a5f56e3440932d0433ab8"
+    },
+    {
+      "path": "src/TruckRadio.Telemetry/LegacyTelemetryReader.cs",
+      "bytes": 3337,
+      "sha256": "992aae91e156a5ade494045465159b6ae52006cc905f10a899fc46698265fdda"
+    },
+    {
+      "path": "src/TruckRadio.Telemetry/MappedTelemetryReader.cs",
+      "bytes": 4507,
+      "sha256": "063478bb42c812264bc79ef74430b739920d3da4812f74ab394f6a6bf2238f3f"
+    },
+    {
+      "path": "src/TruckRadio.Telemetry/MappedTelemetrySource.cs",
+      "bytes": 1196,
+      "sha256": "e887dbb2d8741d25be96ea4f6ec07a6d47467cdf3828e103940b1d369cb7d15f"
+    },
+    {
+      "path": "src/TruckRadio.Telemetry/README.md",
+      "bytes": 4673,
+      "sha256": "4df10dee101f1bf68566b77f9883c9e1030bb3ddd6a9009ae4acf6a10c71544c"
+    },
+    {
+      "path": "src/TruckRadio.Telemetry/TelemetryProtocol.cs",
+      "bytes": 4281,
+      "sha256": "9c0991962f6f31aa785cefe7aecc46944ddc49d90fe9c041e5782494e690a05f"
+    },
+    {
+      "path": "src/TruckRadio.Telemetry/TruckRadio.Telemetry.csproj",
+      "bytes": 500,
+      "sha256": "aa669ab03e9aef16d132842c14d763f5ca0c468f7cc152034e948cbe2e107a9c"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/Bridge.cpp",
+      "bytes": 7924,
+      "sha256": "c2b8f677a739758056613d9b83d3b971063151aaebfb4b23745af5bdc41e0791"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/HeadPosition.h",
+      "bytes": 2003,
+      "sha256": "368a0c49737fc043ab7c53adaf089a9fdf165cd5c975e008beb8d9fc840643bc"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/Protocol.h",
+      "bytes": 3329,
+      "sha256": "91e0cdc7b9e370cc5370fd83994337b2081789e9e06247e092e1397a7ac34a5e"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/README.md",
+      "bytes": 5538,
+      "sha256": "a2cf06ef0c1ce26bbda5df920f918ec58bbf2e37008bcd9222d4e8993054eb0d"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/THIRD_PARTY_NOTICES.md",
+      "bytes": 1157,
+      "sha256": "1f734a065c6566545c574c09537ef493d0cd2545a582cc69e4026db8db4cd4f5"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/exports.def",
+      "bytes": 50,
+      "sha256": "59f6329fc879e5d777ebb260fda95f1942cc26d2f22420b88056b6bd6f0df18a"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/scs-sdk-LICENSE.txt",
+      "bytes": 1064,
+      "sha256": "da45ffca18f44f1fd26b4fb8da8767bbf0f052799c60838c1e8fbee4fbe07b50"
+    },
+    {
+      "path": "src/TruckRadio.TelemetryBridge/upstream-LICENSE.txt",
+      "bytes": 1091,
+      "sha256": "bd3179a0f2d786c5f7bfc692d4f517500ee04c4f9612db4509567961b191e57b"
+    },
+    {
+      "path": "tests/application/AutoRecoveryChecks.cs",
+      "bytes": 13176,
+      "sha256": "84cf1111aa3aa7e6edd679089c3d62aca1fad073485a840f76e762998e61b3be"
+    },
+    {
+      "path": "tests/application/AutoSelectionChecks.cs",
+      "bytes": 6971,
+      "sha256": "71417bdc33210c40d427f619cad5e18bf1fb525c321a13c2e76f3407512fdfa5"
+    },
+    {
+      "path": "tests/application/Program.cs",
+      "bytes": 25497,
+      "sha256": "1cc17a65e9bec58316b968ed00968776e0979b6f36f2fcaee43193d0dfc3b7b9"
+    },
+    {
+      "path": "tests/application/ReceptionPauseChecks.cs",
+      "bytes": 3733,
+      "sha256": "9d114f2b528a66caec08a7dc46a07a9305214fb3fd0d57abd496571a3f6a548b"
+    },
+    {
+      "path": "tests/application/TruckRadio.ApplicationChecks.csproj",
+      "bytes": 403,
+      "sha256": "f854bed42d6efbb8b83347db84a4c7e25148c8f6a163cd25b83a0a9bb41a1394"
+    },
+    {
+      "path": "tests/application/run_checks.py",
+      "bytes": 5452,
+      "sha256": "3b4c38b238958de2b75300bbbcd1538cf95c6e8ce70d5323b8ef7485734b4b7f"
+    },
+    {
+      "path": "tests/audio/DnsProbe.cs",
+      "bytes": 3217,
+      "sha256": "634fc72e15b0ba1413348d740f7cf2b4f5039c3e960decd87c572333d019fa23"
+    },
+    {
+      "path": "tests/audio/Program.cs",
+      "bytes": 16344,
+      "sha256": "76ce57018247f8256cff6ad0c6bb5c7ff52f50b6429df72cf3f53c391c807dc2"
+    },
+    {
+      "path": "tests/audio/TruckRadio.AudioChecks.csproj",
+      "bytes": 585,
+      "sha256": "54c7d860f4105403023aaa770e0d71b1f90b08de1c79ed1c4a14ef18ea67e413"
+    },
+    {
+      "path": "tests/audio/fixture_server.py",
+      "bytes": 1336,
+      "sha256": "bd583ce77fdb03ddb63a17e23597b07ad1693331fccf78843562ece1cc7b96cc"
+    },
+    {
+      "path": "tests/audio/run_checks.py",
+      "bytes": 4797,
+      "sha256": "7e177d450cb9eb8265f1c335ba02dbead58455aaa6f95a1303c504c9f84a15a6"
+    },
+    {
+      "path": "tests/bridge/Host.cpp",
+      "bytes": 7641,
+      "sha256": "0d59c65c51b9012fb0a7e3076fccd85205020866451ebf31b449da6c1852b40f"
+    },
+    {
+      "path": "tests/bridge/Program.cs",
+      "bytes": 15051,
+      "sha256": "0d8b4771dfc7f932b51b125f3b24bbb5ec3d417c57810b63b1ec62adffc76cac"
+    },
+    {
+      "path": "tests/bridge/TruckRadio.BridgeChecks.csproj",
+      "bytes": 438,
+      "sha256": "2ca17ce03e425f1d7e69cd336a6cc84415d5507a0648cfb4c060bc8b9add8b3f"
+    },
+    {
+      "path": "tests/bridge/run_checks.py",
+      "bytes": 7238,
+      "sha256": "5c1e9a5c6a71663fd0185d35d52bc77c243367da988672c34a80ec336d525d49"
+    },
+    {
+      "path": "tests/bridge/version.rc",
+      "bytes": 425,
+      "sha256": "ca532b5bcf69c720e9c81518daebfdbcd2a8f450d384c8caf05df503ac00edbf"
+    },
+    {
+      "path": "tests/catalogs/run_verification.py",
+      "bytes": 1118,
+      "sha256": "f17b35b2208bdf7c4a88a6bd54e418b8808974a1be5ddd8942e034609700117c"
+    },
+    {
+      "path": "tests/catalogs/test_import.py",
+      "bytes": 19488,
+      "sha256": "e8d204332f3c24bd55229d08b8423351fe0c52ccbec48f5bd3392df5e24552da"
+    },
+    {
+      "path": "tests/catalogs/test_installed_audit.py",
+      "bytes": 4223,
+      "sha256": "73311d9371b9f19b85af3e86fe0cf58ff32120588364238491c341876230928a"
+    },
+    {
+      "path": "tests/countries/Program.cs",
+      "bytes": 9307,
+      "sha256": "4d99c276f88e2d18a24563a1205c50149a6d9b6511e4eae613f5c6375de256cb"
+    },
+    {
+      "path": "tests/countries/TruckRadio.CountryChecks.csproj",
+      "bytes": 384,
+      "sha256": "a527bb217cc6b4a5bfd5e3f4fabb60de7b7e53fa201bc40432ac81eb78843dc3"
+    },
+    {
+      "path": "tests/desktop/AppearanceChecks.cs",
+      "bytes": 11967,
+      "sha256": "dd114b187e23c02eee067c9435244d2196b2cda7b8e08fda1ebc8589d9d59665"
+    },
+    {
+      "path": "tests/desktop/AudioDiagnosticChecks.cs",
+      "bytes": 14463,
+      "sha256": "39bddaa872dac20441b27c04705c1e5d202f96b35aabe1ffdcdba89f3e3ad934"
+    },
+    {
+      "path": "tests/desktop/AutoFormatChecks.cs",
+      "bytes": 10793,
+      "sha256": "8ef0d4db5e6651984095443b6024e5ef7f2143fefe3c25ed13527e5ede5a44fd"
+    },
+    {
+      "path": "tests/desktop/AutoRecoveryChecks.cs",
+      "bytes": 8083,
+      "sha256": "04219d55f156463aa7302a9526533669cf0a124c7d542e925388664dac050706"
+    },
+    {
+      "path": "tests/desktop/CentralAsiaChecks.cs",
+      "bytes": 5541,
+      "sha256": "450d5fa1ab7530c66c987bc6f93caa6eef5d621d219021856344351e602f2fcf"
+    },
+    {
+      "path": "tests/desktop/CompactControlsChecks.cs",
+      "bytes": 13762,
+      "sha256": "371a34a1cddd175bfe5dba8635dc00386ae8edc0fc74611cc190b5ede94224bc"
+    },
+    {
+      "path": "tests/desktop/ExpandedGeographyChecks.cs",
+      "bytes": 11261,
+      "sha256": "3a1815b984cb41076c87864a6c2a08450393ed9168c2845145a741046fcb1cee"
+    },
+    {
+      "path": "tests/desktop/GameWaitChecks.cs",
+      "bytes": 5190,
+      "sha256": "b5f256bbf7f80ca7a702c880d1beecb20bfc763fa03a69dc5a32e830dc3a74e2"
+    },
+    {
+      "path": "tests/desktop/JapanCorrectionChecks.cs",
+      "bytes": 7569,
+      "sha256": "9af74d903389ef38bc479b99db700506decad4e6430d5df35f47ee6725fdbeb3"
+    },
+    {
+      "path": "tests/desktop/KazakhstanChecks.cs",
+      "bytes": 5648,
+      "sha256": "d998da1811705669d941aafbd46b892741c689a4967c7bb3f6bd4b7098e72fd8"
+    },
+    {
+      "path": "tests/desktop/KyrgyzstanChecks.cs",
+      "bytes": 8558,
+      "sha256": "05b1e391c8482b1f5e79414e3b9e23a955879a5d5ba6f6f9fc3b6244a37f33a3"
+    },
+    {
+      "path": "tests/desktop/NoiseFlickerChecks.cs",
+      "bytes": 6732,
+      "sha256": "ebe675f5e5a62bffa41a76d362d1047844a3852a2f35c4bd63ee3bb7ff4a659d"
+    },
+    {
+      "path": "tests/desktop/OriginalAudioChecks.cs",
+      "bytes": 5542,
+      "sha256": "11160fa7d75a02115258cdc1b2ee6a9ca03b57b3b6b6e9fca90bdbccaf596109"
+    },
+    {
+      "path": "tests/desktop/PilotChecks.cs",
+      "bytes": 5446,
+      "sha256": "846955654bb818ab07b8890739865a89fe5d2df0fe465bafe93e8f0e3646c879"
+    },
+    {
+      "path": "tests/desktop/PlaybackControlChecks.cs",
+      "bytes": 3424,
+      "sha256": "ad554ef0bee675d225091ad13cfc90dd408aa08a1cdb685975c986b42d1713c0"
+    },
+    {
+      "path": "tests/desktop/PopulationRadiusChecks.cs",
+      "bytes": 3903,
+      "sha256": "419b789bc1c48f328a3cd5d880847a403549024b9d098726fcf252d2238d37e2"
+    },
+    {
+      "path": "tests/desktop/Program.cs",
+      "bytes": 30493,
+      "sha256": "85d0902f053aeacd2acbd1cdeaeea44a725a24a06b0b9789f1e265b85ec7a7f5"
+    },
+    {
+      "path": "tests/desktop/PublicAutoFormatChecks.cs",
+      "bytes": 3624,
+      "sha256": "dc80c2b8e4c0068705914cfb9c09033730a7456495f061a2cd041082f5b08f41"
+    },
+    {
+      "path": "tests/desktop/PublicRadioChecks.cs",
+      "bytes": 10333,
+      "sha256": "ba32620dda582a264c7f1fbfbd9dac563c7c3403239029be800e77bf4faf066c"
+    },
+    {
+      "path": "tests/desktop/PublicYleChecks.cs",
+      "bytes": 1770,
+      "sha256": "665d8ef373318247f0e603daa7339475bd7a370ea1f515f8b98f07b78d783c19"
+    },
+    {
+      "path": "tests/desktop/RadioHudChecks.cs",
+      "bytes": 4655,
+      "sha256": "a11560d7b79644ff4ae07b784be3d4d6d2cf02c1d54edc246cb1a63cab35529a"
+    },
+    {
+      "path": "tests/desktop/RussiaCoordinatesChecks.cs",
+      "bytes": 6001,
+      "sha256": "ea4849c9278b000deb87793fcaf1dd82f22e402922009ababa9935da228c8ce6"
+    },
+    {
+      "path": "tests/desktop/SettingsChecks.cs",
+      "bytes": 8480,
+      "sha256": "a6c12b6a1a154566f611661e7b14df291c263da78aaf10d3256a5dca5381bdcd"
+    },
+    {
+      "path": "tests/desktop/SignalStationsChecks.cs",
+      "bytes": 12988,
+      "sha256": "558eb45c42c8adcb2d7bbb7564acce34a172a523f4762749241101e1ec5ddc26"
+    },
+    {
+      "path": "tests/desktop/SourceIsolationChecks.cs",
+      "bytes": 9482,
+      "sha256": "8239e7f8bce10d9fca332be7f5c25218aaa87926c583f0b6486157d91b5fac6d"
+    },
+    {
+      "path": "tests/desktop/StabilityChecks.cs",
+      "bytes": 22953,
+      "sha256": "c4247e697650479fcb6f202c9cbe684a0a3f0c3fd6a6a6d10cab488b5f0011df"
+    },
+    {
+      "path": "tests/desktop/Stage7Checks.cs",
+      "bytes": 14678,
+      "sha256": "8da36b7c99de55d5636900cd53073e43bc9df04213e8d64d8576dfabe07478c2"
+    },
+    {
+      "path": "tests/desktop/StationOrderChecks.cs",
+      "bytes": 7087,
+      "sha256": "b52f47634f928973ab294e56c65d8bcb3819e3e69c57fadf04cb83e60fe76114"
+    },
+    {
+      "path": "tests/desktop/TransmitChecks.cs",
+      "bytes": 9358,
+      "sha256": "6902584f220cd74ad7b99cc484a4ab5b685675152ac500046dad7bf0278d0c35"
+    },
+    {
+      "path": "tests/desktop/TruckRadio.DesktopChecks.csproj",
+      "bytes": 736,
+      "sha256": "10c86e6bd6829e3478294c595355791e7142d34163087565bc3908cba4e2a440"
+    },
+    {
+      "path": "tests/desktop/auto_format_fixture_server.py",
+      "bytes": 3076,
+      "sha256": "fd0dc76c8cb218c3a059d9bd9fec33fad1bb27fe21d2e2747cdc28415ed101fb"
+    },
+    {
+      "path": "tests/desktop/pilot-launcher-checks.ps1",
+      "bytes": 1604,
+      "sha256": "95bb83ed373ea87f179d7e976238fce4b18d2845877dac1bcc5c6bbb3dbd68a4"
+    },
+    {
+      "path": "tests/desktop/prepare_fixtures.py",
+      "bytes": 4815,
+      "sha256": "441134b203f056dc41c0eae289069342038f49380b0e263bf7c0efc4f8954573"
+    },
+    {
+      "path": "tests/desktop/run_audio_diagnostic.py",
+      "bytes": 5205,
+      "sha256": "fae0d7a98f79400f969eefb99f0e631ad28deb9e0dd97023b649b7235989eb15"
+    },
+    {
+      "path": "tests/desktop/run_auto_full_pass.py",
+      "bytes": 3529,
+      "sha256": "391085b6f9eb0507aacc571c462efbf5665cdb4881a732ec6c1df1a533d49c85"
+    },
+    {
+      "path": "tests/desktop/run_auto_selection.py",
+      "bytes": 3736,
+      "sha256": "2c4e6b1d3f108c15802e5327ab0e7bb6eb77bffbdef2d831255503c8a6b9e25f"
+    },
+    {
+      "path": "tests/desktop/run_checks.py",
+      "bytes": 2594,
+      "sha256": "bf309cd492ffbb18175e78cb501759335ddc2f1b61ae19a538b8364d10b4793e"
+    },
+    {
+      "path": "tests/desktop/run_compact_controls.py",
+      "bytes": 5021,
+      "sha256": "742523f3ac5837fb77924253bb5e6033485a99c8ac89be37998939647f4ec8ba"
+    },
+    {
+      "path": "tests/desktop/run_expanded_geography.py",
+      "bytes": 4204,
+      "sha256": "7623034528c057c5990f8954277b9e5262cc98f3f50da845af27a3df172ab74a"
+    },
+    {
+      "path": "tests/desktop/run_game_wait.py",
+      "bytes": 2679,
+      "sha256": "c105ed0696ade90a3d5281627c68c255ec59dc6f76ae9e618a4a0a797ece632f"
+    },
+    {
+      "path": "tests/desktop/run_japan_correction.py",
+      "bytes": 2781,
+      "sha256": "f2e5b272c8aef8f0b956779dbec83e79f7d673ab61b15cbf1223ff2e04396a4a"
+    },
+    {
+      "path": "tests/desktop/run_noise_flicker.py",
+      "bytes": 3350,
+      "sha256": "a30f35dc726cfb434aae277f6db8bc1de7f2b3735c407dda4da2796505eac2c1"
+    },
+    {
+      "path": "tests/desktop/run_original_audio.py",
+      "bytes": 3223,
+      "sha256": "38db2728c0d683867a6a9e3f68f13619e2bbac167774cf5e3bafd666e6cae135"
+    },
+    {
+      "path": "tests/desktop/run_regression.py",
+      "bytes": 2600,
+      "sha256": "83a716ce2c7e0fad39825bf672f7a21e1c7da66d79f9cf8fbeb2c67db4e00319"
+    },
+    {
+      "path": "tests/desktop/run_signal_stations.py",
+      "bytes": 6273,
+      "sha256": "7300ade8d474fb59ab51b97a27c73ce45d5bdb985077216232af462faae1d4a3"
+    },
+    {
+      "path": "tests/desktop/run_stability.py",
+      "bytes": 3314,
+      "sha256": "627441360831b88ba30a8893c1ec66baf76375cf168f67c23d4fa69ca4ea4caa"
+    },
+    {
+      "path": "tests/desktop/run_startup_diagnostic.py",
+      "bytes": 6286,
+      "sha256": "e5a5843f847b329cc60da0a822a1ea4da203350fdde57bb77f02948ab8ff166a"
+    },
+    {
+      "path": "tests/desktop/run_station_order.py",
+      "bytes": 1982,
+      "sha256": "36ef9caa0317d1ac8daf453d330d272813eb82f13741527dfb4a7a4e3a9c5d73"
+    },
+    {
+      "path": "tests/desktop/run_windows_themes.py",
+      "bytes": 5489,
+      "sha256": "c3b2b355d3222a28e9ba5c31ff3476780ad8f6ecffe415a9856d158172df7369"
+    },
+    {
+      "path": "tests/desktop/smoke_start.ps1",
+      "bytes": 1163,
+      "sha256": "de2ffba2bc9766ce310e46f6232d3671cd7b9bf536a5ca91f8207f82c7d9cba2"
+    },
+    {
+      "path": "tests/geography/NuGet.Config",
+      "bytes": 113,
+      "sha256": "2142cfb2dfa2c7feefbe40fabcc68b0dfecadafa99a1db9b70239d977cf2a7ef"
+    },
+    {
+      "path": "tests/geography/Program.cs",
+      "bytes": 20260,
+      "sha256": "13517198b600cc18746f156f2d91290fccd06dcf24810f7831f775e993037e14"
+    },
+    {
+      "path": "tests/geography/TruckRadio.GeographyChecks.csproj",
+      "bytes": 411,
+      "sha256": "85cb62bae406e67798b9a97322c72af74eb2762f34e2d8d421714d1229b29cb1"
+    },
+    {
+      "path": "tests/geography/cases.json",
+      "bytes": 76735,
+      "sha256": "f721e97b8ee3409f44872e44c033a2f336db696ba7515fbea16037cd8d962d73"
+    },
+    {
+      "path": "tests/geography/coordinate-candidates.json",
+      "bytes": 10682,
+      "sha256": "6080fc8c0c92bb5f9b33785ae092ac183ee62737e55d75d35dc3f4e372bcc9e7"
+    },
+    {
+      "path": "tests/geography/generate_cases.py",
+      "bytes": 8517,
+      "sha256": "3a5b90e7b891383ba2d6b38bb618373f581c0cbf45c82a93c665a92de60e212f"
+    },
+    {
+      "path": "tests/geography/prepare_coordinates.py",
+      "bytes": 2411,
+      "sha256": "1040ef32b003ff76cf8985f1efa5ed57bd736939d358c03ce841606141586ad6"
+    },
+    {
+      "path": "tests/geography/run_checks.py",
+      "bytes": 3162,
+      "sha256": "72baabf4b7ace697b39c8628a9b68f32a3f712ae1ec59607e7020bc57be34ea3"
+    },
+    {
+      "path": "tests/geography/upstream_oracle.cjs",
+      "bytes": 6238,
+      "sha256": "af9317bc765d7006adafd99697c0b9dfc1bcdd0cbbc6963ede928891f05abd38"
+    },
+    {
+      "path": "tests/host/run_checks.py",
+      "bytes": 14349,
+      "sha256": "9f4ded390137b6d7cad06444540dc98780abec69a5cc5ea1bab957cfbe971e85"
+    },
+    {
+      "path": "tests/mixer/Program.cs",
+      "bytes": 13941,
+      "sha256": "9c888650186ea35474b09de9b65f26cb0a763d07455b27ee9a88a6d42aa6be39"
+    },
+    {
+      "path": "tests/mixer/TruckRadio.MixerChecks.csproj",
+      "bytes": 549,
+      "sha256": "29c539cfb76c6a3f1cf4defef69412ad75373db722a96728b2a86154b7311d7d"
+    },
+    {
+      "path": "tests/mixer/fixture_server.py",
+      "bytes": 1237,
+      "sha256": "c66515a1ce07130a23177aaa85a38a37d59895a6fd6121067490838e2d6e1fe1"
+    },
+    {
+      "path": "tests/mixer/run_checks.py",
+      "bytes": 5118,
+      "sha256": "0d4f39ca5571d5a100083bf6b437fb3e6ab52dd59a9104ae129a8545d6394dc3"
+    },
+    {
+      "path": "tests/mixer/upstream_oracle.cjs",
+      "bytes": 2858,
+      "sha256": "5150193579cd8ac7bfa9523ea167bde66fec48c78b60e4ac49dccfeafb7e6527"
+    },
+    {
+      "path": "tests/output/Program.cs",
+      "bytes": 4748,
+      "sha256": "b96048478f852b9deabf939a800814c86676c18bd91c8001956d9107308a78bf"
+    },
+    {
+      "path": "tests/output/TruckRadio.OutputChecks.csproj",
+      "bytes": 422,
+      "sha256": "1b97877244f525ff769985236acdbacb0dc003bd3839d03a33fad6c1a41746ae"
+    },
+    {
+      "path": "tests/output/finalize_evidence.py",
+      "bytes": 3506,
+      "sha256": "0d9494bc2987a711e57a1e70a32637fe2c74c8503f600efa79629e8f3082221d"
+    },
+    {
+      "path": "tests/output/fixture_server.py",
+      "bytes": 662,
+      "sha256": "0ed5a1bb42cbe5d07690d73dd3af8bdeaef0d7b60dc20d2858c164650ec0b35e"
+    },
+    {
+      "path": "tests/output/run_checks.py",
+      "bytes": 2036,
+      "sha256": "40556b545f88d781f61d46c79ac7dd8e9ed06cbaa1378bd04056cc99ad2404ed"
+    },
+    {
+      "path": "tests/output/run_regression.py",
+      "bytes": 1955,
+      "sha256": "aa83b02b06b502e61bf72f44a56dcfce88511e8eae13d5b05c3dea659d3ade42"
+    },
+    {
+      "path": "tests/portable-data/InventoryReleaseChecks.cs",
+      "bytes": 7268,
+      "sha256": "990ff2d9c0b33924f7d1287716316dd779c253c0c29ab90f2f96c33d1f7d9ddb"
+    },
+    {
+      "path": "tests/portable-data/Program.cs",
+      "bytes": 2322,
+      "sha256": "a3205e9f0ecbccf1f4f5028ed0c3dcfa603dbd6578b495ea1f85d3326442a235"
+    },
+    {
+      "path": "tests/portable-data/TruckRadio.PortableDataChecks.csproj",
+      "bytes": 522,
+      "sha256": "418d06c7c9da6897e91dac98049da418ce692becd7e9acac36675a9e5bcdcd57"
+    },
+    {
+      "path": "tests/portable-data/WorldReleaseChecks.cs",
+      "bytes": 6041,
+      "sha256": "70be350ec34a7d958ecab21b2f22c26b26a77646db2bba525afe60abc438a2e1"
+    },
+    {
+      "path": "tests/portable/ConnectionChecks.cs",
+      "bytes": 12144,
+      "sha256": "7607e7d03dd90c88daaf4df73c390c1e4bf329e835953e0c1d334a4b0e954b78"
+    },
+    {
+      "path": "tests/portable/ConnectionChecks.csproj",
+      "bytes": 714,
+      "sha256": "ec52f89fb5c01ea64e7abba91c057333d9d22877dc9a927e6caee5d65d463431"
+    },
+    {
+      "path": "tests/portable/PackageProbe.csproj",
+      "bytes": 1342,
+      "sha256": "a0bb46bcbf92188fd38f2d80950db8ab071dcda2fa64fdb1343f9e6b0e437526"
+    },
+    {
+      "path": "tests/portable/Program.cs",
+      "bytes": 3989,
+      "sha256": "8a44f4dd3ede7cd50d6035da088377275850dace352d71d50b3639e1ac783055"
+    },
+    {
+      "path": "tests/portable/run_checks.py",
+      "bytes": 8048,
+      "sha256": "26d2fefb6eb25730fb0d569b30966d0dd3e99a41030c5bb5cbd7a0c8894583e1"
+    },
+    {
+      "path": "tests/portable/run_connections.py",
+      "bytes": 2057,
+      "sha256": "7a51f78a9427376c3d8acf5cc769d70cede8767ff36706209195563904940a29"
+    },
+    {
+      "path": "tests/reception-profile/Program.cs",
+      "bytes": 285,
+      "sha256": "cabaf7299c93639cd42604c2d168760910ae05f883d3c1ba5d049c0a4793c569"
+    },
+    {
+      "path": "tests/reception-profile/ReceptionProfileChecks.cs",
+      "bytes": 11587,
+      "sha256": "cba6e298d3d041ea48bf7b260531e40220fd265642796b1936554cd1073accb5"
+    },
+    {
+      "path": "tests/reception-profile/TruckRadio.ReceptionProfileChecks.csproj",
+      "bytes": 587,
+      "sha256": "25cdf8b9decf48e530ca2bbca37f33e419cefe069622e39761d0c8f55b00986b"
+    },
+    {
+      "path": "tests/stage6/check_rollback_copy.py",
+      "bytes": 2562,
+      "sha256": "4de7dc1e724f7f6046fa6d58018325dcb32b5a8189e557392451817175f8b0d3"
+    },
+    {
+      "path": "tests/stage6/run_offline_checks.py",
+      "bytes": 5176,
+      "sha256": "55373d8a8cf7080274e66a7a4636f1a4ddf183dfb2d12dfce78634da03820cfe"
+    },
+    {
+      "path": "tests/stage7/fixture_server.py",
+      "bytes": 1445,
+      "sha256": "c14c1f3e3c8f47482800160f7b583f562c6c2a02ee67281bc18d5f10a455d69c"
+    },
+    {
+      "path": "tests/stage7/prepare_runtime.py",
+      "bytes": 1782,
+      "sha256": "40721150380d64364efe95e6cc254f1bd9aad58846b3563c94786de50ddb0dba"
+    },
+    {
+      "path": "tests/stage7/run_checks.py",
+      "bytes": 4092,
+      "sha256": "d8ffb89ca44cb33e79c98a6d5a7a97346e0618960ff63adb51331ad62a47789c"
+    },
+    {
+      "path": "tests/stage7/summarize.py",
+      "bytes": 2804,
+      "sha256": "82054e0ee3e37338bfc0e7797a9a74d21cac244c59a6e6f967b0b8c25d0f3360"
+    },
+    {
+      "path": "tests/telemetry/LabPublisher.cs",
+      "bytes": 4090,
+      "sha256": "115236cc039e8ad07d407472ff74d8f0779e6f436ba581fa718a1a1ee33712ce"
+    },
+    {
+      "path": "tests/telemetry/Program.cs",
+      "bytes": 24857,
+      "sha256": "af475bfde9ca69b2d0bf456ff303dd55e45930bb7ea26edea486c4bb43a15c07"
+    },
+    {
+      "path": "tests/telemetry/TruckRadio.TelemetryChecks.csproj",
+      "bytes": 486,
+      "sha256": "47e2c583fc540fb6fa89c160775edc0c6d445aa382c5f64a5f60b2b1a950811b"
+    },
+    {
+      "path": "tests/telemetry/WriterProcess.cs",
+      "bytes": 1939,
+      "sha256": "48c667384385eb4d4f038de183175ef86b39a3a8e8a3036c8065856a2aca5c16"
+    },
+    {
+      "path": "tests/telemetry/run_checks.py",
+      "bytes": 5146,
+      "sha256": "ac65ff9081bf751a7abfa89a660607a096d9b789af27ce6751db6510587b3c2b"
+    },
+    {
+      "path": "tools/audio/prepare_original_audio.py",
+      "bytes": 1483,
+      "sha256": "da76db34ba65245b5e0aacc67fba0b9b0b080e1c496272c735b9fec10581e92b"
+    },
+    {
+      "path": "tools/catalog-import/README.md",
+      "bytes": 11196,
+      "sha256": "2aa450a7f92ec977d52636969491271920e501a3a526c17cd311fdb4503fd93e"
+    },
+    {
+      "path": "tools/catalog-import/catalog_import.py",
+      "bytes": 24741,
+      "sha256": "adb656d2281fa8ff99f940d5142b69d6b136c405a171b54d16ec20f558f16c92"
+    },
+    {
+      "path": "tools/catalog-import/contracts.py",
+      "bytes": 8454,
+      "sha256": "5baacb8d33b5c5b96e2a168f52e7f7e53ae7ef353ce74e7691e0daf76f702fa5"
+    },
+    {
+      "path": "tools/catalog-import/js_data.py",
+      "bytes": 7532,
+      "sha256": "81b1dc8c7a262f2635e80205e178fa5a527dd4b8448f0101fedb5e37c1036de8"
+    },
+    {
+      "path": "tools/portable/NuGet.Config",
+      "bytes": 188,
+      "sha256": "8245649fd16bfe2b6cf0faff42e39f2199769cb7c90b72074c96cf98b48b132e"
+    },
+    {
+      "path": "tools/portable/README.txt",
+      "bytes": 3782,
+      "sha256": "a7b3bf5eca8c47816479cc30f35c6265a2c9b4daaeb5e44a16ee3fb3175447d1"
+    },
+    {
+      "path": "tools/portable/audio-lock.json",
+      "bytes": 480,
+      "sha256": "dd9a5b5f2bcb6a03687421072abdca7ec5b07b43fe63a3ec961baa9a052762d0"
+    },
+    {
+      "path": "tools/portable/build.py",
+      "bytes": 10591,
+      "sha256": "26e36467d35a703ae4906f81fdc33524c874ec34daf5d3dcea4773dd7d03ef1b"
+    },
+    {
+      "path": "tools/portable/make_icon.ps1",
+      "bytes": 2510,
+      "sha256": "2328fdc9f3bfaa79f50572613ce9ba6df3c228d8a047a371906f0a1af23350b3"
+    },
+    {
+      "path": "tools/portable/runtime-lock.json",
+      "bytes": 1806,
+      "sha256": "081c5d8dc0c13f3cf9f1c6f1c2d6a60ff8a039a17b33371aa3498c93fccd1fc6"
+    },
+    {
+      "path": "tools/portable/ПРОВЕРКА.txt",
+      "bytes": 2725,
+      "sha256": "b84b8c69466d9b275353c2fd5288c95547456d11a5857dcb5d0583b690257149"
+    },
+    {
+      "path": "tools/portable/ТЕЛЕМЕТРИЯ.txt",
+      "bytes": 5928,
+      "sha256": "7bf37552344861737c9170d9f9dddb05b04d4938f4678401528542c37853b03e"
+    },
+    {
+      "path": "tools/release/binding-rebuild/ModifiedLibVLCSharp.csproj",
+      "bytes": 1232,
+      "sha256": "45e0a03f39d4825955732056b9dfa1cff6a52093025681f86d7b9002777b13dd"
+    },
+    {
+      "path": "tools/release/binding-rebuild/ReplacementProbe.cs",
+      "bytes": 407,
+      "sha256": "31ec8388171c716c68b179736959a8bda1608a95894ba58a64b23881afe03fd1"
+    },
+    {
+      "path": "tools/release/package_preview.py",
+      "bytes": 6595,
+      "sha256": "70d07ae816bb951ee27105be7d149fb59df6b443fdea08d67d70a15ab500c6f2"
+    },
+    {
+      "path": "tools/release/prepare_review.py",
+      "bytes": 6169,
+      "sha256": "b6de0932312af5b11498fe0b470cbf10a36c3a41bb86e2b847ea082f43fdb7bf"
+    }
+  ],
+  "excluded": []
+}

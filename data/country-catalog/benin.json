@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "benin",
+  "regions": [
+    {
+      "id": "ets2:region:benin",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+      "operation": "add",
+      "name": "Radio Bénin ORTB",
+      "regionId": "ets2:region:benin",
+      "regionName": "Бенин",
+      "url": "https://listen.radioking.com/radio/47608/stream/84430"
+    },
+    {
+      "id": "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49",
+      "operation": "add",
+      "name": "Atlantic FM ORTB",
+      "regionId": "ets2:region:benin",
+      "regionName": "Бенин",
+      "url": "https://listen.radioking.com/radio/613798/stream/675604"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:0679a76d-fb87-57a0-b55f-ce1b2362f923",
+      "name": "Allada",
+      "operation": "add",
+      "gameName": "allada",
+      "regionId": "ets2:region:benin",
+      "x": -81257.2265625,
+      "z": 264357.515625,
+      "population": 23287,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:ef573277-72d0-5097-a4d6-488c4baaf0c2",
+      "name": "Bohicon",
+      "operation": "add",
+      "gameName": "bohicon",
+      "regionId": "ets2:region:benin",
+      "x": -80432.88671875,
+      "z": 261356.41796875,
+      "population": 93744,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:7de66a62-1e9a-5e1a-b330-844bcd2ba130",
+      "name": "Abomey-Calavi",
+      "operation": "add",
+      "gameName": "calavi",
+      "regionId": "ets2:region:benin",
+      "x": -79956.9375,
+      "z": 266741.8515625,
+      "population": 117824,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:07e0964e-a097-52e7-baef-2eeefa570812",
+      "name": "Cotonou",
+      "operation": "add",
+      "gameName": "cotonou",
+      "regionId": "ets2:region:benin",
+      "x": -80176.015625,
+      "z": 267627.66796875,
+      "population": 679012,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:250ea828-1c83-56d9-b7a9-389bb22a6e17",
+      "name": "Dassa-Zoumé",
+      "operation": "add",
+      "gameName": "dassa",
+      "regionId": "ets2:region:benin",
+      "x": -77069.31640625,
+      "z": 257820.359375,
+      "population": 29461,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:7745d316-41a5-5b84-bc80-6cb4ffd6b353",
+      "name": "Porto-Novo",
+      "operation": "add",
+      "gameName": "porto_novo",
+      "regionId": "ets2:region:benin",
+      "x": -75339.8125,
+      "z": 264729.421875,
+      "population": 264320,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:833de7ce-33cf-59b4-92da-a41283de9333",
+      "name": "Akassato",
+      "operation": "add",
+      "gameName": "akassato",
+      "regionId": "ets2:region:benin",
+      "x": -79736.95703125,
+      "z": 265902.59375,
+      "population": 7058,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:50ca669e-7549-543f-9c1d-72003ce06bfd",
+      "name": "Gbeto",
+      "operation": "add",
+      "gameName": "gbeto",
+      "regionId": "ets2:region:benin",
+      "x": -81159.5703125,
+      "z": 267769.76953125,
+      "population": 162034,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    },
+    {
+      "id": "city:42c0a9b9-4fc1-5c6a-b020-9baaef7fa2e0",
+      "name": "Sedje",
+      "operation": "add",
+      "gameName": "sedje",
+      "regionId": "ets2:region:benin",
+      "x": -79712.05859375,
+      "z": 263978.35546875,
+      "population": 106913,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60f73e8a-c739-521e-b34e-0f1ef175e5fd",
+        "station:310bbca6-6c02-5bfe-a3a4-ed684b99be49"
+      ]
+    }
+  ]
+}

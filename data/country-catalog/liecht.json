@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "liecht",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:e992d4ff-2eb9-5c22-9ec3-0be529ac87a4",
+      "gameName": "vaduz",
+      "regionId": "ets2:region:liecht",
+      "x": -3865.21,
+      "z": 18906.6,
+      "relativeWhitenoise": 0.7,
+      "operation": "update",
+      "population": 6032,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

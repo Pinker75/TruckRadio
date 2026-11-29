@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "chad",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:1ca80590-5801-54ed-8411-ce819253efc6",
+      "gameName": "adre",
+      "regionId": "ets2:region:chad",
+      "x": 62303.7,
+      "z": 219326.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 40000,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:1dfa2f67-34b4-5327-8370-428061d23ab1",
+      "gameName": "djermaya",
+      "regionId": "ets2:region:chad",
+      "x": 18269.1,
+      "z": 227162.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1765,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6b9b82c1-ebbf-51a6-9f1c-4e2e89602727",
+      "gameName": "zouar",
+      "regionId": "ets2:region:chad",
+      "x": 22514.6,
+      "z": 167265.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 866,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:8480fb1a-af13-5f14-8051-02410e8087e9",
+      "gameName": "oumhadjer",
+      "regionId": "ets2:region:chad",
+      "x": 48705.9,
+      "z": 221926.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 26552,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:8e55b8ba-2c86-56e3-8857-8844b88a1241",
+      "gameName": "ndjamena",
+      "regionId": "ets2:region:chad",
+      "x": 16930.4,
+      "z": 230822.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1521900,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:acff8049-84d8-57b9-9177-62990ecd8970",
+      "gameName": "atiabroki",
+      "regionId": "ets2:region:chad",
+      "x": 39798.3,
+      "z": 222563.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 20902,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:bb2baf28-e536-5e64-96c9-693d65b102f8",
+      "gameName": "massakory",
+      "regionId": "ets2:region:chad",
+      "x": 22076.8,
+      "z": 221462.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 27954,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:bfe68b3d-1852-5be2-8d0b-54155f4457c4",
+      "gameName": "abeche",
+      "regionId": "ets2:region:chad",
+      "x": 56089.5,
+      "z": 217868.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 152107,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:fb0e9d2c-662f-52fa-b0ce-b36636c7bbb2",
+      "gameName": "faya",
+      "regionId": "ets2:region:chad",
+      "x": 39661.2,
+      "z": 180104.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 30800,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

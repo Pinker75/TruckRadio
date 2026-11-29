@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "guatemala",
+  "regions": [
+    {
+      "id": "ets2:region:guatemala",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:36ec4d98-1bad-5b81-8c32-e7fc6de9540f",
+      "operation": "add",
+      "name": "Stereo Bahía 107.9 FM",
+      "regionId": "ets2:region:guatemala",
+      "regionName": "Гватемала",
+      "url": "https://sh4.radioonlinehd.com:8541/stream"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:d41b420e-2f46-5839-9cf1-079929c3aadc",
+      "name": "Puerto Barrios",
+      "operation": "add",
+      "gameName": "p_barrios",
+      "regionId": "ets2:region:guatemala",
+      "x": -458876.67578125,
+      "z": -191139.70703125,
+      "population": 33212,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:36ec4d98-1bad-5b81-8c32-e7fc6de9540f"
+      ]
+    }
+  ]
+}

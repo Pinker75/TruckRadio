@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "cameroon",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:0b3f75da-0c7e-5733-bcda-c114f121950c",
+      "name": "Tcholliré",
+      "operation": "add",
+      "gameName": "tchollire",
+      "regionId": "ets2:region:cameroon",
+      "x": 6927.76953125,
+      "z": 260506.84375,
+      "population": 10000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:b376b2a1-3a4d-570c-a381-23f2374f0507",
+      "name": "Touboro",
+      "operation": "add",
+      "gameName": "touboro",
+      "regionId": "ets2:region:cameroon",
+      "x": 15870.234375,
+      "z": 264210.09765625,
+      "population": 18583,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:09398441-d0f4-53ab-851e-b4406c09bc46",
+      "gameName": "kousseri",
+      "regionId": "ets2:region:cameroon",
+      "x": 15870.5,
+      "z": 232127.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 111727,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:4de7ef95-392b-53cf-a907-08173435d766",
+      "name": "Tchamba",
+      "operation": "add",
+      "gameName": "tchamba",
+      "regionId": "ets2:region:cameroon",
+      "x": 83.765625,
+      "z": 258509.3125,
+      "population": 1768,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    }
+  ]
+}

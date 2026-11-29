@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "papua-new-guinea",
+  "regions": [
+    {
+      "id": "ets2:region:papuang",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:8a6d57e5-f443-533b-b4cc-7bad1aeaf84b",
+      "operation": "add",
+      "name": "Laif FM 98.3",
+      "regionId": "ets2:region:papuang",
+      "regionName": "Папуа — Новая Гвинея",
+      "url": "https://streams3.vision.org.au/png.aac"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:29f97058-20c6-59f8-a11c-4a75a9e4af60",
+      "name": "Daru",
+      "operation": "add",
+      "gameName": "daru",
+      "regionId": "ets2:region:papuang",
+      "x": 668691.0390625,
+      "z": -382022.3125,
+      "population": 15142,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:8a6d57e5-f443-533b-b4cc-7bad1aeaf84b"
+      ]
+    },
+    {
+      "id": "city:35ddd52a-7202-5ba0-b803-6d44a0349949",
+      "name": "Vanimo",
+      "operation": "add",
+      "gameName": "vanimo",
+      "regionId": "ets2:region:papuang",
+      "x": 616606.91796875,
+      "z": -356128.6171875,
+      "population": 13970,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:8a6d57e5-f443-533b-b4cc-7bad1aeaf84b"
+      ]
+    }
+  ]
+}

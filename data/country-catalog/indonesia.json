@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "indonesia",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:35e2d05e-65b1-534d-948e-0979e056f835",
+      "gameName": "merak",
+      "regionId": "ets2:region:indonesia",
+      "x": 618216.3,
+      "z": -60068.41,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": true,
+      "stationIds": null
+    },
+    {
+      "id": "city:6455db3c-ca8e-5d41-84c4-3cfddd38f1ac",
+      "gameName": "depok",
+      "regionId": "ets2:region:indonesia",
+      "x": 626196.8,
+      "z": -65210.17,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 2167961,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:98a22abb-e16c-57b2-b988-4af0f0b28cf5",
+      "gameName": "serpong",
+      "regionId": "ets2:region:indonesia",
+      "x": 625214.7,
+      "z": -64305.92,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": true,
+      "stationIds": null
+    },
+    {
+      "id": "city:b0b58247-8722-521c-9b93-e53aaf2d70da",
+      "gameName": "bekasi",
+      "regionId": "ets2:region:indonesia",
+      "x": 624052.4,
+      "z": -68191.47,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 2648272,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:d212ffba-991d-512c-b716-c22fb209fe9e",
+      "gameName": "bogor",
+      "regionId": "ets2:region:indonesia",
+      "x": 627204.2,
+      "z": -64102.55,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1083776,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:d392b86a-37a2-5f88-8ccb-6e2334336364",
+      "gameName": "jakarta",
+      "regionId": "ets2:region:indonesia",
+      "x": 623356.9,
+      "z": -65776.02,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 10724330,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:deb7a79a-3003-50b6-ac99-299ebc9f97fe",
+      "gameName": "cilegon",
+      "regionId": "ets2:region:indonesia",
+      "x": 619419.6,
+      "z": -58596.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 460400,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:e549bc35-cb6d-5edb-bccd-4ba667169f68",
+      "gameName": "tangerang",
+      "regionId": "ets2:region:indonesia",
+      "x": 623137.9,
+      "z": -63514.29,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1971650,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

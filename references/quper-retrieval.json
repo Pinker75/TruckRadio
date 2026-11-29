@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-11-07",
+  "lists": [
+    {
+      "url": "https://qupersimulator.ru/profiles/1.61/mega-boosty-map-161.txt",
+      "file": "quper-mega-boosty-map-161.txt",
+      "bytes": 18121,
+      "sha256": "5761b755e7e5eca7444c87444c3a0bbbd4e751133a8200bf6f72517765dfabbb",
+      "lines": 261
+    },
+    {
+      "url": "https://qupersimulator.ru/profiles/1.61/mega-boosty-map-161m.txt",
+      "file": "quper-mega-boosty-map-161m.txt",
+      "bytes": 34610,
+      "sha256": "7f83b714c1fa0fe88c81761f9fd3e1ead5b0ea129170ba8f78c78df9b147aff7",
+      "lines": 472
+    }
+  ]
+}

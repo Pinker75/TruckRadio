@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "tajikistan",
+  "regions": [
+    {
+      "id": "ets2:region:tajikistan",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:c0b57692-0328-51d3-bcf5-2745ef96f8bd",
+      "operation": "update",
+      "gameName": "dushanbe",
+      "regionId": "ets2:region:tajikistan",
+      "x": 239351.0,
+      "z": -16971.4,
+      "relativeWhitenoise": 1,
+      "population": 1267500,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:784b494b-4ed2-5272-9f41-a10b1febe1a7",
+      "operation": "update",
+      "gameName": "dzhiland",
+      "regionId": "ets2:region:tajikistan",
+      "x": 255000.0,
+      "z": -24846.3,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:7cd2fad5-1ac7-5688-861c-16e84ce7dd07",
+      "operation": "update",
+      "gameName": "karakul",
+      "regionId": "ets2:region:tajikistan",
+      "x": 253093.0,
+      "z": -34041.0,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:64c112d7-0d50-5aef-8c86-100cc39f2c0e",
+      "operation": "update",
+      "gameName": "komsomolabad",
+      "regionId": "ets2:region:tajikistan",
+      "x": 242387.0,
+      "z": -22163.7,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:e9c8d5c0-a72d-5acc-93c0-94469c2e5699",
+      "operation": "update",
+      "gameName": "murghab",
+      "regionId": "ets2:region:tajikistan",
+      "x": 257792.0,
+      "z": -31818.9,
+      "relativeWhitenoise": 1,
+      "population": 8500,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6aeae65e-14c0-52e1-ae56-2a1b51817d0c",
+      "operation": "update",
+      "gameName": "rushon",
+      "regionId": "ets2:region:tajikistan",
+      "x": 250399.0,
+      "z": -22221.0,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:d9aef6cc-8d06-5dbd-abcd-0317a78ee1f6",
+      "operation": "update",
+      "gameName": "saghirdasht",
+      "regionId": "ets2:region:tajikistan",
+      "x": 245524.0,
+      "z": -23133.2,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:b43fb61b-6e7c-5b62-b6fd-f8a853735236",
+      "operation": "update",
+      "gameName": "tojikobod",
+      "regionId": "ets2:region:tajikistan",
+      "x": 243820.0,
+      "z": -25586.5,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

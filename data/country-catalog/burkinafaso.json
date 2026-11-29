@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "burkinafaso",
+  "regions": [
+    {
+      "id": "ets2:region:burkinafaso",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:89bfde5c-0111-5dee-bb3d-267951c0f540",
+      "operation": "add",
+      "name": "Radio Biwi Inter",
+      "regionId": "ets2:region:burkinafaso",
+      "regionName": "Буркина-Фасо",
+      "url": "https://sonic.mediacp.eu/8040/;"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:647258f0-981e-5c8d-b86e-3d5da684031b",
+      "name": "Dédougou",
+      "operation": "add",
+      "gameName": "dedougou",
+      "regionId": "ets2:region:burkinafaso",
+      "x": -108209.40625,
+      "z": 214402.1171875,
+      "population": 63617,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:89bfde5c-0111-5dee-bb3d-267951c0f540"
+      ]
+    },
+    {
+      "id": "city:2f5a0b18-2e68-5ac1-85f5-57208efd36f0",
+      "name": "Fada N’Gourma",
+      "operation": "add",
+      "gameName": "fadangourma",
+      "regionId": "ets2:region:burkinafaso",
+      "x": -83017.07421875,
+      "z": 223663.23828125,
+      "population": 73200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:89bfde5c-0111-5dee-bb3d-267951c0f540"
+      ]
+    },
+    {
+      "id": "city:d10c4010-5ac8-5ee3-9d54-17448816dc67",
+      "name": "Koudougou",
+      "operation": "add",
+      "gameName": "koudougou",
+      "regionId": "ets2:region:burkinafaso",
+      "x": -103171.20703125,
+      "z": 218098.9609375,
+      "population": 160239,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:89bfde5c-0111-5dee-bb3d-267951c0f540"
+      ]
+    },
+    {
+      "id": "city:37dfc0ef-7925-5e16-b385-190225d2b0a8",
+      "name": "Koupéla",
+      "operation": "add",
+      "gameName": "koupela",
+      "regionId": "ets2:region:burkinafaso",
+      "x": -89695.3359375,
+      "z": 221991.75,
+      "population": 49372,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:89bfde5c-0111-5dee-bb3d-267951c0f540"
+      ]
+    },
+    {
+      "id": "city:3be7f888-41f9-57e1-afcd-6670caced893",
+      "name": "Ouagadougou",
+      "operation": "add",
+      "gameName": "ouagadougou",
+      "regionId": "ets2:region:burkinafaso",
+      "x": -96699.9921875,
+      "z": 218379.78515625,
+      "population": 2415266,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:89bfde5c-0111-5dee-bb3d-267951c0f540"
+      ]
+    },
+    {
+      "id": "city:062ea293-df62-5fff-ab67-5d3b9e64773b",
+      "name": "Ouahigouya",
+      "operation": "add",
+      "gameName": "ouahigouya",
+      "regionId": "ets2:region:burkinafaso",
+      "x": -100550.609375,
+      "z": 209193.3984375,
+      "population": 124587,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:89bfde5c-0111-5dee-bb3d-267951c0f540"
+      ]
+    },
+    {
+      "id": "city:6821ef15-a9da-5834-9fb5-94b4ac883382",
+      "name": "Yako",
+      "operation": "add",
+      "gameName": "yako",
+      "regionId": "ets2:region:burkinafaso",
+      "x": -100358.4296875,
+      "z": 214251.33984375,
+      "population": 38679,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:89bfde5c-0111-5dee-bb3d-267951c0f540"
+      ]
+    }
+  ]
+}

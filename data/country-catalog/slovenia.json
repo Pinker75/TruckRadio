@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "slovenia",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:6e4ab9f1-a0de-5438-a254-f2c4f7dfdb78",
+      "gameName": "novo mesto",
+      "regionId": "ets2:region:slovenia",
+      "x": 16812.72,
+      "z": 27789.35,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 24741,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:933da4b1-3dac-50db-a061-3a9eca922c2b",
+      "gameName": "ljubljana",
+      "regionId": "ets2:region:slovenia",
+      "x": 15398.1,
+      "z": 25965.21,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 293244,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:9d465395-7b0f-5ef7-b178-7ae495553ecf",
+      "gameName": "villach",
+      "regionId": "ets2:region:slovenia",
+      "x": 11001.2,
+      "z": 25584.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 66051,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:dfb1c12e-a025-506f-9048-74bb626c5335",
+      "gameName": "maribor",
+      "regionId": "ets2:region:slovenia",
+      "x": 18694.5,
+      "z": 23210.31,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 98097,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:f99c6052-0277-53a0-949c-277f466bb5b3",
+      "gameName": "koper",
+      "regionId": "ets2:region:slovenia",
+      "x": 11233.91,
+      "z": 29456.66,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 26579,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

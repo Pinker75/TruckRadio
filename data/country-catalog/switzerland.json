@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "switzerland",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:027ec83b-259a-5d7e-a0a4-353a6e721226",
+      "gameName": "susten",
+      "regionId": "ets2:region:switzerland-de",
+      "x": -11173.92,
+      "z": 23683.05,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": false,
+      "stationIds": null,
+      "populationUpperBound": 4349
+    },
+    {
+      "id": "city:08c3d7ec-93e9-5ca5-9073-7cfaef403385",
+      "gameName": "airolo",
+      "regionId": "ets2:region:switzerland-it",
+      "x": -7945.0,
+      "z": 22977.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1443,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:4b6c0aa6-3123-5210-946b-9135d08fd3bf",
+      "gameName": "domat",
+      "regionId": "ets2:region:switzerland-de",
+      "x": -4810.898,
+      "z": 21044.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 8428,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:602e561a-0db5-50cf-b473-cb4a7169cb9f",
+      "gameName": "zurich",
+      "regionId": "ets2:region:switzerland-de",
+      "x": -8473.81,
+      "z": 17968.5,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 440935,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:63946bba-e1be-5580-8bc2-53f37cb9cec7",
+      "gameName": "bern",
+      "regionId": "ets2:region:switzerland-fr",
+      "x": -12730.8,
+      "z": 20130.1,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 138562,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:b9a28d28-dbd6-5a7a-8e0b-7dcbc2c9948f",
+      "gameName": "basel",
+      "regionId": "ets2:region:switzerland-de",
+      "x": -11649.5,
+      "z": 17001.7,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 180097,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c67db6fc-4804-5a25-bc68-4cd11bd99a95",
+      "gameName": "vaduz",
+      "regionId": "ets2:region:switzerland-de",
+      "x": -3865.21,
+      "z": 18906.6,
+      "relativeWhitenoise": 0.7,
+      "operation": "update",
+      "population": 6032,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:ca8704e8-3f7e-52b5-aa9e-15d883de695c",
+      "gameName": "geneve",
+      "regionId": "ets2:region:switzerland-fr",
+      "x": -18099.1,
+      "z": 23717.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 211152,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:efdbd0a5-b04e-5ab2-96fe-8b4768e0fb5f",
+      "gameName": "bern",
+      "regionId": "ets2:region:switzerland-de",
+      "x": -12730.8,
+      "z": 20130.1,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 138562,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>LibVLCSharp</AssemblyName>
+    <RootNamespace>LibVLCSharp</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <LangVersion>9.0</LangVersion>
+    <DefineConstants>$(DefineConstants);DESKTOP</DefineConstants>
+    <AssemblyVersion>3.10.2.0</AssemblyVersion>
+    <FileVersion>3.10.2.0</FileVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableNETAnalyzers>false</EnableNETAnalyzers>
+  </PropertyGroup>
+  <Target Name="RequireSources" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('$(LibVLCSharpSourcePath)/Shared/Core/Core.cs')" Text="Set LibVLCSharpSourcePath to the extracted src/LibVLCSharp folder of source commit 3082c09ca955131c705fc4767fde03e9c4a14999." />
+  </Target>
+  <ItemGroup Condition="'$(LibVLCSharpSourcePath)' != ''">
+    <Compile Include="$(LibVLCSharpSourcePath)/**/*.cs" Exclude="$(LibVLCSharpSourcePath)/Platforms/**/*.cs;$(LibVLCSharpSourcePath)/bin/**/*.cs;$(LibVLCSharpSourcePath)/obj/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ReplacementProbe.cs" />
+  </ItemGroup>
+</Project>

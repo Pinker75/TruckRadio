@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "korearok",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:0a98d6ca-0e5d-5192-b184-721852f02a01",
+      "gameName": "incheon",
+      "regionId": "ets2:region:korearok",
+      "x": 353940.0,
+      "z": -245499.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 3093590,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:1aea3e9d-5c7b-5604-8fd9-31f5069da5d0",
+      "gameName": "dorasan",
+      "regionId": "ets2:region:korearok",
+      "x": 351272.0,
+      "z": -247585.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": true,
+      "stationIds": null
+    },
+    {
+      "id": "city:a5fcccde-78ce-5a7b-9a1c-f1df5b04fd84",
+      "gameName": "paju",
+      "regionId": "ets2:region:korearok",
+      "x": 352028.0,
+      "z": -246963.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 524107,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:bf48cfbc-ccd6-5050-b223-d2720110f6ac",
+      "gameName": "goyang",
+      "regionId": "ets2:region:korearok",
+      "x": 352977.0,
+      "z": -247030.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1036961,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:d74fb2ad-3a4c-53ea-95d5-bdba420e0cd2",
+      "gameName": "seoul",
+      "regionId": "ets2:region:korearok",
+      "x": 353856.0,
+      "z": -249173.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 9315066,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

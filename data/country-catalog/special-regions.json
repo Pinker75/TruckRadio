@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "special-regions",
+  "regions": [
+    {
+      "id": "ets2:region:intw",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:c0386629-b24e-5038-898f-e5124947e820",
+      "name": "Лагерь Барнео",
+      "operation": "add",
+      "gameName": "sj_barneo",
+      "regionId": "ets2:region:intw",
+      "x": 22709.89453125,
+      "z": -248983.33984375,
+      "population": null,
+      "specialObject": true,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:6f4ff03f-178c-5f12-ab3d-e18a72a07f32",
+      "gameName": "halloween",
+      "regionId": "ets2:region:halloween",
+      "x": -138442.0,
+      "z": 97740.6,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": true,
+      "stationIds": null
+    },
+    {
+      "id": "city:9498a407-f805-5a86-84c8-669660d7cd92",
+      "gameName": "winterland",
+      "regionId": "ets2:region:christmas",
+      "x": -159999.0,
+      "z": 123949.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": true,
+      "stationIds": null
+    },
+    {
+      "id": "city:35e5f587-7751-538d-be15-b523bece3cdc",
+      "name": "nmg_c1",
+      "operation": "add",
+      "gameName": "nmg_c1",
+      "regionId": "ets2:region:intw",
+      "x": 282107.8125,
+      "z": -215355.296875,
+      "population": 0,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:45d07702-4a2f-50ed-a739-07c8ad25e802",
+      "name": "goldtriangle",
+      "operation": "add",
+      "gameName": "goldtriangle",
+      "regionId": "ets2:region:intw",
+      "x": 422057.9765625,
+      "z": -87900.44921875,
+      "population": 0,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    }
+  ],
+  "excludeStationRegions": [
+    "ets2:region:christmas",
+    "ets2:region:halloween"
+  ]
+}

@@ -1,0 +1,4492 @@
+{
+  "asOf": "2026-11-07",
+  "scope": "ETS2 1.61; Quper 260-entry snapshot only",
+  "upstreamCommit": "58596d4dcc2eca65694ece5cd22300f18f3d8cda",
+  "inputSha256": {
+    "references/quper-mega-161-inventory.json": "655a4482c3fe8dbda873fb4247dee01ee7f08bf2781c0a087fc5dda9bba431bd",
+    "references/ets2-geography-source-inventory.json": "0b32daffe7874e53f0fd3dee1309fc64779938ee254553466009997050f7489a",
+    "audit/quper-geography-rules.tsv": "3ec59a67da158504b8cffd65a8f1b008c909e76eeeb3ddd9b793783b0dcbc743"
+  },
+  "method": "Manual family rules, exhaustive index join, source-array declarations and coordinates; no fuzzy name auto-match.",
+  "statusCounts": {
+    "NO_NAMED_SOURCE": 85,
+    "INTEGRATION_REVIEW": 110,
+    "CANDIDATE": 39,
+    "AMBIGUOUS": 6,
+    "VERSION_LABEL_MISMATCH": 14,
+    "SUPPORT_BY_LABEL": 6
+  },
+  "verifiedCompatibleEntries": 0,
+  "rows": [
+    {
+      "index": 0,
+      "id": "truck.dream.road.v3.00.model",
+      "name": "Truck Dream Road V3 - MODEL",
+      "family": "Truck Dream Road",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Truck Dream Road отсутствует; похожая география Азии не доказывает совпадение.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 1,
+      "id": "truck.dream.road.v3.00.map",
+      "name": "Truck Dream Road V3 - MAP",
+      "family": "Truck Dream Road",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Truck Dream Road отсутствует; похожая география Азии не доказывает совпадение.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 2,
+      "id": "truck.dream.road.v3.00.def",
+      "name": "Truck Dream Road V3 - DEF",
+      "family": "Truck Dream Road",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Truck Dream Road отсутствует; похожая география Азии не доказывает совпадение.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 3,
+      "id": "Truck Dream Road FIX",
+      "name": "Truck Dream Road FIX",
+      "family": "Truck Dream Road fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление; влияние на размещение городов и приоритеты неизвестно.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 4,
+      "id": "Southeast_Asia_Map_Ver 0.2.8.2 02",
+      "name": "Southeast Asia Map Ver 0.2.8.2 02",
+      "family": "Southeast Asia",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Southeast Asia отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 5,
+      "id": "Southeast_Asia_Map_Ver 0.2.8.2 01",
+      "name": "Southeast Asia Map Ver 0.2.8.2 01",
+      "family": "Southeast Asia",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Southeast Asia отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 6,
+      "id": "Southeast Asia FIX",
+      "name": "Southeast Asia FIX",
+      "family": "Southeast Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления SEA, TDR и Far East; требуют проверки совместного профиля.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 7,
+      "id": "S.E.A-RC",
+      "name": "South East Asia - RC",
+      "family": "Southeast Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления SEA, TDR и Far East; требуют проверки совместного профиля.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 8,
+      "id": "gmc.southeast_asia.fer.fix",
+      "name": "SouthEast Asia - Far East Russia Fix",
+      "family": "Southeast Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления SEA, TDR и Far East; требуют проверки совместного профиля.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 9,
+      "id": "SEA-TDR-RCFIX",
+      "name": "SouthEast Asia - TRUCK DREAM ROAD V3 RC + FIX",
+      "family": "Southeast Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления SEA, TDR и Far East; требуют проверки совместного профиля.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 10,
+      "id": "roc05_model2602b",
+      "name": "R.O.C mod test 1.6x",
+      "family": "Roads of Chunghwa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива ROC / Roads of Chunghwa; UI и AI части сами по названию не подтверждают координаты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 11,
+      "id": "roc04a_model160c6",
+      "name": "R.O.C mod test 1.6x",
+      "family": "Roads of Chunghwa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива ROC / Roads of Chunghwa; UI и AI части сами по названию не подтверждают координаты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 12,
+      "id": "roc04_model160",
+      "name": "R.O.C mod 1.6x",
+      "family": "Roads of Chunghwa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива ROC / Roads of Chunghwa; UI и AI части сами по названию не подтверждают координаты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 13,
+      "id": "roc03_160_ui",
+      "name": "R.O.C mod UI 1.6x",
+      "family": "Roads of Chunghwa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива ROC / Roads of Chunghwa; UI и AI части сами по названию не подтверждают координаты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 14,
+      "id": "roc02a_ai160_train_def",
+      "name": "R.O.C mod AI def 1.6x",
+      "family": "Roads of Chunghwa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива ROC / Roads of Chunghwa; UI и AI части сами по названию не подтверждают координаты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 15,
+      "id": "roc02_260922_161a_def",
+      "name": "R.O.C mod def",
+      "family": "Roads of Chunghwa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива ROC / Roads of Chunghwa; UI и AI части сами по названию не подтверждают координаты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 16,
+      "id": "Roads of Chunghwa FIX",
+      "name": "Roads of Chunghwa FIX",
+      "family": "ROC and TDR fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения, traffic fix и ProMods-TDR fix; не заменяют исходную географию.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 17,
+      "id": "gmc.roads_of_chunghwa.traffic_fix",
+      "name": "Roads of Chunghwa Traffic Fix",
+      "family": "ROC and TDR fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения, traffic fix и ProMods-TDR fix; не заменяют исходную географию.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 18,
+      "id": "ROC-TDRv3RC",
+      "name": "Roads of Chunghwa - Truck Dream Road V3 RC",
+      "family": "ROC and TDR fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения, traffic fix и ProMods-TDR fix; не заменяют исходную географию.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 19,
+      "id": "ProMods - Truck Dream Road FIX",
+      "name": "ProMods - Truck Dream Road FIX",
+      "family": "ROC and TDR fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения, traffic fix и ProMods-TDR fix; не заменяют исходную географию.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 20,
+      "id": "4.projectjapan-161-model3",
+      "name": "4.Project Japan - MODEL3",
+      "family": "Project Japan",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_japan"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_japan",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 15210,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_japan); //Project Japan (Relocated)"
+        }
+      ],
+      "reason": "В оригинале это relocated-вариант; Europe в имени пакета не подтверждает точное смещение и версию. Standalone-массив не подключён.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 21,
+      "id": "3.projectjapan-161-model2",
+      "name": "3.Project Japan - MODEL2",
+      "family": "Project Japan",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_japan"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_japan",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 15210,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_japan); //Project Japan (Relocated)"
+        }
+      ],
+      "reason": "В оригинале это relocated-вариант; Europe в имени пакета не подтверждает точное смещение и версию. Standalone-массив не подключён.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 22,
+      "id": "2.projectjapan-161-model1",
+      "name": "2.Project Japan - MODEL1",
+      "family": "Project Japan",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_japan"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_japan",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 15210,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_japan); //Project Japan (Relocated)"
+        }
+      ],
+      "reason": "В оригинале это relocated-вариант; Europe в имени пакета не подтверждает точное смещение и версию. Standalone-массив не подключён.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 23,
+      "id": "1.projectjapan-161-def",
+      "name": "1.Project Japan - DEF",
+      "family": "Project Japan",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_japan"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_japan",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 15210,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_japan); //Project Japan (Relocated)"
+        }
+      ],
+      "reason": "В оригинале это relocated-вариант; Europe в имени пакета не подтверждает точное смещение и версию. Standalone-массив не подключён.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 24,
+      "id": "0.projectjapan-161-map-europe",
+      "name": "0.Project Japan - MAP Europe",
+      "family": "Project Japan",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_japan"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_japan",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 15210,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_japan); //Project Japan (Relocated)"
+        }
+      ],
+      "reason": "В оригинале это relocated-вариант; Europe в имени пакета не подтверждает точное смещение и версию. Standalone-массив не подключён.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 25,
+      "id": "Panamerica_Map",
+      "name": "Panamerica Map",
+      "family": "Panamerica",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельного именованного массива Panamerica нет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 26,
+      "id": "africa_extended",
+      "name": "Africa Extended",
+      "family": "Africa Extended",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "AfroMap — другое имя; cities_afromap нельзя автоматически назначить Africa Extended.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 27,
+      "id": "Africa_AssetsModels160",
+      "name": "Heart of Africa Assets",
+      "family": "Heart of Africa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Heart of Africa отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 28,
+      "id": "Africa_DefMap160",
+      "name": "Heart of Africa",
+      "family": "Heart of Africa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Heart of Africa отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 29,
+      "id": "hoa_assets2",
+      "name": "Horn of Africa - Assets/Models 2",
+      "family": "Horn of Africa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Horn of Africa отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 30,
+      "id": "hoa_assets1",
+      "name": "Horn of Africa - Assets/Models 1",
+      "family": "Horn of Africa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Horn of Africa отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 31,
+      "id": "hoa_defmap",
+      "name": "Horn of Africa - Def/Map",
+      "family": "Horn of Africa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Horn of Africa отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 32,
+      "id": "kaz model",
+      "name": "Republic of Kazakhstan model",
+      "family": "Republic of Kazakhstan",
+      "status": "AMBIGUOUS",
+      "statusText": "Возможный источник, но идентичность мода не установлена",
+      "candidateArrays": [
+        "cities_kz"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_kz",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 12012,
+          "count": 38,
+          "mergeComment": "cities = cities.concat(cities_kz); //ProMods The Great Steppe"
+        }
+      ],
+      "reason": "Комментарий к cities_kz обозначает ProMods The Great Steppe, а не Republic of Kazakhstan. Прямое соответствие не установлено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 33,
+      "id": "kaz def",
+      "name": "Republic of Kazakhstan def",
+      "family": "Republic of Kazakhstan",
+      "status": "AMBIGUOUS",
+      "statusText": "Возможный источник, но идентичность мода не установлена",
+      "candidateArrays": [
+        "cities_kz"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_kz",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 12012,
+          "count": 38,
+          "mergeComment": "cities = cities.concat(cities_kz); //ProMods The Great Steppe"
+        }
+      ],
+      "reason": "Комментарий к cities_kz обозначает ProMods The Great Steppe, а не Republic of Kazakhstan. Прямое соответствие не установлено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 34,
+      "id": "Republic of Kazakhstan FIX",
+      "name": "Republic of Kazakhstan FIX",
+      "family": "Kazakhstan fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Два исправления; географическое действие неизвестно.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 35,
+      "id": "QS_Fix_Republic_of_Kazakhstan_FIX",
+      "name": "FIX Republic of Kazakhstan FIX",
+      "family": "Kazakhstan fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Два исправления; географическое действие неизвестно.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 36,
+      "id": "Altai_Map_1.7.2",
+      "name": "Altai Map",
+      "family": "Altai",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_altai"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_altai",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17212,
+          "count": 34,
+          "mergeComment": "cities = cities.concat(cities_altai); // Altai Map"
+        }
+      ],
+      "reason": "Семейство совпадает по имени; версия 1.7.2 в ID пакета не подтверждена массивом.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 37,
+      "id": "gmc.altai_map.fix",
+      "name": "Altai Map Fix",
+      "family": "Altai connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить совместные fixes и соединения Altai, ROC и Kazakhstan.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 38,
+      "id": "AltaiRocRC",
+      "name": "ALTAI - R.O.C RC",
+      "family": "Altai connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить совместные fixes и соединения Altai, ROC и Kazakhstan.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 39,
+      "id": "KazakhstanAltaiRC",
+      "name": "Kazakhstan - Altai RC",
+      "family": "Altai connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить совместные fixes и соединения Altai, ROC и Kazakhstan.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 40,
+      "id": "SRMod_v13_1",
+      "name": "SRmap v.13.1",
+      "family": "Southern Region",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_srm"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_srm",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8403,
+          "count": 70,
+          "mergeComment": "cities = cities.concat(cities_srm); //Southern Region Map"
+        }
+      ],
+      "reason": "В пакете обозначена 13.1; точная версия координат в массиве не зафиксирована.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 41,
+      "id": "db_model159",
+      "name": "db_model 1.59",
+      "family": "Donbass",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет самостоятельного массива Donbass; совпадение городов с RoExtended не доказывает нужный приоритет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 42,
+      "id": "donbassmap_159",
+      "name": "donbass_map 1 59",
+      "family": "Donbass",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет самостоятельного массива Donbass; совпадение городов с RoExtended не доказывает нужный приоритет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 43,
+      "id": "promods-tgs-assets-v170",
+      "name": "ProMods The Great Steppe (Assets Package)",
+      "family": "ProMods The Great Steppe",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_kz"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_kz",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 12012,
+          "count": 38,
+          "mergeComment": "cities = cities.concat(cities_kz); //ProMods The Great Steppe"
+        }
+      ],
+      "reason": "Семейство подтверждено комментарием merge; версия v170 пакета требует отдельной проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 44,
+      "id": "promods-tgs-defmap-v170",
+      "name": "ProMods The Great Steppe (Def & Map Package)",
+      "family": "ProMods The Great Steppe",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_kz"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_kz",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 12012,
+          "count": 38,
+          "mergeComment": "cities = cities.concat(cities_kz); //ProMods The Great Steppe"
+        }
+      ],
+      "reason": "Семейство подтверждено комментарием merge; версия v170 пакета требует отдельной проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 45,
+      "id": "sibirmap2131fv_for161",
+      "name": "SibirMap 2.13.0 Free Version for 1.61",
+      "family": "SibirMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_sibir"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_sibir",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 16256,
+          "count": 72,
+          "mergeComment": "cities = cities.concat(cities_sibir) // SibirMap"
+        }
+      ],
+      "reason": "ID содержит 2131, имя — 2.13.0; массив не доказывает соответствие версии. Сохранить оба исходных значения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 46,
+      "id": "VolgaMap_1_5_3",
+      "name": "VolgaMap 1.5.3",
+      "family": "VolgaMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_volga"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_volga",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 16835,
+          "count": 11,
+          "mergeComment": "cities = cities.concat(cities_volga); // Volga Map"
+        }
+      ],
+      "reason": "В пакете 1.5.3; версия координат массива не подтверждена.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 47,
+      "id": "Road_to_Aral_2.0",
+      "name": "Road to Aral",
+      "family": "Road to Aral",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Road to Aral отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 48,
+      "id": "Kazakhstan-SibirRC",
+      "name": "Kazakhstan - SibirMapFV RC",
+      "family": "Kazakhstan and Volga connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Сопоставить приоритеты Kazakhstan, SibirMap, TGS и VolgaMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 49,
+      "id": "KazakhstanTgsRC",
+      "name": "PM TGS - Kazakhstan RC + Pm TGS Fix",
+      "family": "Kazakhstan and Volga connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Сопоставить приоритеты Kazakhstan, SibirMap, TGS и VolgaMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 50,
+      "id": "VolgaMap-PmTGS-RC",
+      "name": "Volga Map - Promods T.G.S RC",
+      "family": "Kazakhstan and Volga connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Сопоставить приоритеты Kazakhstan, SibirMap, TGS и VolgaMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 51,
+      "id": "otgr_assets",
+      "name": "Off the Grid - Assets/Models",
+      "family": "Off the Grid",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_otgr"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_otgr",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17825,
+          "count": 28,
+          "mergeComment": "cities = cities.concat(cities_otgr) // Off The Grid Map"
+        }
+      ],
+      "reason": "Источник найден для семейства; Special Transport и assets не доказывают отдельные города.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 52,
+      "id": "otgr_defmap",
+      "name": "Off the Grid - Def/Map",
+      "family": "Off the Grid",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_otgr"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_otgr",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17825,
+          "count": 28,
+          "mergeComment": "cities = cities.concat(cities_otgr) // Off The Grid Map"
+        }
+      ],
+      "reason": "Источник найден для семейства; Special Transport и assets не доказывают отдельные города.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 53,
+      "id": "otgr_st",
+      "name": "Off the Grid - Special Transport",
+      "family": "Off the Grid",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_otgr"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_otgr",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17825,
+          "count": 28,
+          "mergeComment": "cities = cities.concat(cities_otgr) // Off The Grid Map"
+        }
+      ],
+      "reason": "Источник найден для семейства; Special Transport и assets не доказывают отдельные города.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 54,
+      "id": "Sinegorye Add-on",
+      "name": "Sinegorye Add-on",
+      "family": "Sinegorye",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Sinegorye отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 55,
+      "id": "Trans-Siberian Truckway",
+      "name": "Trans-Siberian Truckway",
+      "family": "Trans-Siberian Truckway",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_trans_siberian"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_trans_siberian",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 18052,
+          "count": 67,
+          "mergeComment": "cities = cities.concat(cities_trans_siberian) // Trans-Siberian Truckway"
+        }
+      ],
+      "reason": "Семейство совпадает по имени; версия и совместное размещение не проверены.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 56,
+      "id": "Trans-Siberia Truck Dream Road RC",
+      "name": "Trans-Siberia Truck Dream Road RC",
+      "family": "Trans-Siberia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения с TDR и SibirMap не заменяют проверку координат.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 57,
+      "id": "Trans-Siberia SibirMap RC",
+      "name": "Trans-Siberia Sibirmap RC",
+      "family": "Trans-Siberia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения с TDR и SibirMap не заменяют проверку координат.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 58,
+      "id": "Khabarovsk Map",
+      "name": "Khabarovsk Map",
+      "family": "Khabarovsk",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет отдельного массива Khabarovsk; нельзя приравнивать к Amur или Trans-Siberian только по региону.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 59,
+      "id": "SakhalinMap 1.2",
+      "name": "Sakhalin Map",
+      "family": "Sakhalin",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Sakhalin отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 60,
+      "id": "amurmap102",
+      "name": "AmurMap1.0.2",
+      "family": "Amur",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_amur"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_amur",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 20244,
+          "count": 3,
+          "mergeComment": "cities = cities.concat(cities_amur); // Amur Map"
+        }
+      ],
+      "reason": "Источник найден для семейства; версия 1.0.2 и полнота не доказаны.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 61,
+      "id": "AM-KHM RC",
+      "name": "AM-KHM RC",
+      "family": "Amur connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить размещение и overrides Amur, Khabarovsk, Altai и Trans-Siberia.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 62,
+      "id": "QS_Khabarovsk_AM_KHM",
+      "name": "QS Khabarovsk - AM-KHM Fix",
+      "family": "Amur connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить размещение и overrides Amur, Khabarovsk, Altai и Trans-Siberia.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 63,
+      "id": "Trans-Siberia Amur Map RC",
+      "name": "Trans-Siberia - Amur Map RC",
+      "family": "Amur connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить размещение и overrides Amur, Khabarovsk, Altai и Trans-Siberia.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 64,
+      "id": "Trans-Siberia_Altai_Map_RC",
+      "name": "Trans-Siberia Altai Map RC",
+      "family": "Amur connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить размещение и overrides Amur, Khabarovsk, Altai и Trans-Siberia.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 65,
+      "id": "BaikalMap",
+      "name": "Baikal map",
+      "family": "Baikal",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Baikal отсутствует; возможные пересечения Trans-Siberian не доказывают полноту.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 66,
+      "id": "roundabout_addon",
+      "name": "ROundabout Addon - Transsiberian Truckway (Baikal Map)",
+      "family": "Trans-Siberian addons",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Add-ons и соединения могут добавлять или переносить города; без чтения содержимого нельзя считать их только дорогами.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 67,
+      "id": "russiaeastaddon",
+      "name": "Russia East Add-on for Trans-Siberian Truckway",
+      "family": "Trans-Siberian addons",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Add-ons и соединения могут добавлять или переносить города; без чтения содержимого нельзя считать их только дорогами.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 68,
+      "id": "russiaeastaddon_amur_rc",
+      "name": "Russia East - Amur Map RC",
+      "family": "Trans-Siberian addons",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Add-ons и соединения могут добавлять или переносить города; без чтения содержимого нельзя считать их только дорогами.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 69,
+      "id": "Addon_for_Trans-Siberian-Truckway",
+      "name": "Addon for Trans-Siberian-Truckway",
+      "family": "Trans-Siberian addons",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Add-ons и соединения могут добавлять или переносить города; без чтения содержимого нельзя считать их только дорогами.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 70,
+      "id": "Far East Russia V2",
+      "name": "Far East Russia",
+      "family": "Far East Russia",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Far East Russia отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 71,
+      "id": "FER Chukotka ADDON legacy areas",
+      "name": "Chukotka Legacy Areas Add-on",
+      "family": "Chukotka Legacy Areas",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Chukotka отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 72,
+      "id": "FER TST RC",
+      "name": "FER - TST RC",
+      "family": "Far East connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "FER-TST, FER-OTGR и FER-CHKTLA требуют совместной проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 73,
+      "id": "FER OTGR RC",
+      "name": "FER - OTGR RC",
+      "family": "Far East connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "FER-TST, FER-OTGR и FER-CHKTLA требуют совместной проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 74,
+      "id": "FER CHKTLA RC",
+      "name": "FER - CHKTLA",
+      "family": "Far East connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "FER-TST, FER-OTGR и FER-CHKTLA требуют совместной проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 75,
+      "id": "sakha_addon_v2",
+      "name": "Sakha Add-on",
+      "family": "Sakha",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Sakha отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 76,
+      "id": "WesternYakutia-B3",
+      "name": "Western Yakutia A-331",
+      "family": "Western Yakutia",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Western Yakutia отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 77,
+      "id": "gmc.western_yakutia.fix",
+      "name": "Western Yakutia Fix",
+      "family": "Western Yakutia fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление не устанавливает совместимость исходной географии.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 78,
+      "id": "ROEX53main4",
+      "name": "ROEX53Main4",
+      "family": "RoExtended",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_roextended_turkey",
+        "cities_roextended_ua"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_roextended_turkey",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14014,
+          "count": 68,
+          "mergeComment": "cities = cities.concat(cities_roextended_turkey); //RoExtended Turkey (v4.9)"
+        },
+        {
+          "array": "cities_roextended_ua",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14569,
+          "count": 51,
+          "mergeComment": "cities = cities.concat(cities_roextended_ua); //RoExtended UA/RU/BY (v4.9)"
+        }
+      ],
+      "reason": "Пакеты ROEX53; комментарии исходника — v4.9. Различие меток доказано, различие координат конкретной версии ещё нет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 79,
+      "id": "ROEX53main3",
+      "name": "ROEX53Main3",
+      "family": "RoExtended",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_roextended_turkey",
+        "cities_roextended_ua"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_roextended_turkey",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14014,
+          "count": 68,
+          "mergeComment": "cities = cities.concat(cities_roextended_turkey); //RoExtended Turkey (v4.9)"
+        },
+        {
+          "array": "cities_roextended_ua",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14569,
+          "count": 51,
+          "mergeComment": "cities = cities.concat(cities_roextended_ua); //RoExtended UA/RU/BY (v4.9)"
+        }
+      ],
+      "reason": "Пакеты ROEX53; комментарии исходника — v4.9. Различие меток доказано, различие координат конкретной версии ещё нет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 80,
+      "id": "ROEX53main2",
+      "name": "ROEX53Main2",
+      "family": "RoExtended",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_roextended_turkey",
+        "cities_roextended_ua"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_roextended_turkey",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14014,
+          "count": 68,
+          "mergeComment": "cities = cities.concat(cities_roextended_turkey); //RoExtended Turkey (v4.9)"
+        },
+        {
+          "array": "cities_roextended_ua",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14569,
+          "count": 51,
+          "mergeComment": "cities = cities.concat(cities_roextended_ua); //RoExtended UA/RU/BY (v4.9)"
+        }
+      ],
+      "reason": "Пакеты ROEX53; комментарии исходника — v4.9. Различие меток доказано, различие координат конкретной версии ещё нет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 81,
+      "id": "ROEX53main1",
+      "name": "ROEX53Main1",
+      "family": "RoExtended",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_roextended_turkey",
+        "cities_roextended_ua"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_roextended_turkey",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14014,
+          "count": 68,
+          "mergeComment": "cities = cities.concat(cities_roextended_turkey); //RoExtended Turkey (v4.9)"
+        },
+        {
+          "array": "cities_roextended_ua",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14569,
+          "count": 51,
+          "mergeComment": "cities = cities.concat(cities_roextended_ua); //RoExtended UA/RU/BY (v4.9)"
+        }
+      ],
+      "reason": "Пакеты ROEX53; комментарии исходника — v4.9. Различие меток доказано, различие координат конкретной версии ещё нет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 82,
+      "id": "ROEX53core",
+      "name": "ROEX53Core",
+      "family": "RoExtended",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_roextended_turkey",
+        "cities_roextended_ua"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_roextended_turkey",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14014,
+          "count": 68,
+          "mergeComment": "cities = cities.concat(cities_roextended_turkey); //RoExtended Turkey (v4.9)"
+        },
+        {
+          "array": "cities_roextended_ua",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 14569,
+          "count": 51,
+          "mergeComment": "cities = cities.concat(cities_roextended_ua); //RoExtended UA/RU/BY (v4.9)"
+        }
+      ],
+      "reason": "Пакеты ROEX53; комментарии исходника — v4.9. Различие меток доказано, различие координат конкретной версии ещё нет.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 83,
+      "id": "Donbass_Map-ROEX_RC",
+      "name": "Donbass Map - ROEX RC",
+      "family": "Donbass RoExtended Southern Region connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить приоритеты Donbass, RoExtended и Southern Region.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 84,
+      "id": "ROEX53SR131",
+      "name": "ROEX53SR131 RC",
+      "family": "Donbass RoExtended Southern Region connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить приоритеты Donbass, RoExtended и Southern Region.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 85,
+      "id": "db_SRfix_159U",
+      "name": "db_SRfix_159(UNOFFICIAL)",
+      "family": "Donbass RoExtended Southern Region connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить приоритеты Donbass, RoExtended и Southern Region.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 86,
+      "id": "RTC v.3.0",
+      "name": "Road to Caucasus Version 3.0",
+      "family": "Road to Caucasus",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_caucasus"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_caucasus",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 20271,
+          "count": 43,
+          "mergeComment": "cities = cities.concat(cities_caucasus); // Road to Caucasus"
+        }
+      ],
+      "reason": "В пакете версия 3.0; массив не подтверждает точную версию.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 87,
+      "id": "RTC TGS RC v.2.2",
+      "name": "Road to Caucasus - Promods The Great Steppe RC 2.2",
+      "family": "Caucasus TGS connection",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединение с The Great Steppe; самостоятельные города не установлены.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 88,
+      "id": "Beyond_by_TerraMaps_5",
+      "name": "Beyond by TerraMaps 5",
+      "family": "Beyond",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_beyond"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_beyond",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 18590,
+          "count": 169,
+          "mergeComment": "cities = cities.concat(cities_beyond) // Beyond by TerraMaps"
+        }
+      ],
+      "reason": "Семейство совпадает; номера 1–5 в пакетах являются частями, а не доказанной версией карты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 89,
+      "id": "Beyond_by_TerraMaps_4",
+      "name": "Beyond by TerraMaps 4",
+      "family": "Beyond",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_beyond"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_beyond",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 18590,
+          "count": 169,
+          "mergeComment": "cities = cities.concat(cities_beyond) // Beyond by TerraMaps"
+        }
+      ],
+      "reason": "Семейство совпадает; номера 1–5 в пакетах являются частями, а не доказанной версией карты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 90,
+      "id": "Beyond_by_TerraMaps_3",
+      "name": "Beyond by TerraMaps 3",
+      "family": "Beyond",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_beyond"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_beyond",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 18590,
+          "count": 169,
+          "mergeComment": "cities = cities.concat(cities_beyond) // Beyond by TerraMaps"
+        }
+      ],
+      "reason": "Семейство совпадает; номера 1–5 в пакетах являются частями, а не доказанной версией карты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 91,
+      "id": "Beyond_by_TerraMaps_2",
+      "name": "Beyond by TerraMaps 2",
+      "family": "Beyond",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_beyond"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_beyond",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 18590,
+          "count": 169,
+          "mergeComment": "cities = cities.concat(cities_beyond) // Beyond by TerraMaps"
+        }
+      ],
+      "reason": "Семейство совпадает; номера 1–5 в пакетах являются частями, а не доказанной версией карты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 92,
+      "id": "Beyond_by_TerraMaps_1",
+      "name": "Beyond by TerraMaps 1",
+      "family": "Beyond",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_beyond"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_beyond",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 18590,
+          "count": 169,
+          "mergeComment": "cities = cities.concat(cities_beyond) // Beyond by TerraMaps"
+        }
+      ],
+      "reason": "Семейство совпадает; номера 1–5 в пакетах являются частями, а не доказанной версией карты.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 93,
+      "id": "Southeast Asia - Beyond FIX",
+      "name": "Southeast Asia - Beyond FIX",
+      "family": "Beyond Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "SEA/ROC/Beyond fixes и connector требуют проверки совместной географии.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 94,
+      "id": "gmc.sea.beyond.fix.fix",
+      "name": "SouthEast Asia - Beyond Fix Fix",
+      "family": "Beyond Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "SEA/ROC/Beyond fixes и connector требуют проверки совместной географии.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 95,
+      "id": "gmc.roc.beyond.fix",
+      "name": "Roads of Chunghwa - Beyond Fix",
+      "family": "Beyond Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "SEA/ROC/Beyond fixes и connector требуют проверки совместной географии.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 96,
+      "id": "Roads of Chunghwa - Beyond Connector",
+      "name": "Roads of Chunghwa - Beyond Connector",
+      "family": "Beyond Asia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "SEA/ROC/Beyond fixes и connector требуют проверки совместной географии.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 97,
+      "id": "ntrl71_seven_rivers_map",
+      "name": "Seven Rivers Map",
+      "family": "Seven Rivers",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Seven Rivers отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 98,
+      "id": "Kazakhstan-BeyondRC",
+      "name": "Kazakhstan - Beyond RC (fix 1.60)",
+      "family": "Beyond Kazakhstan TGS connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления не дают доказательства наличия всех городов исходных карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 99,
+      "id": "Seven Rivers Map - Beyond - Kazakhstan RC",
+      "name": "Seven Rivers Map - Beyond - Kazakhstan RC",
+      "family": "Beyond Kazakhstan TGS connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления не дают доказательства наличия всех городов исходных карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 100,
+      "id": "QS_FIX_SevenRiversMap_Beyond_Kazakhstan_RC",
+      "name": "QS_FIX_SevenRiversMap_Beyond_Kazakhstan_RC",
+      "family": "Beyond Kazakhstan TGS connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления не дают доказательства наличия всех городов исходных карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 101,
+      "id": "gmc.srm.tgs.fix",
+      "name": "Seven Rivers Map - The Great Steppe Fix",
+      "family": "Beyond Kazakhstan TGS connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления не дают доказательства наличия всех городов исходных карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 102,
+      "id": "gmc.beyond.fix",
+      "name": "Beyond Fix",
+      "family": "Beyond Kazakhstan TGS connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления не дают доказательства наличия всех городов исходных карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 103,
+      "id": "Trans-Siberia_Beyond_RC",
+      "name": "Trans-Siberia Beyond RC",
+      "family": "Beyond Kazakhstan TGS connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления не дают доказательства наличия всех городов исходных карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 104,
+      "id": "gmc.pm_tgs.beyond.rc",
+      "name": "ProMods The Great Steppe - Beyond Road Connection",
+      "family": "Beyond Kazakhstan TGS connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения и исправления не дают доказательства наличия всех городов исходных карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 105,
+      "id": "Riw_Models 2.3",
+      "name": "RIW models",
+      "family": "Road Into Wilderness",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "RIW не приравнивается к cities_wip; отдельный именованный массив RIW отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 106,
+      "id": "RIW 2.3",
+      "name": "RIW 2,3",
+      "family": "Road Into Wilderness",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "RIW не приравнивается к cities_wip; отдельный именованный массив RIW отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 107,
+      "id": "RIW_Heart_of_Africa_RC 1.54",
+      "name": "RIW to Heart of Africa",
+      "family": "RIW Africa connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "RIW, Heart/Horn of Africa, Africa Extended и Beyond: влияние соединений не проверено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 108,
+      "id": "RIW_Beyond_RC",
+      "name": "RIW to Beyond RC",
+      "family": "RIW Africa connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "RIW, Heart/Horn of Africa, Africa Extended и Beyond: влияние соединений не проверено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 109,
+      "id": "RIW Horn of Africa RC 2.0",
+      "name": "RIW to Horn of Africa",
+      "family": "RIW Africa connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "RIW, Heart/Horn of Africa, Africa Extended и Beyond: влияние соединений не проверено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 110,
+      "id": "gmc.horn_of_africa.road_into_wilderness.fix",
+      "name": "Horn of Africa Road into Wilderness Fix",
+      "family": "RIW Africa connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "RIW, Heart/Horn of Africa, Africa Extended и Beyond: влияние соединений не проверено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 111,
+      "id": "Africa Extended - RIW Connector",
+      "name": "Africa Extended - RIW Connector",
+      "family": "RIW Africa connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "RIW, Heart/Horn of Africa, Africa Extended и Beyond: влияние соединений не проверено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 112,
+      "id": "west_africa",
+      "name": "West Africa",
+      "family": "West Africa",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив West Africa отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 113,
+      "id": "West Africa - RIW Connector",
+      "name": "West Africa - RIW Connector",
+      "family": "West Africa connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Связи с RIW и Africa Extended требуют проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 114,
+      "id": "West Africa - Africa Extended RC",
+      "name": "West Africa - Africa Extended RC",
+      "family": "West Africa connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Связи с RIW и Africa Extended требуют проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 115,
+      "id": "_Eurafrica_West_1.60_F4_beta",
+      "name": "_Eurafrica_West_1.0beta_F4",
+      "family": "Eurafrica West",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Eurafrica West отсутствует; F1–F4 — метки частей пакета.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 116,
+      "id": "_Eurafrica_West_1.60_F3_beta",
+      "name": "_Eurafrica_West_1.0beta_F3",
+      "family": "Eurafrica West",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Eurafrica West отсутствует; F1–F4 — метки частей пакета.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 117,
+      "id": "_Eurafrica_West_1.60_F2_beta",
+      "name": "_Eurafrica_West_1.0beta_F2",
+      "family": "Eurafrica West",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Eurafrica West отсутствует; F1–F4 — метки частей пакета.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 118,
+      "id": "_Eurafrica_West_1.60_F1_beta",
+      "name": "_Eurafrica_West_1.0beta_F1",
+      "family": "Eurafrica West",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Eurafrica West отсутствует; F1–F4 — метки частей пакета.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 119,
+      "id": "Eurafrica West - West Africa - Africa Extended RC",
+      "name": "Eurafrica West - West Africa - Africa Extended RC",
+      "family": "Eurafrica West connection",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Совместное размещение трёх семейств не установлено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 120,
+      "id": "promods-eu-dlcsupport-v284",
+      "name": "ProMods DLC Support Package",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 121,
+      "id": "promods-eu-media-v284",
+      "name": "ProMods Media Package",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 122,
+      "id": "promods-eu-model3-v284",
+      "name": "ProMods Models Package 3",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 123,
+      "id": "promods-eu-model2-v284",
+      "name": "ProMods Models Package 2",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 124,
+      "id": "promods-eu-model1-v284",
+      "name": "ProMods Models Package 1",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 125,
+      "id": "promods-eu-assets-v284",
+      "name": "ProMods Assets Package",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 126,
+      "id": "promods-eu-map-v284",
+      "name": "ProMods Map Package",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 127,
+      "id": "promods-eu-def-v284",
+      "name": "ProMods Definition Package",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 128,
+      "id": "promods-eu-hotfix-v284",
+      "name": "ProMods Europe 2.84 HotFix",
+      "family": "ProMods Europe",
+      "status": "VERSION_LABEL_MISMATCH",
+      "statusText": "Метки версий различаются; координаты требуют сверки",
+      "candidateArrays": [
+        "cities_pm230",
+        "cities_pm240",
+        "cities_pm245",
+        "cities_pm250",
+        "cities_pm260",
+        "cities_pm265",
+        "cities_pm270",
+        "cities_pm274",
+        "cities_pm276",
+        "cities_pm280",
+        "cities_pm283"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm230",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 8966,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_pm230); //ProMods 2.30 cities"
+        },
+        {
+          "array": "cities_pm240",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9185,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm240); //ProMods 2.40 cities"
+        },
+        {
+          "array": "cities_pm245",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9284,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_pm245); //ProMods 2.45 cities"
+        },
+        {
+          "array": "cities_pm250",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9391,
+          "count": 39,
+          "mergeComment": "cities = cities.concat(cities_pm250); //ProMods 2.50 cities"
+        },
+        {
+          "array": "cities_pm260",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 9706,
+          "count": 42,
+          "mergeComment": "cities = cities.concat(cities_pm260); //ProMods 2.60 cities"
+        },
+        {
+          "array": "cities_pm265",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10045,
+          "count": 18,
+          "mergeComment": "cities = cities.concat(cities_pm265); //ProMods 2.65 cities"
+        },
+        {
+          "array": "cities_pm270",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10192,
+          "count": 65,
+          "mergeComment": "cities = cities.concat(cities_pm270); //ProMods 2.70 cities"
+        },
+        {
+          "array": "cities_pm274",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10715,
+          "count": 12,
+          "mergeComment": "cities = cities.concat(cities_pm274); //ProMods 2.74 cities"
+        },
+        {
+          "array": "cities_pm276",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10822,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm276); //ProMods 2.76 cities"
+        },
+        {
+          "array": "cities_pm280",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10865,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_pm280); //ProMods 2.80 cities"
+        },
+        {
+          "array": "cities_pm283",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 10908,
+          "count": 21,
+          "mergeComment": "cities = cities.concat(cities_pm283); //ProMods 2.83 cities"
+        }
+      ],
+      "reason": "Пакеты v284 и HotFix 2.84; последний именованный массив — pm283. Массивы могут быть накопительными добавлениями; это не доказательство полноты 2.84.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 129,
+      "id": "Ivalo Garage 1.61 fix6",
+      "name": "Ivalo_garage_Fix",
+      "family": "Ivalo Garage",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Локальное исправление; затрагиваемые координаты неизвестны.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 130,
+      "id": "promods-me-assets-v284",
+      "name": "ProMods Middle-East Add-on (Assets Package)",
+      "family": "ProMods Middle East",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_pm_me"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm_me",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 11079,
+          "count": 67,
+          "mergeComment": "cities = cities.concat(cities_pm_me); //ProMods Middle East"
+        }
+      ],
+      "reason": "В пакетах v284, а версия координат pm_me не зафиксирована.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 131,
+      "id": "promods-me-defmap-v284",
+      "name": "ProMods Middle-East Add-on (Def & Map Package)",
+      "family": "ProMods Middle East",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_pm_me"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm_me",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 11079,
+          "count": 67,
+          "mergeComment": "cities = cities.concat(cities_pm_me); //ProMods Middle East"
+        }
+      ],
+      "reason": "В пакетах v284, а версия координат pm_me не зафиксирована.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 132,
+      "id": "gmc.red_sea_map.beyond_pmme_rc.beyond_pm_rc_fix",
+      "name": "Red Sea Map + Beyond PMME RC + Beyond PM RC & Fix",
+      "family": "ProMods Beyond Caucasus connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Совместные patches с Red Sea/TGS/Beyond/Caucasus не доказывают совпадение размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 133,
+      "id": "QS_Promods_EU_TGS_and_Beyond_fix",
+      "name": "QS ProMods EU - The Great Steppe - Beyond Fix",
+      "family": "ProMods Beyond Caucasus connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Совместные patches с Red Sea/TGS/Beyond/Caucasus не доказывают совпадение размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 134,
+      "id": "RTC PRMDS RC v.2.1",
+      "name": "Road to Caucasus - Promods RC 2.1",
+      "family": "ProMods Beyond Caucasus connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Совместные patches с Red Sea/TGS/Beyond/Caucasus не доказывают совпадение размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 135,
+      "id": "Abkh Map v.1.9",
+      "name": "Abkhazia Map v.1.9",
+      "family": "Abkhazia",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет отдельного массива Abkhazia; общая область Caucasus не доказывает поддержку add-on.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 136,
+      "id": "ProjectPalestine",
+      "name": "Project Palestine - ProMods Middle East Add-on",
+      "family": "Project Palestine",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет отдельного массива Project Palestine; пересечение с pm_me надо проверять по городам.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 137,
+      "id": "Syria - a ProMods Addon",
+      "name": "Syria - a ProMods Addon",
+      "family": "Syria Addon",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет отдельного массива Syria Addon; наличие страны Syria в pm_me не доказывает поддержку этого пакета.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 138,
+      "id": "xiaoan.pjcom",
+      "name": "Project Comoros 1.61-1.0",
+      "family": "Project Comoros",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Comoros отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 139,
+      "id": "Northern_Cyprus_Addon",
+      "name": "Northern Cyprus Add-on",
+      "family": "Northern Cyprus",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Northern Cyprus отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 140,
+      "id": "vivamalta161",
+      "name": "Viva Malta",
+      "family": "Viva Malta",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_viva_malta"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_viva_malta",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 21212,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_viva_malta); // Viva Malta"
+        }
+      ],
+      "reason": "Есть семейный источник; версия 1.61 и положение в Quper требуют проверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 141,
+      "id": "MedMap_0.1_-_Def",
+      "name": "MedMap v0.1",
+      "family": "MedMap",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив MedMap отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 142,
+      "id": "MedMap_ROEX_FIX",
+      "name": "MedMap Roex FIX",
+      "family": "MedMap RoExtended fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление не заменяет отсутствующую географию MedMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 143,
+      "id": "JRR_Assets&Models1",
+      "name": "Java Road Revolution (JRR) Assets & Models 1",
+      "family": "Java Road Revolution",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_jrr"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_jrr",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 20618,
+          "count": 8,
+          "mergeComment": "cities = cities.concat(cities_jrr); // Java Road Revolution (default background)"
+        }
+      ],
+      "reason": "Пакет DF-BG соответствует названию default-background варианта; точный фон и координаты всё ещё не проверены. cities_jrr_b в оригинале выключен.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 144,
+      "id": "JRR_Assets&Models2",
+      "name": "Java Road Revolution (JRR) Assets & Models 2",
+      "family": "Java Road Revolution",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_jrr"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_jrr",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 20618,
+          "count": 8,
+          "mergeComment": "cities = cities.concat(cities_jrr); // Java Road Revolution (default background)"
+        }
+      ],
+      "reason": "Пакет DF-BG соответствует названию default-background варианта; точный фон и координаты всё ещё не проверены. cities_jrr_b в оригинале выключен.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 145,
+      "id": "JRR_Def&Map_DF-BG",
+      "name": "Java Road Revolution (JRR) Def & Map",
+      "family": "Java Road Revolution",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_jrr"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_jrr",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 20618,
+          "count": 8,
+          "mergeComment": "cities = cities.concat(cities_jrr); // Java Road Revolution (default background)"
+        }
+      ],
+      "reason": "Пакет DF-BG соответствует названию default-background варианта; точный фон и координаты всё ещё не проверены. cities_jrr_b в оригинале выключен.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 146,
+      "id": "Project Caribbean",
+      "name": "Project Caribbean",
+      "family": "Project Caribbean",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Project Caribbean отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 147,
+      "id": "Canada v-0.2.5-def",
+      "name": "def canada v 0.2.5",
+      "family": "Canada",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Canada в ETS2 отсутствует; данные ATS не подставлять.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 148,
+      "id": "Canada Map FIX",
+      "name": "Canada Map FIX",
+      "family": "Canada fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление Canada; действие на географию неизвестно.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 149,
+      "id": "SFIGC - a ProMods Addon",
+      "name": "SFIGC - Promods Addon",
+      "family": "SFIGC",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_sfigc"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_sfigc",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 20752,
+          "count": 27,
+          "mergeComment": "cities = cities.concat(cities_sfigc); // SFIGC"
+        }
+      ],
+      "reason": "Семейство совпадает по имени; точная версия неизвестна.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 150,
+      "id": "Grobwilfersdorf_addon_promods",
+      "name": "Gro\\xc3\\x9fwilfersdorf Map Add-on",
+      "family": "Grosswilfersdorf",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива add-on; география базового города не доказывает поддержку изменений.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 151,
+      "id": "senj_map_addon",
+      "name": "Senj Map Add-on (Promods Compatible)",
+      "family": "Senj",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Нет именованного массива Senj Add-on.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 152,
+      "id": "wbpd_addon_map_main",
+      "name": "West Balkans Path-breaker\\xe2\\x80\\x99s Direction (WBPD) Map Mod",
+      "family": "West Balkans Path-breaker",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "WBPD не приравнивается к cities_balkan_e: этот массив подписан Road to the Black Sea DLC.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 153,
+      "id": "wbpd_pm_rc",
+      "name": "WBPD - ProMods RC",
+      "family": "WBPD connection",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить совместное размещение WBPD и ProMods.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 154,
+      "id": "crni_kal_161",
+      "name": "\\xc4\\x8crni Kal I A ProMods Addon",
+      "family": "Crni Kal",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Crni Kal Add-on отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 155,
+      "id": "Danmark Refined v2.4",
+      "name": "Danmark Refined v2.4",
+      "family": "Danmark Refined",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Danmark Refined отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 156,
+      "id": "Danmark_Refined_FIX",
+      "name": "FIX for Danmark Refined v2.4",
+      "family": "Danmark Refined fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление не подтверждает размещение городов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 157,
+      "id": "Isle Of Colonsay 2.0",
+      "name": "Isle Of Colonsay V2.0",
+      "family": "Isle of Colonsay",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Colonsay отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 158,
+      "id": "sweden",
+      "name": "The Cold North Map",
+      "family": "The Cold North",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив The Cold North отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 159,
+      "id": "bginfocus-all-v1.38",
+      "name": "Bulgaria in Focus",
+      "family": "Bulgaria in Focus",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Bulgaria in Focus отсутствует; совпадения с DLC надо проверять по городам.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 160,
+      "id": "bginfocus-fix-v1.38-2",
+      "name": "Bulgaria in Focus Fix",
+      "family": "Bulgaria in Focus fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление; влияние на географию не установлено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 161,
+      "id": "zzProjektCesko2_47assets2",
+      "name": "Projekt \\xc4\\x8cesko v2.47 Assets 2 package",
+      "family": "Projekt Cesko",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Projekt Cesko отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 162,
+      "id": "zProjektCesko2_47assets",
+      "name": "Projekt \\xc4\\x8cesko v2.47 Assets package",
+      "family": "Projekt Cesko",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Projekt Cesko отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 163,
+      "id": "zzzProjektCesko2_47defmap",
+      "name": "Projekt \\xc4\\x8cesko v2.47 Def+Map package",
+      "family": "Projekt Cesko",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Projekt Cesko отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 164,
+      "id": "z4_PL_Rebuilding_3.0.1_assets",
+      "name": "Poland Rebuilding - Assets",
+      "family": "Poland Rebuilding",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Poland Rebuilding отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 165,
+      "id": "z3_PL_Rebuilding_3.0.1_models",
+      "name": "Poland Rebuilding - Models",
+      "family": "Poland Rebuilding",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Poland Rebuilding отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 166,
+      "id": "z2_PL_Rebuilding_3.0.1_map",
+      "name": "Poland Rebuilding - Map",
+      "family": "Poland Rebuilding",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Poland Rebuilding отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 167,
+      "id": "z1_PL_Rebuilding_3.0.1_def",
+      "name": "Poland Rebuilding - Def",
+      "family": "Poland Rebuilding",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Poland Rebuilding отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 168,
+      "id": "Projekt Cesko - ProMods - Poland Rebuilding Connector",
+      "name": "Projekt \\xc4\\x8cesko - ProMods - Poland Rebuilding Connector",
+      "family": "Cesko Poland ProMods connection",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить приоритеты изменяемых городов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 169,
+      "id": "Ukraine_Expansion_v0.13",
+      "name": "Ukraine Expansion",
+      "family": "Ukraine Expansion",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Ukraine Expansion отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 170,
+      "id": "Ukraine Expansion FIX",
+      "name": "Ukraine Expansion FIX",
+      "family": "Ukraine Expansion fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление не доказывает наличие координат Ukraine Expansion.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 171,
+      "id": "Slovensko+ v5.1-map",
+      "name": "Slovensko+ v5.1 - Map",
+      "family": "Slovensko",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Slovensko+ отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 172,
+      "id": "Slovensko+ v5.1-def",
+      "name": "Slovensko+ v5.1 - Def",
+      "family": "Slovensko",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Slovensko+ отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 173,
+      "id": "PolandRebuild-Slovensko_RC",
+      "name": "Poland Rebuild - Slovensko RC",
+      "family": "Slovensko connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Poland Rebuild, Cesko и Ukraine Expansion: проверить совместные overrides.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 174,
+      "id": "Projekt Cesko - Slovensko+ Connector",
+      "name": "Projekt \\xc4\\x8cesko - Slovensko+ Connector",
+      "family": "Slovensko connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Poland Rebuild, Cesko и Ukraine Expansion: проверить совместные overrides.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 175,
+      "id": "Slovensko+ - Ukraine Expansion Connector",
+      "name": "Slovensko+ - Ukraine Expansion Connector",
+      "family": "Slovensko connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Poland Rebuild, Cesko и Ukraine Expansion: проверить совместные overrides.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 176,
+      "id": "hgrb_01b_assets_161",
+      "name": "HungaRebuild - Assets",
+      "family": "HungaRebuild",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив HungaRebuild отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 177,
+      "id": "hgrb_01b_promods_161",
+      "name": "HungaRebuild - ProMods",
+      "family": "HungaRebuild",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив HungaRebuild отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 178,
+      "id": "gmc.hungarebuild.promods.fix",
+      "name": "HungaRebuild ProMods Fix",
+      "family": "HungaRebuild connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Fixes и RC требуют проверки совместного профиля.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 179,
+      "id": "hgrb_01b_slovensko_rc_161",
+      "name": "HungaRebuild - Slovensko+ RC",
+      "family": "HungaRebuild connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Fixes и RC требуют проверки совместного профиля.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 180,
+      "id": "gmc.hungarebuild.promods.slovensko.rc.fix",
+      "name": "HungaRebuild - Slovensko+ RC Fix",
+      "family": "HungaRebuild connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Fixes и RC требуют проверки совместного профиля.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 181,
+      "id": "BXPscsTunisia161",
+      "name": "BXP SCS Tunisia 161.0",
+      "family": "BXP Tunisia",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив BXP Tunisia отсутствует; наличие городов Tunisia в pm_ma не доказывает совпадение.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 182,
+      "id": "BXPrcTunLyb156",
+      "name": "BXP Tunisia & Libya RC 156.0",
+      "family": "BXP Tunisia Libya connection",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить приоритеты Tunisia и Libya.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 183,
+      "id": "Maghreb",
+      "name": "Magreb",
+      "family": "Maghreb",
+      "status": "AMBIGUOUS",
+      "statusText": "Возможный источник, но идентичность мода не установлена",
+      "candidateArrays": [
+        "cities_pm_ma"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_pm_ma",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 11619,
+          "count": 11,
+          "mergeComment": "cities = cities.concat(cities_pm_ma); //ProMods Maghreb"
+        }
+      ],
+      "reason": "В оригинале источник подписан ProMods Maghreb; ID пакета просто Maghreb. Идентичность семейства и версии не доказана.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 184,
+      "id": "QS_TDR_Maghreb_fix",
+      "name": "QS TDR - Maghreb FIX",
+      "family": "Africa and Eurafrica connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "TDR, Maghreb, Eurafrica, RIW и BXP Tunisia: расположение и приоритеты неизвестны.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 185,
+      "id": "_Eurafrica_RC_Beyond",
+      "name": "Eurafrica RC Beyond",
+      "family": "Africa and Eurafrica connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "TDR, Maghreb, Eurafrica, RIW и BXP Tunisia: расположение и приоритеты неизвестны.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 186,
+      "id": "Eurafrica - RIW RC",
+      "name": "Eurafrica - Road Into Wilderness RC",
+      "family": "Africa and Eurafrica connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "TDR, Maghreb, Eurafrica, RIW и BXP Tunisia: расположение и приоритеты неизвестны.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 187,
+      "id": "Eurafrica - BXP Tunisia RC",
+      "name": "Eurafrica - BXP Tunisia RC",
+      "family": "Africa and Eurafrica connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "TDR, Maghreb, Eurafrica, RIW и BXP Tunisia: расположение и приоритеты неизвестны.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 188,
+      "id": "Egyptian-Libyan_Gateway_v1.6",
+      "name": "Egyptian-Libyan Gateway",
+      "family": "Egyptian-Libyan Gateway",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_egyptian_libyan"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_egyptian_libyan",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 21030,
+          "count": 9,
+          "mergeComment": "cities = cities.concat(cities_egyptian_libyan); // Egyptian-Libyan Gateway"
+        }
+      ],
+      "reason": "Источник семейства найден; версия 1.6 требует сверки.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 189,
+      "id": "gmc.egyptian_libyan_gateway.fix",
+      "name": "Egyptian - Libyan Gateway Fix",
+      "family": "Egyptian Libyan Tunisia fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить стык и приоритеты нескольких африканских карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 190,
+      "id": "QS_Fix-RC_Egyptian-Libyan-Tunisa",
+      "name": "FIX RC Tunisia - Egyptian - Libyan Gateway\\x09",
+      "family": "Egyptian Libyan Tunisia fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить стык и приоритеты нескольких африканских карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 191,
+      "id": "Maghreb_BXPTunisia_RC",
+      "name": "FIX Maghreb - Tunisia BXP RC",
+      "family": "Egyptian Libyan Tunisia fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить стык и приоритеты нескольких африканских карт.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 192,
+      "id": "RusMap-model_v2.59",
+      "name": "RusMap-model_v2.59",
+      "family": "RusMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_rusmap"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_rusmap",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 6927,
+          "count": 88,
+          "mergeComment": "cities = cities.concat(cities_rusmap); //RusMap cities"
+        }
+      ],
+      "reason": "В ID пакетов v2.59; точная версия координат в массиве не указана.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 193,
+      "id": "RusMap-map_v2.59",
+      "name": "RusMap-Map_v2.59",
+      "family": "RusMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_rusmap"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_rusmap",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 6927,
+          "count": 88,
+          "mergeComment": "cities = cities.concat(cities_rusmap); //RusMap cities"
+        }
+      ],
+      "reason": "В ID пакетов v2.59; точная версия координат в массиве не указана.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 194,
+      "id": "RusMap-def_v2.59",
+      "name": "RusMap-def_v2.59",
+      "family": "RusMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_rusmap"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_rusmap",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 6927,
+          "count": 88,
+          "mergeComment": "cities = cities.concat(cities_rusmap); //RusMap cities"
+        }
+      ],
+      "reason": "В ID пакетов v2.59; точная версия координат в массиве не указана.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 195,
+      "id": "KirovMap_17_FREE",
+      "name": "KirovMap 1.7 FREE",
+      "family": "KirovMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_kirov"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_kirov",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 16926,
+          "count": 22,
+          "mergeComment": "cities = cities.concat(cities_kirov) // Kirov Map"
+        }
+      ],
+      "reason": "В ID пакета 1.7 FREE; точная версия массива не указана.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 196,
+      "id": "cnx-pm-eu-v284-rm-v259-roex-v53",
+      "name": "ProMods RusMap Roextended Connector (ProMods priority version)",
+      "family": "Russia Europe connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Включают ProMods priority, RusMap, ROEX, Donbass, Poland, Caucasus и Kirishi-Tikhvin; исходное concat не реализует доказанную семантику этих приоритетов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 197,
+      "id": "PM_RM_Roex_SRMap_RC_Donbass",
+      "name": "ProMods RusMap SRMap Roextended Connector Donbass Map",
+      "family": "Russia Europe connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Включают ProMods priority, RusMap, ROEX, Donbass, Poland, Caucasus и Kirishi-Tikhvin; исходное concat не реализует доказанную семантику этих приоритетов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 198,
+      "id": "cnx-pm-v284-rm-v259-pr-v301",
+      "name": "ProMods - RusMap - Poland Rebuilding Connector",
+      "family": "Russia Europe connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Включают ProMods priority, RusMap, ROEX, Donbass, Poland, Caucasus и Kirishi-Tikhvin; исходное concat не реализует доказанную семантику этих приоритетов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 199,
+      "id": "ukrexp - ROEX RC",
+      "name": "Ukraine Expension - Roextended RC 1.60",
+      "family": "Russia Europe connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Включают ProMods priority, RusMap, ROEX, Donbass, Poland, Caucasus и Kirishi-Tikhvin; исходное concat не реализует доказанную семантику этих приоритетов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 200,
+      "id": "Ukraine Expansion - Poland Rebuilding Conector",
+      "name": "Ukraine Expansion - Poland Rebuilding Connector",
+      "family": "Russia Europe connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Включают ProMods priority, RusMap, ROEX, Donbass, Poland, Caucasus и Kirishi-Tikhvin; исходное concat не реализует доказанную семантику этих приоритетов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 201,
+      "id": "RTC RusMap RC v.2.2",
+      "name": "Road to Caucasus - RusMap RC 2.2",
+      "family": "Russia Europe connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Включают ProMods priority, RusMap, ROEX, Donbass, Poland, Caucasus и Kirishi-Tikhvin; исходное concat не реализует доказанную семантику этих приоритетов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 202,
+      "id": "KirishiTikhvin",
+      "name": "Kirishi - Tikhvin RC",
+      "family": "Russia Europe connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Включают ProMods priority, RusMap, ROEX, Donbass, Poland, Caucasus и Kirishi-Tikhvin; исходное concat не реализует доказанную семантику этих приоритетов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 203,
+      "id": "Bor addon for vk rusmap",
+      "name": "Bor addon for Rusmap",
+      "family": "Bor Addon",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Bor Addon отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 204,
+      "id": "petrozavodsk_rebuild1_61",
+      "name": "Petrozavodsk Rebuild",
+      "family": "Petrozavodsk Rebuild",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Petrozavodsk Rebuild отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 205,
+      "id": "Northern_Region_Map_1.0.0U",
+      "name": "Northern Region Map 1.0.0U",
+      "family": "Northern Region",
+      "status": "AMBIGUOUS",
+      "statusText": "Возможный источник, но идентичность мода не установлена",
+      "candidateArrays": [
+        "cities_arkhangelsk"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_arkhangelsk",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17487,
+          "count": 10,
+          "mergeComment": "cities = cities.concat(cities_arkhangelsk) // Road to Arkhangelsk"
+        }
+      ],
+      "reason": "cities_arkhangelsk подписан Road to Arkhangelsk. Приравнивание Northern Region требует доказательства происхождения и городов.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 206,
+      "id": "nnmap130",
+      "name": "NNmap 1.3.0",
+      "family": "NNMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_nnmap"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_nnmap",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17105,
+          "count": 13,
+          "mergeComment": "cities = cities.concat(cities_nnmap) // NNMap"
+        }
+      ],
+      "reason": "В ID пакета 1.3.0; точная версия координат неизвестна.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 207,
+      "id": "M12_vostok_V.3.0",
+      "name": "M12_vostok_V.3.0",
+      "family": "M12 Vostok",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_m12vostok"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_m12vostok",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17570,
+          "count": 9,
+          "mergeComment": "cities = cities.concat(cities_m12vostok) // M12 Vostok"
+        }
+      ],
+      "reason": "В ID пакета 3.0; точная версия координат неизвестна.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 208,
+      "id": "M12_Sibirmap_rc",
+      "name": "M12 Sibirmap 2.10.2 RC",
+      "family": "M12 connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить совместные координаты M12, SibirMap и NNMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 209,
+      "id": "M12_NNmap_rc",
+      "name": "M12 NNmap 1.3.0 RC",
+      "family": "M12 connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить совместные координаты M12, SibirMap и NNMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 210,
+      "id": "rfex",
+      "name": "Russian Federation Extended [RFEX]",
+      "family": "Russian Federation Extended",
+      "status": "AMBIGUOUS",
+      "statusText": "Возможный источник, но идентичность мода не установлена",
+      "candidateArrays": [
+        "cities_more_russia"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_more_russia",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17688,
+          "count": 11,
+          "mergeComment": "cities = cities.concat(cities_more_russia); // More Russia Map"
+        }
+      ],
+      "reason": "Исходный массив подписан More Russia Map, пакет — RFEX. Возможное родство не является установленным соответствием.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 211,
+      "id": "rfex_connector_nnmap",
+      "name": "Russian Federation Extended x NNMap RC [RFEX]",
+      "family": "RFEX connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения RFEX с NNMap/SibirMap не подтверждают идентичность More Russia.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 212,
+      "id": "rfex_connector_sibirmap",
+      "name": "Russian Federation Extended x SibirMap RC [RFEX]",
+      "family": "RFEX connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения RFEX с NNMap/SibirMap не подтверждают идентичность More Russia.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 213,
+      "id": "Project Chernozemye 2.1.3",
+      "name": "Project Chernozemye 2.1.3",
+      "family": "Project Chernozemye",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Project Chernozemye отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 214,
+      "id": "Project Chernozemye - DonbassMap Unofficial RC2",
+      "name": "Project Chernozemye - DonbassMap Unofficial RC2",
+      "family": "Chernozemye Donbass connection",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить совместное размещение.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 215,
+      "id": "projectsaratov113",
+      "name": "Project Saratov 1.1",
+      "family": "Project Saratov",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Project Saratov отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 216,
+      "id": "ProjectRussia5.7.1a",
+      "name": "Project Russia",
+      "family": "Project Russia",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Project Russia не приравнивается к cities_central_russia или More Russia только по имени.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 217,
+      "id": "Project Chernozemye - Project Russia Official RC",
+      "name": "Chernozemye - Project Russia RC",
+      "family": "Project Russia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения с Chernozemye, Kirov, RusMap и Donbass требуют проверки overrides.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 218,
+      "id": "PM_RM_Roex_PCher_PRus_RC_Donbass",
+      "name": "ProMods, RusMap, Roextended, Chernozemye, Project Russia - Connector Donbass Map",
+      "family": "Project Russia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения с Chernozemye, Kirov, RusMap и Donbass требуют проверки overrides.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 219,
+      "id": "ProjectRussia_Kirovmap_RC_1.58",
+      "name": "ProjectRussia_Kirovmap_RC",
+      "family": "Project Russia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения с Chernozemye, Kirov, RusMap и Donbass требуют проверки overrides.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 220,
+      "id": "Segezha_RusMap_VK-Severodvinsk_ProjectRussia_RC_1.58",
+      "name": "Segezha(RusMapVK)-Severodvinsk(ProjectRussia)",
+      "family": "Project Russia connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Соединения с Chernozemye, Kirov, RusMap и Donbass требуют проверки overrides.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 221,
+      "id": "Koromyslovo Add-on for Project Russia 1.5",
+      "name": "Koromyslovo Add-on",
+      "family": "Koromyslovo",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Koromyslovo отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 222,
+      "id": "project_moscow_petersburg_v1.0.5",
+      "name": "Project Moscow-Petersburg",
+      "family": "Moscow-Petersburg",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Project Moscow-Petersburg отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 223,
+      "id": "RusCentryMap_1.8.1",
+      "name": "RusCentryMap",
+      "family": "RusCentryMap",
+      "status": "AMBIGUOUS",
+      "statusText": "Возможный источник, но идентичность мода не установлена",
+      "candidateArrays": [
+        "cities_central_russia"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_central_russia",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 17645,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_central_russia); // Project Central Russia"
+        }
+      ],
+      "reason": "Исходник подписан Project Central Russia; пакет RusCentryMap. Не считать их одним модом без сверки городов/автора.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 224,
+      "id": "RusCentryMap - Kirov Map - SibirMap RC",
+      "name": "RusCentryMap - Kirov Map - SibirMap RC",
+      "family": "RusCentry connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить стыки RusCentryMap, Kirov и SibirMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 225,
+      "id": "ulmap10",
+      "name": "Ulyanovsk Map 1.0",
+      "family": "Ulyanovsk",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Ulyanovsk Map отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 226,
+      "id": "uralmap_18",
+      "name": "Ural Map 1.8",
+      "family": "Ural",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_ural"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_ural",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 19945,
+          "count": 37,
+          "mergeComment": "cities = cities.concat(cities_ural) // Ural Map"
+        }
+      ],
+      "reason": "В ID пакета 1.8; точная версия координат неизвестна.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 227,
+      "id": "rxx.ural_mrm_rc",
+      "name": "Ural Map - Russian Federation Extended RC",
+      "family": "Ural connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить географию стыков Ural, RFEX и SibirMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 228,
+      "id": "Ural - Sibir map rc",
+      "name": "Ural - Sibir map rc",
+      "family": "Ural connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить географию стыков Ural, RFEX и SibirMap.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 229,
+      "id": "Northern_Open_Spaces_fixed_v13.12_1.61",
+      "name": "Northern open spaces FIXED Cargo and Trailers",
+      "family": "Northern Open Spaces",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_open_spaces"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_open_spaces",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 11745,
+          "count": 33,
+          "mergeComment": "cities = cities.concat(cities_open_spaces); //Northern Open Spaces"
+        }
+      ],
+      "reason": "Пакет обозначен FIXED Cargo and Trailers и v13.12; найден семейный источник, но сам пакет может быть исправлением поверх карты. Содержимое не проверено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 230,
+      "id": "Off the Grid Russia - Northern Open Spaces Connector",
+      "name": "Off the grid Russia - Northern Open Spaces Connector",
+      "family": "Northern Open Spaces connection",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Проверить стык OTGR и Northern Open Spaces.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 231,
+      "id": "hmaomap1.0",
+      "name": "XmaoMap 1.0",
+      "family": "XmaoMap",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив XmaoMap отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 232,
+      "id": "4 in 1 Northern Open Spaces Connector",
+      "name": "4 in 1 Northern Open Spaces Connector",
+      "family": "Xmao and Northern Open Spaces fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Connector и fix; новые города или смещения не исключены.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 233,
+      "id": "hmaofix",
+      "name": "XmaoMap FIX",
+      "family": "Xmao and Northern Open Spaces fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Connector и fix; новые города или смещения не исключены.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 234,
+      "id": "BXPpmAtlantic03_161",
+      "name": "BXP PM Atlantic 03 161.0",
+      "family": "BXP Atlantic",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив BXP Atlantic отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 235,
+      "id": "BXPpmAtlantic02_161",
+      "name": "BXP PM Atlantic 02 161.0",
+      "family": "BXP Atlantic",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив BXP Atlantic отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 236,
+      "id": "BXPpmAtlantic01_161",
+      "name": "BXP PM Atlantic 01 161.0",
+      "family": "BXP Atlantic",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив BXP Atlantic отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 237,
+      "id": "BXPpmBaltic03_161",
+      "name": "BXP PM Baltic 03 161.0",
+      "family": "BXP Baltic",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "cities_btbs — официальный DLC, не доказанный источник BXP Baltic.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 238,
+      "id": "BXPpmBaltic02_161",
+      "name": "BXP PM Baltic 02 161.0",
+      "family": "BXP Baltic",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "cities_btbs — официальный DLC, не доказанный источник BXP Baltic.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 239,
+      "id": "BXPpmBaltic01_161",
+      "name": "BXP PM Baltic 01 161.0",
+      "family": "BXP Baltic",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "cities_btbs — официальный DLC, не доказанный источник BXP Baltic.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 240,
+      "id": "BXPfixEstonia161",
+      "name": "BXP Estonia FIX 161.0",
+      "family": "BXP Baltic fixes and connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправления Estonia/Latvia/Lithuania и RC Germany/Poland/Russia требуют проверки размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 241,
+      "id": "BXPfixLatvia161",
+      "name": "BXP Latvia FIX 161.0",
+      "family": "BXP Baltic fixes and connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправления Estonia/Latvia/Lithuania и RC Germany/Poland/Russia требуют проверки размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 242,
+      "id": "BXPfixLithuania161",
+      "name": "BXP Lithuania FIX 161.0",
+      "family": "BXP Baltic fixes and connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправления Estonia/Latvia/Lithuania и RC Germany/Poland/Russia требуют проверки размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 243,
+      "id": "BXPrcDeutschPoland161",
+      "name": "BXP Deutsch & Poland RC 161.0",
+      "family": "BXP Baltic fixes and connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправления Estonia/Latvia/Lithuania и RC Germany/Poland/Russia требуют проверки размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 244,
+      "id": "BXPrcRussiaPoland161",
+      "name": "BXP Russia & Poland RC 161.0",
+      "family": "BXP Baltic fixes and connections",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправления Estonia/Latvia/Lithuania и RC Germany/Poland/Russia требуют проверки размещения.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 245,
+      "id": "ntrl71_sjmap",
+      "name": "SJMap",
+      "family": "SJMap",
+      "status": "CANDIDATE",
+      "statusText": "Есть именованный источник семейства; версия/координаты не подтверждены",
+      "candidateArrays": [
+        "cities_sjmap"
+      ],
+      "sourceEvidence": [
+        {
+          "array": "cities_sjmap",
+          "source": "source/ets2-local-radio/web/cities/cities-ets2.js",
+          "line": 20971,
+          "count": 5,
+          "mergeComment": "cities = cities.concat(cities_sjmap); // SJMap"
+        }
+      ],
+      "reason": "Источник семейства найден, версия и совместимость с Quper не доказаны.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 246,
+      "id": "SJMap - ProMods FIX",
+      "name": "SJMap - ProMods FIX",
+      "family": "SJMap fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "ProMods fix требует проверки стыка.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 247,
+      "id": "Pyla map add-on v1.7",
+      "name": "Pyla map add-on v1.7",
+      "family": "Pyla",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Pyla отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 248,
+      "id": "_v2.1__PUBLIC_Sud_de_France_by_Charly",
+      "name": "Sud de France",
+      "family": "Sud de France",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "cities_fr — официальный France DLC, не Sud de France.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 249,
+      "id": "S2F & Promods Fix v1.1.1 by Adyox",
+      "name": "Sud de France & Promods Fix",
+      "family": "Sud de France fix",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Исправление ProMods не доказывает координаты Sud de France.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 250,
+      "id": "santiago17",
+      "name": "Santiago de Compostela a\\xc3\\xb1adido",
+      "family": "Santiago Addon",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Santiago Addon отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 251,
+      "id": "Portugal_Rebuild_v0.1.9_PM_addon",
+      "name": "0.1.9 promods addon",
+      "family": "Portugal Rebuild",
+      "status": "NO_NAMED_SOURCE",
+      "statusText": "Самостоятельный именованный источник не найден",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Отдельный массив Portugal Rebuild отсутствует.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 252,
+      "id": "QS_Map_Final_Fix",
+      "name": "QS Map Final Fix",
+      "family": "Quper final fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Общие QS fixes могут менять итоговые приоритеты; перечень затронутых городов неизвестен.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 253,
+      "id": "QS_Beyond_fix",
+      "name": "QS Beyond FIX",
+      "family": "Quper final fixes",
+      "status": "INTEGRATION_REVIEW",
+      "statusText": "Соединение / исправление / add-on: влияние на географию не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "Общие QS fixes могут менять итоговые приоритеты; перечень затронутых городов неизвестен.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 254,
+      "id": "gmc.original_loading_screen.ets2",
+      "name": "Original Loading Screen (ETS2)",
+      "family": "Non-city support",
+      "status": "SUPPORT_BY_LABEL",
+      "statusText": "По названию вспомогательный компонент; содержимое не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "По названиям: loading screen, localizer/zoom, economy, ferries, background, fullscreen map. Отдельные источники координат не назначены; без содержимого влияние на профиль полностью не исключено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 255,
+      "id": "RussianMapLocalizerByQuperSimulator",
+      "name": "RU Localizer and Zoom PM 4.3.0",
+      "family": "Non-city support",
+      "status": "SUPPORT_BY_LABEL",
+      "statusText": "По названию вспомогательный компонент; содержимое не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "По названиям: loading screen, localizer/zoom, economy, ferries, background, fullscreen map. Отдельные источники координат не назначены; без содержимого влияние на профиль полностью не исключено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 256,
+      "id": "RealisticEconomyQuper",
+      "name": "Realistic Economy by Quper",
+      "family": "Non-city support",
+      "status": "SUPPORT_BY_LABEL",
+      "statusText": "По названию вспомогательный компонент; содержимое не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "По названиям: loading screen, localizer/zoom, economy, ferries, background, fullscreen map. Отдельные источники координат не назначены; без содержимого влияние на профиль полностью не исключено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 257,
+      "id": "RealisticAddonFerryQuper",
+      "name": "Remover Ferries by Quper",
+      "family": "Non-city support",
+      "status": "SUPPORT_BY_LABEL",
+      "statusText": "По названию вспомогательный компонент; содержимое не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "По названиям: loading screen, localizer/zoom, economy, ferries, background, fullscreen map. Отдельные источники координат не назначены; без содержимого влияние на профиль полностью не исключено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 258,
+      "id": "ETS2 Global Background Map",
+      "name": "ETS2 Global Background Map",
+      "family": "Non-city support",
+      "status": "SUPPORT_BY_LABEL",
+      "statusText": "По названию вспомогательный компонент; содержимое не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "По названиям: loading screen, localizer/zoom, economy, ferries, background, fullscreen map. Отдельные источники координат не назначены; без содержимого влияние на профиль полностью не исключено.",
+      "compatibilityVerified": false
+    },
+    {
+      "index": 259,
+      "id": "gmc.fullscreen.maps.16_9.ets2",
+      "name": "FullScreen Maps 16:9 (ETS2)",
+      "family": "Non-city support",
+      "status": "SUPPORT_BY_LABEL",
+      "statusText": "По названию вспомогательный компонент; содержимое не проверено",
+      "candidateArrays": [],
+      "sourceEvidence": [],
+      "reason": "По названиям: loading screen, localizer/zoom, economy, ferries, background, fullscreen map. Отдельные источники координат не назначены; без содержимого влияние на профиль полностью не исключено.",
+      "compatibilityVerified": false
+    }
+  ]
+}

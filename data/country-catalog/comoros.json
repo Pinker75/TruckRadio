@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "comoros",
+  "regions": [
+    {
+      "id": "ets2:region:comoros",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:d428494b-5f91-5bba-a502-6f388f018353",
+      "operation": "add",
+      "name": "Radio Domoni Inter",
+      "regionId": "ets2:region:comoros",
+      "regionName": "Коморы",
+      "url": "https://spotwaveradio.com/en/station/radio-domoni-inter/stream"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:1f575836-e181-5bc2-b545-c9520cc24cb3",
+      "name": "Moroni",
+      "operation": "add",
+      "gameName": "moroni_km",
+      "regionId": "ets2:region:comoros",
+      "x": 259739.26953125,
+      "z": 371839.6875,
+      "population": 74749,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:d428494b-5f91-5bba-a502-6f388f018353"
+      ]
+    }
+  ]
+}

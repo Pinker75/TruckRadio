@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "uzbekistan",
+  "regions": [
+    {
+      "id": "ets2:region:uzbekistan",
+      "relativeRadius": 0.8
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:80679506-ed8d-57d2-ad86-9e8e142a53ac",
+      "operation": "update",
+      "gameName": "baysun",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 235627.0,
+      "z": -11428.6,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:ceb4651c-22ff-5f93-8e5d-a475e695ca59",
+      "operation": "update",
+      "gameName": "bukhara",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 219550.0,
+      "z": -9897.66,
+      "relativeWhitenoise": 1,
+      "population": 275000,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:628daf15-f6e4-5102-998f-386ed4d46c4c",
+      "operation": "update",
+      "gameName": "denov",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 237256.0,
+      "z": -13199.6,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:8612d2cc-b5e1-568c-8428-425cd596d3aa",
+      "operation": "update",
+      "gameName": "derbent",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 234923.0,
+      "z": -10109.0,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:08540f46-14a5-56b2-a811-939bc02c2bb4",
+      "operation": "update",
+      "gameName": "guzar",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 230130.0,
+      "z": -9555.58,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c6bf7c64-b563-5541-ab3a-82c9968bf190",
+      "operation": "update",
+      "gameName": "jasliq",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 181382.7,
+      "z": -9029.109,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:161fede9-b0cf-51fa-a8f8-19fb9b366540",
+      "operation": "update",
+      "gameName": "karakalp",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 175971.1,
+      "z": -11426.43,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c3fa16b8-bcc6-508e-abaf-719f3070038a",
+      "operation": "update",
+      "gameName": "kogon",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 221471.0,
+      "z": -8519.93,
+      "relativeWhitenoise": 1,
+      "population": 56600,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:daa96a64-260b-5913-8969-5915ff6bbc2d",
+      "operation": "update",
+      "gameName": "koson",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 224263.0,
+      "z": -8931.69,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:d687f5c4-6e82-594f-904c-f7b6bde14fe5",
+      "operation": "update",
+      "gameName": "kyrkkyz",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 186474.1,
+      "z": -6982.469,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c2789558-8148-550e-b2a9-3084139abe9e",
+      "operation": "update",
+      "gameName": "olot",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 218745.0,
+      "z": -7017.96,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:0887a3bc-329f-5d81-aac4-d841e5493eb2",
+      "operation": "update",
+      "gameName": "qarshi",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 227780.0,
+      "z": -9188.7,
+      "relativeWhitenoise": 1,
+      "population": 274800,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c3be3b59-b4d6-5aad-80e5-a354677074c6",
+      "operation": "update",
+      "gameName": "qorakol",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 218723.0,
+      "z": -7776.93,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:bb28199d-9adf-56ae-9273-6301f1d64759",
+      "operation": "update",
+      "gameName": "sherabad",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 236523.0,
+      "z": -7652.79,
+      "relativeWhitenoise": 1,
+      "population": null,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6be24c08-85f5-56b3-a518-85b92802d79c",
+      "operation": "update",
+      "gameName": "termez",
+      "regionId": "ets2:region:uzbekistan",
+      "x": 239069.0,
+      "z": -6910.43,
+      "relativeWhitenoise": 1,
+      "population": 188200,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

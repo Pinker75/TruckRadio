@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "togo",
+  "regions": [
+    {
+      "id": "ets2:region:togo",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:6e3ca1ff-cb46-50ac-b82a-f7e4461e16f1",
+      "operation": "add",
+      "name": "Radio Victoire",
+      "regionId": "ets2:region:togo",
+      "regionName": "Того",
+      "url": "https://stream.zeno.fm/vkhv6gl43g5tv"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:2c8900cd-ef4f-544e-98d9-4d3caa09579a",
+      "name": "Lomé",
+      "operation": "add",
+      "gameName": "lome",
+      "regionId": "ets2:region:togo",
+      "x": -86315.33203125,
+      "z": 266623.3671875,
+      "population": 2188376,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:6e3ca1ff-cb46-50ac-b82a-f7e4461e16f1"
+      ]
+    }
+  ]
+}

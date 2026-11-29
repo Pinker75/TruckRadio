@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "singapore",
+  "regions": [
+    {
+      "id": "ets2:region:singapore",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:60bd6bd4-232b-5e4e-8c26-cd4595fefba5",
+      "operation": "add",
+      "name": "CNA938",
+      "regionId": "ets2:region:singapore",
+      "regionName": "Сингапур",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/938NOWAAC.aac"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:4a9674c4-14fb-5568-a800-4bdfc9800882",
+      "name": "Singapore",
+      "operation": "add",
+      "gameName": "centralarea",
+      "regionId": "ets2:region:singapore",
+      "x": 558098.2734375,
+      "z": -63016.5078125,
+      "population": 6208500,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:60bd6bd4-232b-5e4e-8c26-cd4595fefba5"
+      ]
+    }
+  ]
+}

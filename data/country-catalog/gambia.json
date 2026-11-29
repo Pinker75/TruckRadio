@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "gambia",
+  "regions": [
+    {
+      "id": "ets2:region:gambia",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:285dac43-b159-5d9c-9ed5-53a4a6b47469",
+      "operation": "add",
+      "name": "Choice FM 106.4",
+      "regionId": "ets2:region:gambia",
+      "regionName": "Гамбия",
+      "url": "https://uk3-pn.mixstream.net/8276/listen.mp3"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:1c677720-8d21-5f69-8175-ab2b8cc1532b",
+      "name": "Banjul",
+      "operation": "add",
+      "gameName": "banjul",
+      "regionId": "ets2:region:gambia",
+      "x": -190628.03515625,
+      "z": 178199.09375,
+      "population": 26461,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:285dac43-b159-5d9c-9ed5-53a4a6b47469"
+      ]
+    },
+    {
+      "id": "city:ecfd0427-3d20-5553-9a30-9f51ee650bb5",
+      "name": "Barra",
+      "operation": "add",
+      "gameName": "barra_afro",
+      "regionId": "ets2:region:gambia",
+      "x": -189909.94921875,
+      "z": 178114.05859375,
+      "population": 5016,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:285dac43-b159-5d9c-9ed5-53a4a6b47469"
+      ]
+    },
+    {
+      "id": "city:e9a8bfdd-dc85-54b6-ae8f-49e5b89b21a8",
+      "name": "Brikama",
+      "operation": "add",
+      "gameName": "brikama",
+      "regionId": "ets2:region:gambia",
+      "x": -191280.6953125,
+      "z": 179299.0234375,
+      "population": 81007,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:285dac43-b159-5d9c-9ed5-53a4a6b47469"
+      ]
+    },
+    {
+      "id": "city:e8fe6894-8868-5c0b-a934-bbd9ea4581d7",
+      "name": "Gunjur",
+      "operation": "add",
+      "gameName": "gunjur",
+      "regionId": "ets2:region:gambia",
+      "x": -192375,
+      "z": 179447.2890625,
+      "population": 18946,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:285dac43-b159-5d9c-9ed5-53a4a6b47469"
+      ]
+    },
+    {
+      "id": "city:f0db8dd1-3de3-528e-8f0d-daa71ab51849",
+      "name": "Bwiam",
+      "operation": "add",
+      "gameName": "bwiam",
+      "regionId": "ets2:region:gambia",
+      "x": -188548.94921875,
+      "z": 180549.8515625,
+      "population": 14125,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:285dac43-b159-5d9c-9ed5-53a4a6b47469"
+      ]
+    },
+    {
+      "id": "city:3345aee8-11f5-590d-ad9b-e8ac1757999e",
+      "name": "Madina Ba",
+      "operation": "add",
+      "gameName": "madina_ba",
+      "regionId": "ets2:region:gambia",
+      "x": -190639.08203125,
+      "z": 179434.20703125,
+      "population": 64000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:285dac43-b159-5d9c-9ed5-53a4a6b47469"
+      ]
+    },
+    {
+      "id": "city:9bf03e53-517f-5aac-82fe-3219559c60c1",
+      "name": "Serrekunda",
+      "operation": "add",
+      "gameName": "serrekunda",
+      "regionId": "ets2:region:gambia",
+      "x": -191970.88671875,
+      "z": 178211.13671875,
+      "population": 19944,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:285dac43-b159-5d9c-9ed5-53a4a6b47469"
+      ]
+    }
+  ]
+}

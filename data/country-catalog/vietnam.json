@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "vietnam",
+  "regions": [
+    {
+      "id": "ets2:region:vietnam",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+      "operation": "add",
+      "name": "VOV1",
+      "regionId": "ets2:region:vietnam",
+      "regionName": "Вьетнам",
+      "url": "https://audio-lss.vov.vn/live/vov1.m3u8"
+    },
+    {
+      "id": "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+      "operation": "add",
+      "name": "VOV2",
+      "regionId": "ets2:region:vietnam",
+      "regionName": "Вьетнам",
+      "url": "https://audio-lss.vov.vn/live/vov2.m3u8"
+    },
+    {
+      "id": "station:366b90d7-c66e-5fda-9fae-83e72e01cc41",
+      "operation": "add",
+      "name": "VOV3",
+      "regionId": "ets2:region:vietnam",
+      "regionName": "Вьетнам",
+      "url": "https://audio-lss.vov.vn/live/vov3.m3u8"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:6aa03101-e6a4-5db5-b096-e2880360c093",
+      "name": "An Châu",
+      "operation": "add",
+      "gameName": "anchau",
+      "regionId": "ets2:region:vietnam",
+      "x": 430610.6171875,
+      "z": -127696.03125,
+      "population": 4143,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:da3b2a5e-8977-5216-b895-1a1298fdda2b",
+      "name": "Bắc Giang",
+      "operation": "add",
+      "gameName": "bacgiang",
+      "regionId": "ets2:region:vietnam",
+      "x": 429479.8984375,
+      "z": -123983.21875,
+      "population": 109367,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:47a64ae2-235b-5b95-a28e-f7bc4ca0cf70",
+      "name": "Bắc Kạn",
+      "operation": "add",
+      "gameName": "backan",
+      "regionId": "ets2:region:vietnam",
+      "x": 423582.1796875,
+      "z": -123667.30078125,
+      "population": 38510,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:f8e91e57-e948-5235-82cd-5602ec91f63d",
+      "name": "Bắc Sơn",
+      "operation": "add",
+      "gameName": "bacson",
+      "regionId": "ets2:region:vietnam",
+      "x": 426087.828125,
+      "z": -125818.83203125,
+      "population": 4266,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:2058da33-a7a9-578a-bf78-3663768be91c",
+      "name": "Bắc Yên",
+      "operation": "add",
+      "gameName": "bacyen",
+      "regionId": "ets2:region:vietnam",
+      "x": 426573.00390625,
+      "z": -113910.703125,
+      "population": 4316,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:a07cb770-c8b0-50a5-9f19-d1bcf0c20e5a",
+      "name": "Bảo Lạc",
+      "operation": "add",
+      "gameName": "baolac",
+      "regionId": "ets2:region:vietnam",
+      "x": 418411.01171875,
+      "z": -123841.90625,
+      "population": 4771,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:0e757059-c2d4-5ec6-aaaf-69f3c7034765",
+      "name": "Bỉm Sơn",
+      "operation": "add",
+      "gameName": "bimson",
+      "regionId": "ets2:region:vietnam",
+      "x": 436380.3671875,
+      "z": -119309.79296875,
+      "population": 49919,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:86d79f83-b562-5c47-a4f1-38f84754a81d",
+      "name": "Cẩm Phả",
+      "operation": "add",
+      "gameName": "campha",
+      "regionId": "ets2:region:vietnam",
+      "x": 433610.54296875,
+      "z": -129875.92578125,
+      "population": 182137,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:1d5b5689-a9f9-536b-b02f-90648a2c23e1",
+      "name": "Cẩm Thủy",
+      "operation": "add",
+      "gameName": "camthuy",
+      "regionId": "ets2:region:vietnam",
+      "x": 434854.05078125,
+      "z": -117475.14453125,
+      "population": 4666,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:4e32c874-d8b6-5ac0-95f3-87edc3e5ebc1",
+      "name": "Cao Bằng",
+      "operation": "add",
+      "gameName": "caobang",
+      "regionId": "ets2:region:vietnam",
+      "x": 421388.59765625,
+      "z": -126997.76171875,
+      "population": 61955,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:7c2ffcd0-e4c3-5c64-9c04-87a64433da0a",
+      "name": "Chi Lăng",
+      "operation": "add",
+      "gameName": "chilang",
+      "regionId": "ets2:region:vietnam",
+      "x": 428190.91015625,
+      "z": -126833.953125,
+      "population": 5603,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:23cf14dd-e016-5b31-85b0-32852808c35a",
+      "name": "Điện Biên Phủ",
+      "operation": "add",
+      "gameName": "dienbienphu",
+      "regionId": "ets2:region:vietnam",
+      "x": 422700.01953125,
+      "z": -106265.53125,
+      "population": 55251,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:ba217bde-b39f-5d77-80dc-e5f0b42e992b",
+      "name": "Diễn Châu",
+      "operation": "add",
+      "gameName": "dienchau",
+      "regionId": "ets2:region:vietnam",
+      "x": 442341.76953125,
+      "z": -115529.62890625,
+      "population": 5374,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:ed9a3359-b4f0-5651-9d9d-a24909a81875",
+      "name": "Đô Lương",
+      "operation": "add",
+      "gameName": "doluong",
+      "regionId": "ets2:region:vietnam",
+      "x": 442382.44140625,
+      "z": -113800.421875,
+      "population": 7742,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:c4efe6f9-02c4-5e48-b18b-3d51e382e0f9",
+      "name": "Đông Triều",
+      "operation": "add",
+      "gameName": "dongtrieu",
+      "regionId": "ets2:region:vietnam",
+      "x": 431770.4609375,
+      "z": -125655.26953125,
+      "population": 72923,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:cb446dcb-487a-5fc8-b61f-b423911703b1",
+      "name": "Hà Giang",
+      "operation": "add",
+      "gameName": "hagiang",
+      "regionId": "ets2:region:vietnam",
+      "x": 418028,
+      "z": -120274,
+      "population": 42962,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:a0c92ba0-ea62-5048-af4f-486068f0d16b",
+      "name": "Hạ Long",
+      "operation": "add",
+      "gameName": "halong",
+      "regionId": "ets2:region:vietnam",
+      "x": 433581.40625,
+      "z": -128369.11328125,
+      "population": 270054,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:ea8dbb17-3cb6-5c42-94fd-f17fead5fb9a",
+      "name": "Hà Nội",
+      "operation": "add",
+      "gameName": "hanoi",
+      "regionId": "ets2:region:vietnam",
+      "x": 429292.15625,
+      "z": -121075.2890625,
+      "population": 3605364,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:3a515836-ee20-5be9-a788-5b43052895d9",
+      "name": "Hà Tĩnh",
+      "operation": "add",
+      "gameName": "hatinh",
+      "regionId": "ets2:region:vietnam",
+      "x": 447335.8515625,
+      "z": -116206.46484375,
+      "population": 72792,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:44251787-22d8-597c-b4ed-016d57901e1f",
+      "name": "Hòa Bình",
+      "operation": "add",
+      "gameName": "hoabinh",
+      "regionId": "ets2:region:vietnam",
+      "x": 430708.69921875,
+      "z": -117697.86328125,
+      "population": 73847,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:b0133ad7-a5bb-55da-a8fe-5d8653a83e30",
+      "name": "Hoàng Mai",
+      "operation": "add",
+      "gameName": "hoangmai",
+      "regionId": "ets2:region:vietnam",
+      "x": 441057.453125,
+      "z": -116722.51171875,
+      "population": 59517,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:9712e7d3-1b90-5419-9918-f9b388d8e6e9",
+      "name": "Hồng Lĩnh",
+      "operation": "add",
+      "gameName": "honglinh",
+      "regionId": "ets2:region:vietnam",
+      "x": 446006.05859375,
+      "z": -115328.97265625,
+      "population": 34628,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:d6721168-d936-5755-8593-68447efc8351",
+      "name": "Lai Châu",
+      "operation": "add",
+      "gameName": "laichau",
+      "regionId": "ets2:region:vietnam",
+      "x": 417335,
+      "z": -110700,
+      "population": 34474,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:ac0fd93d-3b2e-5367-867a-abef5f9fd52e",
+      "name": "Lạng Sơn",
+      "operation": "add",
+      "gameName": "langson",
+      "regionId": "ets2:region:vietnam",
+      "x": 427248.4765625,
+      "z": -128357.9921875,
+      "population": 74492,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:60338dad-18b9-52d2-9016-b7c5eaea8706",
+      "name": "Lào Cai",
+      "operation": "add",
+      "gameName": "laocai",
+      "regionId": "ets2:region:vietnam",
+      "x": 417922.00390625,
+      "z": -113784.984375,
+      "population": 100017,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:622cb993-12a7-5426-9985-c1c47ff8135a",
+      "name": "Mai Châu",
+      "operation": "add",
+      "gameName": "maichau",
+      "regionId": "ets2:region:vietnam",
+      "x": 431275.38671875,
+      "z": -115907.68359375,
+      "population": 5145,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:e662d46d-63a1-5d60-9c96-019ad7fcd04d",
+      "name": "Mộc Châu",
+      "operation": "add",
+      "gameName": "mocchau",
+      "regionId": "ets2:region:vietnam",
+      "x": 429403.67578125,
+      "z": -114095.609375,
+      "population": 10020,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:f91f3969-1148-5639-a70d-a7573265ed12",
+      "name": "Móng Cái",
+      "operation": "add",
+      "gameName": "mongcai",
+      "regionId": "ets2:region:vietnam",
+      "x": 431436.1640625,
+      "z": -134393.67578125,
+      "population": 66434,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:e14d1c45-a7d4-5aa9-bb29-c373b419ad51",
+      "name": "Mường Lát",
+      "operation": "add",
+      "gameName": "muonglat",
+      "regionId": "ets2:region:vietnam",
+      "x": 431238.1328125,
+      "z": -113270.58984375,
+      "population": 2205,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:936448df-3fae-58bd-9dea-f0e1701d1014",
+      "name": "Mường Lay",
+      "operation": "add",
+      "gameName": "muonglay",
+      "regionId": "ets2:region:vietnam",
+      "x": 419033.60546875,
+      "z": -108437.71484375,
+      "population": 6068,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:453e674d-0f37-501e-99c3-155f493fd385",
+      "name": "Nghĩa Lộ",
+      "operation": "add",
+      "gameName": "nghialo",
+      "regionId": "ets2:region:vietnam",
+      "x": 424647.890625,
+      "z": -114808.2890625,
+      "population": 22253,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:a4a8a4f2-fc26-5278-8bc9-09c94f140b53",
+      "name": "Phong Thổ",
+      "operation": "add",
+      "gameName": "phongtholc",
+      "regionId": "ets2:region:vietnam",
+      "x": 416148,
+      "z": -110223,
+      "population": 5379,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:ff9698a9-c34a-545d-bfdb-8bca132484f3",
+      "name": "Phúc Yên",
+      "operation": "add",
+      "gameName": "phucyen",
+      "regionId": "ets2:region:vietnam",
+      "x": 428784.32421875,
+      "z": -120821.98046875,
+      "population": 82687,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:05ef9722-596a-5028-a0d7-29e5a812dfb8",
+      "name": "Chũ",
+      "operation": "add",
+      "gameName": "phuongchu",
+      "regionId": "ets2:region:vietnam",
+      "x": 429817.89453125,
+      "z": -126366.0859375,
+      "population": 6830,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:1be55110-a838-5a16-924a-9260f65306f7",
+      "name": "Phú Thọ",
+      "operation": "add",
+      "gameName": "phutho",
+      "regionId": "ets2:region:vietnam",
+      "x": 426651.06640625,
+      "z": -118062.94140625,
+      "population": 25308,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:9b1fbd7a-9014-5bc6-abf6-9a8a713b3302",
+      "name": "Quảng Yên",
+      "operation": "add",
+      "gameName": "quangyen",
+      "regionId": "ets2:region:vietnam",
+      "x": 432815.48828125,
+      "z": -127000.23828125,
+      "population": 85868,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:a74aa80b-80bc-5b75-8972-8567cd20abe1",
+      "name": "Sầm Sơn",
+      "operation": "add",
+      "gameName": "samson",
+      "regionId": "ets2:region:vietnam",
+      "x": 438635.2421875,
+      "z": -118995.3671875,
+      "population": 91567,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:5bc375e5-b03a-5eee-82e7-bfa6e33f4247",
+      "name": "Sa Pa",
+      "operation": "add",
+      "gameName": "sapa",
+      "regionId": "ets2:region:vietnam",
+      "x": 418570.6953125,
+      "z": -112696.6953125,
+      "population": 8975,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:fa860e6b-2cff-51a3-b216-50fac44593ed",
+      "name": "Sơn La",
+      "operation": "add",
+      "gameName": "sonla",
+      "regionId": "ets2:region:vietnam",
+      "x": 425042.9140625,
+      "z": -111319.109375,
+      "population": 70362,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:a8ff27f7-f4ed-5e75-a29b-28131f70ab75",
+      "name": "Thái Nguyên",
+      "operation": "add",
+      "gameName": "thainguyen",
+      "regionId": "ets2:region:vietnam",
+      "x": 426950.01171875,
+      "z": -122432.7890625,
+      "population": 249004,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:dfa01e26-ff22-5387-90f8-f90f42cefa0f",
+      "name": "Thanh Hóa",
+      "operation": "add",
+      "gameName": "thanhhoa",
+      "regionId": "ets2:region:vietnam",
+      "x": 437858.046875,
+      "z": -118227.77734375,
+      "population": 249012,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:9d27677e-f937-53c0-a75c-b027e4572400",
+      "name": "Than Uyên",
+      "operation": "add",
+      "gameName": "thanuyen",
+      "regionId": "ets2:region:vietnam",
+      "x": 421124.94140625,
+      "z": -112330.24609375,
+      "population": 5482,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:25ec5781-67af-524b-9300-ae11bf28583b",
+      "name": "Thọ Xuân",
+      "operation": "add",
+      "gameName": "thoxuan",
+      "regionId": "ets2:region:vietnam",
+      "x": 436593.53125,
+      "z": -116163.37109375,
+      "population": 5070,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:7155be5d-e6a2-5808-90a5-53b226982aad",
+      "name": "Trùng Khánh",
+      "operation": "add",
+      "gameName": "trungkhanh",
+      "regionId": "ets2:region:vietnam",
+      "x": 420848.5390625,
+      "z": -128895.8359375,
+      "population": 5408,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:a00ba568-2348-5b78-b6ac-312c4eeb2e40",
+      "name": "Tuyên Quang",
+      "operation": "add",
+      "gameName": "tuyenquang",
+      "regionId": "ets2:region:vietnam",
+      "x": 424408.55859375,
+      "z": -119365.25390625,
+      "population": 62375,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:42fdc7d1-e53e-5ecf-9842-d3adca84ef89",
+      "name": "Uông Bí",
+      "operation": "add",
+      "gameName": "uongbi",
+      "regionId": "ets2:region:vietnam",
+      "x": 432333.9140625,
+      "z": -126783.33984375,
+      "population": 113416,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:71dfe1be-da17-5c4d-93f6-c302231f3218",
+      "name": "Việt Trì",
+      "operation": "add",
+      "gameName": "viettri",
+      "regionId": "ets2:region:vietnam",
+      "x": 427456.53125,
+      "z": -118943.38671875,
+      "population": 140935,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:f331e15d-5eff-560c-893e-fbd7f8abcca2",
+      "name": "Vinh",
+      "operation": "add",
+      "gameName": "vinh",
+      "regionId": "ets2:region:vietnam",
+      "x": 444636.6171875,
+      "z": -115477.91015625,
+      "population": 230439,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:f2df8f21-82f7-5d8a-8336-e97854259043",
+      "name": "Vĩnh Yên",
+      "operation": "add",
+      "gameName": "vinhyen",
+      "regionId": "ets2:region:vietnam",
+      "x": 428075.56640625,
+      "z": -120313.5625,
+      "population": 99273,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:ff84807f-7deb-594b-b1a1-efbe8245227a",
+      "name": "Yên Bái",
+      "operation": "add",
+      "gameName": "yenbai",
+      "regionId": "ets2:region:vietnam",
+      "x": 424422.08984375,
+      "z": -117242.69921875,
+      "population": 75822,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:ef3662b4-cef4-5a63-a2f5-7d62da3a7a52",
+      "name": "Bắc Quang",
+      "operation": "add",
+      "gameName": "bacquang",
+      "regionId": "ets2:region:vietnam",
+      "x": 420270.01171875,
+      "z": -118271.41796875,
+      "population": 12946,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:bd5ce885-6eac-5655-a1f2-4163f122cd74",
+      "name": "Bảo Yên",
+      "operation": "add",
+      "gameName": "baoyen",
+      "regionId": "ets2:region:vietnam",
+      "x": 420642.3984375,
+      "z": -116046.625,
+      "population": 8074,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:7b660ee7-2049-5647-883f-a97125a46ac6",
+      "name": "Bá Thước",
+      "operation": "add",
+      "gameName": "bathuoc",
+      "regionId": "ets2:region:vietnam",
+      "x": 433783.8828125,
+      "z": -116002.8515625,
+      "population": 9692,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:46393c02-d56e-56d4-97de-e1508adf4eb1",
+      "name": "Chiêm Hóa",
+      "operation": "add",
+      "gameName": "chiemhoa",
+      "regionId": "ets2:region:vietnam",
+      "x": 422588.078125,
+      "z": -120197.14453125,
+      "population": 8488,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:3e0cc104-d1df-5cdd-a760-42b203d93886",
+      "name": "Đình Lập",
+      "operation": "add",
+      "gameName": "dinhlap",
+      "regionId": "ets2:region:vietnam",
+      "x": 429783.62109375,
+      "z": -129666.84765625,
+      "population": 4818,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:e1883252-2020-5f0c-9579-20c0a6554845",
+      "name": "Hương Sơn",
+      "operation": "add",
+      "gameName": "huongson",
+      "regionId": "ets2:region:vietnam",
+      "x": 445444.875,
+      "z": -113712.265625,
+      "population": 8972,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:fae0ad30-2e8a-5ff6-8c5c-5fe79f0853d1",
+      "name": "Lạc Sơn",
+      "operation": "add",
+      "gameName": "lacson",
+      "regionId": "ets2:region:vietnam",
+      "x": 433374.00390625,
+      "z": -117718.5625,
+      "population": 4141,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:84f205c0-43d6-581a-8c34-c601e43c4f45",
+      "name": "Lạc Thủy",
+      "operation": "add",
+      "gameName": "lacthuy",
+      "regionId": "ets2:region:vietnam",
+      "x": 433733.15234375,
+      "z": -119483.94140625,
+      "population": 5481,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:1afa1f9f-8a74-51c9-a849-7cd82804538a",
+      "name": "Tràng Định",
+      "operation": "add",
+      "gameName": "trangdinh",
+      "regionId": "ets2:region:vietnam",
+      "x": 424163.04296875,
+      "z": -127426.22265625,
+      "population": 5249,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:e375a401-a607-5d30-ad41-f7a934019cb4",
+      "name": "Tương Dương",
+      "operation": "add",
+      "gameName": "tuongduong",
+      "regionId": "ets2:region:vietnam",
+      "x": 438460.9453125,
+      "z": -109738.71484375,
+      "population": 3108,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:7a5baa7d-e2a4-5d79-bde3-e1c7810064f5",
+      "name": "Tân Sơn",
+      "operation": "add",
+      "gameName": "tanson",
+      "regionId": "ets2:region:vietnam",
+      "x": 427507.75390625,
+      "z": -116497.90234375,
+      "population": 7755,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:a5e054fd-eef5-5a3e-91de-187cf42930cc",
+      "name": "Côn Đảo",
+      "operation": "add",
+      "gameName": "condao",
+      "regionId": "ets2:region:vietnam",
+      "x": 511238.3359375,
+      "z": -99958.85546875,
+      "population": 9886,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:1989e034-0b87-57db-97b6-812e26245d0f",
+      "name": "Nghi Sơn",
+      "operation": "add",
+      "gameName": "nghison",
+      "regionId": "ets2:region:vietnam",
+      "x": 440449.3515625,
+      "z": -117317.41796875,
+      "population": 307304,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:dc8b81e9-5cd6-5f23-8cac-9acad36f5822",
+      "name": "Phú Quốc",
+      "operation": "add",
+      "gameName": "phuquoc",
+      "regionId": "ets2:region:vietnam",
+      "x": 495418.47265625,
+      "z": -86183.53125,
+      "population": 179480,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    },
+    {
+      "id": "city:f46c87d5-7715-54b7-93f2-614d9566d722",
+      "name": "Phú Quý",
+      "operation": "add",
+      "gameName": "phuquy",
+      "regionId": "ets2:region:vietnam",
+      "x": 503657.5078125,
+      "z": -119385.58203125,
+      "population": 32000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b26b5ade-3032-5779-b574-efc9ab3ffe51",
+        "station:a892b28f-b825-5633-9895-7d9d637d62c2",
+        "station:366b90d7-c66e-5fda-9fae-83e72e01cc41"
+      ]
+    }
+  ]
+}

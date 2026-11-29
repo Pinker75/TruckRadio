@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "montenegro",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:45eb128e-8a9d-512d-9b3b-62e38ea94378",
+      "gameName": "nikšić",
+      "regionId": "ets2:region:montenegro",
+      "x": 33588.23,
+      "z": 43338.98,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 54394,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:99c50fa7-0767-5df8-b43c-9239825a26b2",
+      "gameName": "bar",
+      "regionId": "ets2:region:montenegro",
+      "x": 33913.29,
+      "z": 48865.41,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 15868,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:e6c34065-6cea-5535-82c5-9d2c2a3a515a",
+      "gameName": "podgorica",
+      "regionId": "ets2:region:montenegro",
+      "x": 34326.11,
+      "z": 45528.54,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 173024,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:f3484f75-3c90-5e2c-b5bc-05c0048b659b",
+      "gameName": "bijelo polje",
+      "regionId": "ets2:region:montenegro",
+      "x": 36468.27,
+      "z": 42041.97,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 11635,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "mauritania",
+  "regions": [
+    {
+      "id": "ets2:region:mauritania",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:ad798a0b-a6e3-5b72-8905-85f86ee29833",
+      "operation": "add",
+      "name": "Radio Mauritanie",
+      "regionId": "ets2:region:mauritania",
+      "regionName": "Мавритания",
+      "url": "https://ec6.yesstreaming.net:2760/stream"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:71e5bc52-85b0-555c-bcc0-16bafc61fd41",
+      "name": "Akjoujt",
+      "operation": "add",
+      "gameName": "akjoujt",
+      "regionId": "ets2:region:mauritania",
+      "x": -160573.61328125,
+      "z": 146417.703125,
+      "population": 17220,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:0917608a-2dfd-5cec-81d7-932ffbc9d8c5",
+      "name": "Aleg",
+      "operation": "add",
+      "gameName": "aleg",
+      "regionId": "ets2:region:mauritania",
+      "x": -164233.90234375,
+      "z": 163672.08984375,
+      "population": 17019,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:5c26cdd9-9279-5167-b0b6-2e92e5e80dbb",
+      "name": "Atar",
+      "operation": "add",
+      "gameName": "atar",
+      "regionId": "ets2:region:mauritania",
+      "x": -150999.48046875,
+      "z": 145418.51171875,
+      "population": 34025,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:d7f4a74b-39fa-5caa-960c-429f6b722e65",
+      "name": "Aïoun el Atrouss",
+      "operation": "add",
+      "gameName": "ayounatrous",
+      "regionId": "ets2:region:mauritania",
+      "x": -139787.8828125,
+      "z": 176941.2265625,
+      "population": 34838,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:f4955c6e-dddd-51f7-906d-676a785259f4",
+      "name": "Bassikounou",
+      "operation": "add",
+      "gameName": "bassikounou",
+      "regionId": "ets2:region:mauritania",
+      "x": -119097.6484375,
+      "z": 189226.0859375,
+      "population": 19447,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:2df2766f-361d-5e0c-b15a-feefdc4de24f",
+      "name": "Boghé",
+      "operation": "add",
+      "gameName": "bogue",
+      "regionId": "ets2:region:mauritania",
+      "x": -166710.875,
+      "z": 167341.33203125,
+      "population": 19151,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:402efbea-7017-5431-b368-06a3bbf64add",
+      "name": "Boumdeid",
+      "operation": "add",
+      "gameName": "boumdeid",
+      "regionId": "ets2:region:mauritania",
+      "x": -148634.015625,
+      "z": 167657.30078125,
+      "population": 2418,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:b015f6d3-72c3-5a47-a92c-c7c5791362a9",
+      "name": "Chinguetti",
+      "operation": "add",
+      "gameName": "chinguetti",
+      "regionId": "ets2:region:mauritania",
+      "x": -147455.62109375,
+      "z": 148375.08984375,
+      "population": 4353,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:6e275872-5c93-55cc-9451-5193d2937267",
+      "name": "Choum",
+      "operation": "add",
+      "gameName": "choum",
+      "regionId": "ets2:region:mauritania",
+      "x": -149049.20703125,
+      "z": 140949.6015625,
+      "population": null,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null,
+      "populationUpperBound": 2168
+    },
+    {
+      "id": "city:79046a34-1bce-5de6-80c1-741e81a08413",
+      "name": "Fassala",
+      "operation": "add",
+      "gameName": "fassala",
+      "regionId": "ets2:region:mauritania",
+      "x": -116540.98046875,
+      "z": 191639.73828125,
+      "population": 11293,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:d7f0ed8f-4a8e-5cfa-83fd-f895ae85ec98",
+      "name": "F’Dérick",
+      "operation": "add",
+      "gameName": "fderik",
+      "regionId": "ets2:region:mauritania",
+      "x": -143885.81640625,
+      "z": 133548.13671875,
+      "population": 3317,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:04389ea2-82c2-55f4-901c-0a40d3a80ba4",
+      "name": "Kaédi",
+      "operation": "add",
+      "gameName": "kaedi",
+      "regionId": "ets2:region:mauritania",
+      "x": -164030.6484375,
+      "z": 170188.328125,
+      "population": 57672,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:5fd8d911-b4d3-530d-b80e-8ecd79e784b0",
+      "name": "Kiffa",
+      "operation": "add",
+      "gameName": "kiffa",
+      "regionId": "ets2:region:mauritania",
+      "x": -150708.00390625,
+      "z": 173143.36328125,
+      "population": 71680,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:4a2a3837-ae68-5167-8cf0-0962153b345f",
+      "name": "M’Bout",
+      "operation": "add",
+      "gameName": "mbout",
+      "regionId": "ets2:region:mauritania",
+      "x": -158926.34765625,
+      "z": 173684.3828125,
+      "population": 9128,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:44c4577e-8a98-5288-a7ff-6ade3ee2bd8e",
+      "name": "Néma",
+      "operation": "add",
+      "gameName": "nema",
+      "regionId": "ets2:region:mauritania",
+      "x": -125657.625,
+      "z": 181347.625,
+      "population": 34738,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:0b40bffe-2551-513a-a5ff-630d0f0450f4",
+      "name": "Nouadhibou",
+      "operation": "add",
+      "gameName": "nouadhibou",
+      "regionId": "ets2:region:mauritania",
+      "x": -169674.234375,
+      "z": 133680.78125,
+      "population": 173525,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:fa53c001-6ea8-53c4-9ee4-cf4071b2c875",
+      "name": "Nouakchott",
+      "operation": "add",
+      "gameName": "nouakchott",
+      "regionId": "ets2:region:mauritania",
+      "x": -174036.66015625,
+      "z": 152894.46484375,
+      "population": 1446761,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:61db1928-150a-50d6-9271-bb8a47fc0dd7",
+      "name": "Ouadane",
+      "operation": "add",
+      "gameName": "ouadane",
+      "regionId": "ets2:region:mauritania",
+      "x": -141523.9296875,
+      "z": 146197.9921875,
+      "population": 1814,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:8bc4eafa-bb87-5b05-ac81-143969050561",
+      "name": "Rosso",
+      "operation": "add",
+      "gameName": "rosso",
+      "regionId": "ets2:region:mauritania",
+      "x": -177522.21484375,
+      "z": 160797.3203125,
+      "population": 42670,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:df7c8e2c-74ee-583d-9f10-47f5ad31a27e",
+      "name": "Tidjikja",
+      "operation": "add",
+      "gameName": "tidjikja",
+      "regionId": "ets2:region:mauritania",
+      "x": -146906.62890625,
+      "z": 160316.26953125,
+      "population": 17086,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:53548726-4066-5557-b8c7-0846181f2640",
+      "name": "Tintane",
+      "operation": "add",
+      "gameName": "tintane",
+      "regionId": "ets2:region:mauritania",
+      "x": -144024.07421875,
+      "z": 176968.84375,
+      "population": 32319,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:7bb04d81-0781-5e65-a4ce-f0dd9a76a48e",
+      "name": "Zouérat",
+      "operation": "add",
+      "gameName": "zouerat",
+      "regionId": "ets2:region:mauritania",
+      "x": -139289.66796875,
+      "z": 133630.1328125,
+      "population": 62380,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:d69baa6b-248f-5936-bf5f-3fdb6f195c32",
+      "name": "Bir Moghrein",
+      "operation": "add",
+      "gameName": "birmoghrein",
+      "regionId": "ets2:region:mauritania",
+      "x": -130683.69921875,
+      "z": 119975.6875,
+      "population": 5126,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:25c650df-60f4-5055-b95f-ac5780a950b0",
+      "name": "bon_lanuar",
+      "operation": "add",
+      "gameName": "bon_lanuar",
+      "regionId": "ets2:region:mauritania",
+      "x": -167849.1171875,
+      "z": 132813.94921875,
+      "population": 1901,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:a7d7608c-1ee5-5e76-995b-382a926c102d",
+      "name": "Kubanni",
+      "operation": "add",
+      "gameName": "kubanni",
+      "regionId": "ets2:region:mauritania",
+      "x": -140441.94921875,
+      "z": 181430.91015625,
+      "population": 11833,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:ad798a0b-a6e3-5b72-8905-85f86ee29833"
+      ]
+    },
+    {
+      "id": "city:405955ab-dc48-58c6-8f49-e12aeda1a06b",
+      "name": "tiouilit",
+      "operation": "add",
+      "gameName": "tiouilit",
+      "regionId": "ets2:region:mauritania",
+      "x": -173959.66015625,
+      "z": 151964.52734375,
+      "population": 1200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:60cd4eab-5cda-55ff-a4bc-bac3dbe03e40",
+      "name": "Twajeel",
+      "operation": "add",
+      "gameName": "twajeel",
+      "regionId": "ets2:region:mauritania",
+      "x": -144878.1171875,
+      "z": 136559.19140625,
+      "population": 352,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "laos",
+  "regions": [
+    {
+      "id": "ets2:region:laos",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:74c79c75-753d-51db-96e5-a16badf7db3b",
+      "operation": "add",
+      "name": "Lao National Radio 103.7",
+      "regionId": "ets2:region:laos",
+      "regionName": "Лаос",
+      "url": "https://radio.lnr.org.la/fm103"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:4834012f-e616-5e10-82bf-a86d8de5d647",
+      "name": "Huay Xai",
+      "operation": "add",
+      "gameName": "houayxai",
+      "regionId": "ets2:region:laos",
+      "x": 423198.32421875,
+      "z": -89552.32421875,
+      "population": 29866,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:0a0f2a41-c03c-509c-9b2d-a63c64a6be88",
+      "name": "Luang Namtha",
+      "operation": "add",
+      "gameName": "luangnamtha",
+      "regionId": "ets2:region:laos",
+      "x": 421729.62890625,
+      "z": -96445.98046875,
+      "population": 28551,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:6d5da38b-dc32-57b2-8fd0-08ce6eeccef1",
+      "name": "Luang Prabang",
+      "operation": "add",
+      "gameName": "luangpra",
+      "regionId": "ets2:region:laos",
+      "x": 429676.0703125,
+      "z": -98064.75390625,
+      "population": 66982,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:3942420f-59b3-5f0a-8a5b-8a962c9337cc",
+      "name": "Muang Xai",
+      "operation": "add",
+      "gameName": "muangxai",
+      "regionId": "ets2:region:laos",
+      "x": 424758.9296875,
+      "z": -98983.9765625,
+      "population": 35289,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:c60aae7b-308a-5ee4-94a1-25428b3a0186",
+      "name": "Nam Bak",
+      "operation": "add",
+      "gameName": "nambaklaos",
+      "regionId": "ets2:region:laos",
+      "x": 426494.2578125,
+      "z": -101019.0625,
+      "population": 27814,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:710c6b48-b5e3-5759-926e-cd0be5203082",
+      "name": "Phôngsali",
+      "operation": "add",
+      "gameName": "phongsali",
+      "regionId": "ets2:region:laos",
+      "x": 418996.875,
+      "z": -102135.203125,
+      "population": 8161,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:0aefa12e-bb0f-534c-87bb-3e836e9dd4c6",
+      "name": "Phonsavan",
+      "operation": "add",
+      "gameName": "phonsavan",
+      "regionId": "ets2:region:laos",
+      "x": 434644.4140625,
+      "z": -103036.3671875,
+      "population": 48643,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:052241b7-d1a6-5fbf-9feb-2764a595f48f",
+      "name": "Sam Neua",
+      "operation": "add",
+      "gameName": "samneua",
+      "regionId": "ets2:region:laos",
+      "x": 430784.8046875,
+      "z": -110090.58984375,
+      "population": 17461,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:69d52dc8-9e00-5425-ba50-e308c26a6b01",
+      "name": "Muang Et",
+      "operation": "add",
+      "gameName": "muanget",
+      "regionId": "ets2:region:laos",
+      "x": 428320.9453125,
+      "z": -110138.83984375,
+      "population": 1880,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:96aed246-f0a4-5e0d-ba73-73ca1a297c0f",
+      "name": "Muang Khua",
+      "operation": "add",
+      "gameName": "muangkhua",
+      "regionId": "ets2:region:laos",
+      "x": 423457.47265625,
+      "z": -102691.890625,
+      "population": 262,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:a36d4ffd-1659-5de1-8fba-587c539e1e75",
+      "name": "Sop Bao",
+      "operation": "add",
+      "gameName": "sopbao",
+      "regionId": "ets2:region:laos",
+      "x": 429696.08984375,
+      "z": -112435.28515625,
+      "population": 1231,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:93bd4935-375b-56fa-934d-1235aad37c1c",
+      "name": "Viengkham",
+      "operation": "add",
+      "gameName": "viengkham",
+      "regionId": "ets2:region:laos",
+      "x": 429512.6328125,
+      "z": -104071.78515625,
+      "population": 1103,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:ac9c67fa-2d31-5a80-9189-ebe6de7d2824",
+      "name": "Houameuang",
+      "operation": "add",
+      "gameName": "houameuang",
+      "regionId": "ets2:region:laos",
+      "x": 432040.99609375,
+      "z": -106546.5546875,
+      "population": null,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null,
+      "populationUpperBound": 2426
+    },
+    {
+      "id": "city:ed99cede-76b2-582d-8ed9-9ebba2594333",
+      "name": "Muang Sing",
+      "operation": "add",
+      "gameName": "muangsing",
+      "regionId": "ets2:region:laos",
+      "x": 419757.52734375,
+      "z": -95579.20703125,
+      "population": 2808,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:d39e109a-01d4-53a4-ba11-dba85f1afb8a",
+      "name": "Muang Kham",
+      "operation": "add",
+      "gameName": "muangkham1",
+      "regionId": "ets2:region:laos",
+      "x": 434249.44921875,
+      "z": -105328.03515625,
+      "population": 48728,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    },
+    {
+      "id": "city:03fb3fb0-5001-5060-81d6-80788a00157d",
+      "name": "Namor district",
+      "operation": "add",
+      "gameName": "namo",
+      "regionId": "ets2:region:laos",
+      "x": 422856.0234375,
+      "z": -98352.421875,
+      "population": 48175,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:74c79c75-753d-51db-96e5-a16badf7db3b"
+      ]
+    }
+  ]
+}

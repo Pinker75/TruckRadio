@@ -1,0 +1,1775 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "south-africa",
+  "regions": [
+    {
+      "id": "ets2:region:south-africa",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393",
+      "operation": "add",
+      "name": "Algoa FM",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://edge.iono.fm/xice/54_medium.mp3"
+    },
+    {
+      "id": "station:81d548c0-e966-5111-a1e5-b7dddb2cd548",
+      "operation": "add",
+      "name": "Heart FM",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://streaming.fabrik.fm/heartfm/echocast/audio/low/index.m3u8"
+    },
+    {
+      "id": "station:04ff7845-8d91-53ec-82ac-210f525dddfc",
+      "operation": "add",
+      "name": "Kfm 94.5",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KFM.mp3"
+    },
+    {
+      "id": "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd",
+      "operation": "add",
+      "name": "Lesedi FM",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LESEDIAAC.aac"
+    },
+    {
+      "id": "station:8801abdb-a977-56ca-9ce9-c8a7110f7dde",
+      "operation": "add",
+      "name": "Motsweding FM",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MOTSWEDINGAAC.aac"
+    },
+    {
+      "id": "station:6c2d160b-7815-5c5d-9178-3510e7e2820b",
+      "operation": "add",
+      "name": "Radio Namakwaland",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://zas3.ndx.co.za:8034/stream"
+    },
+    {
+      "id": "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989",
+      "operation": "add",
+      "name": "OFM",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://edge.iono.fm/xice/ofm_live_medium.mp3"
+    },
+    {
+      "id": "station:2796d67d-634c-5b97-ae3b-15cddd77d26b",
+      "operation": "add",
+      "name": "RSG",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RSG.mp3"
+    },
+    {
+      "id": "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2",
+      "operation": "add",
+      "name": "Umhlobo Wenene FM",
+      "regionId": "ets2:region:south-africa",
+      "regionName": "ЮАР",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/UMHLOBOWENENEAAC.aac"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:e93da9aa-d91e-51e6-8ac7-daa33f6b36ff",
+      "operation": "add",
+      "name": "Aberdeen",
+      "gameName": "aberdeenza",
+      "regionId": "ets2:region:south-africa",
+      "x": 83137.62890625,
+      "z": 601498.375,
+      "population": 5133,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:1843832e-74ae-58e1-8391-9538fa6e5104",
+      "operation": "add",
+      "name": "Adelaide",
+      "gameName": "adelaide",
+      "regionId": "ets2:region:south-africa",
+      "x": 101566.57421875,
+      "z": 603688.7109375,
+      "population": 6126,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:189c861f-8963-578e-9a61-4307d2383d30",
+      "operation": "add",
+      "name": "Beaufort West",
+      "gameName": "beaufort",
+      "regionId": "ets2:region:south-africa",
+      "x": 70664.9375,
+      "z": 600536.89453125,
+      "population": 20066,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:eea2c05f-1ffd-5477-8b80-e1beafcdd26e",
+      "operation": "add",
+      "name": "Bloemfontein",
+      "gameName": "bloemfontein",
+      "regionId": "ets2:region:south-africa",
+      "x": 102272.46875,
+      "z": 568371.5390625,
+      "population": 472000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:753d81b4-ef00-5a3d-b85b-af2cdcfcb04c",
+      "operation": "add",
+      "name": "Botshabelo",
+      "gameName": "botshabelo",
+      "regionId": "ets2:region:south-africa",
+      "x": 106955.265625,
+      "z": 570652.0078125,
+      "population": 181712,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd"
+      ]
+    },
+    {
+      "id": "city:2cd2487d-6f7b-515b-b9a4-06ac1c8db5b2",
+      "operation": "add",
+      "name": "Brandvlei",
+      "gameName": "brandvlei",
+      "regionId": "ets2:region:south-africa",
+      "x": 53586.3125,
+      "z": 581440.66015625,
+      "population": 2859,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:4636fdcb-96c9-51d3-8b38-cb66e69d2f12",
+      "operation": "add",
+      "name": "Britstown",
+      "gameName": "britstown",
+      "regionId": "ets2:region:south-africa",
+      "x": 78604.8984375,
+      "z": 583348.4296875,
+      "population": 5145,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:6922c23c-dc9e-5f9e-a631-270cbd1c55b8",
+      "operation": "add",
+      "name": "Burgersdorp",
+      "gameName": "burgersdorp",
+      "regionId": "ets2:region:south-africa",
+      "x": 102380.05859375,
+      "z": 586838.3984375,
+      "population": 18869,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:e4fa370c-355f-513f-ac64-23dfb8f0fc56",
+      "operation": "add",
+      "name": "Caledon",
+      "gameName": "caledon",
+      "regionId": "ets2:region:south-africa",
+      "x": 44023.37890625,
+      "z": 619537.90234375,
+      "population": 13020,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:4e53423c-d297-5329-86d9-dbf7e6bc0b59",
+      "operation": "add",
+      "name": "Calvinia",
+      "gameName": "calvinia",
+      "regionId": "ets2:region:south-africa",
+      "x": 47255.1875,
+      "z": 591532.96875,
+      "population": 9680,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:00456e08-fe24-563b-9b68-11e0556ef820",
+      "operation": "add",
+      "name": "Cape Town",
+      "gameName": "capetown",
+      "regionId": "ets2:region:south-africa",
+      "x": 36089.5390625,
+      "z": 616319.609375,
+      "population": 3977000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:81d548c0-e966-5111-a1e5-b7dddb2cd548"
+      ]
+    },
+    {
+      "id": "city:0bdeb61a-bfb9-5845-a07d-383c56539642",
+      "operation": "add",
+      "name": "Carnarvon",
+      "gameName": "carnarvon",
+      "regionId": "ets2:region:south-africa",
+      "x": 67355.140625,
+      "z": 586617.1328125,
+      "population": 6612,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:02f7446c-f207-52dc-a38a-08665150bcae",
+      "operation": "add",
+      "name": "Cathcart",
+      "gameName": "cathcart",
+      "regionId": "ets2:region:south-africa",
+      "x": 109193.72265625,
+      "z": 600004.48046875,
+      "population": 2310,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:9e59eca5-1434-5df0-956d-eaa84c9e95af",
+      "operation": "add",
+      "name": "Ceres",
+      "gameName": "ceres",
+      "regionId": "ets2:region:south-africa",
+      "x": 43920.20703125,
+      "z": 610590.15625,
+      "population": 23873,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:068915ff-3102-57e4-ab91-05dd74941b2c",
+      "operation": "add",
+      "name": "Citrusdal",
+      "gameName": "citrusdal",
+      "regionId": "ets2:region:south-africa",
+      "x": 41716.1171875,
+      "z": 603259.83984375,
+      "population": 7177,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:6c2d160b-7815-5c5d-9178-3510e7e2820b"
+      ]
+    },
+    {
+      "id": "city:a8e951fd-d8a5-5e71-972c-8a88e4405fe7",
+      "operation": "add",
+      "name": "Clanwilliam",
+      "gameName": "clanwilliam",
+      "regionId": "ets2:region:south-africa",
+      "x": 40836.93359375,
+      "z": 598751.58984375,
+      "population": 7674,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:6c2d160b-7815-5c5d-9178-3510e7e2820b"
+      ]
+    },
+    {
+      "id": "city:bff42eb4-ab44-5838-9f61-76a72bbf1aa3",
+      "operation": "add",
+      "name": "Colesberg",
+      "gameName": "colesberg",
+      "regionId": "ets2:region:south-africa",
+      "x": 92440.14453125,
+      "z": 584912.125,
+      "population": 16869,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:dee8bdf1-9114-59b8-b31b-ba5f92c79be6",
+      "operation": "add",
+      "name": "Cookhouse",
+      "gameName": "cookhouse",
+      "regionId": "ets2:region:south-africa",
+      "x": 97838.8828125,
+      "z": 604570.80078125,
+      "population": 5707,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:6e7b64e7-0c1c-56f2-ba88-7d62fa5ed8da",
+      "operation": "add",
+      "name": "De Aar",
+      "gameName": "deaar",
+      "regionId": "ets2:region:south-africa",
+      "x": 83335.21484375,
+      "z": 583179.6796875,
+      "population": 29990,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:568e802a-c4fb-56a3-a886-054a5b926176",
+      "operation": "add",
+      "name": "Douglas",
+      "gameName": "douglasza",
+      "regionId": "ets2:region:south-africa",
+      "x": 81089.46484375,
+      "z": 568054.640625,
+      "population": 20083,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:45b4392b-fea2-51e4-bcfe-8db6250ee487",
+      "operation": "add",
+      "name": "East London",
+      "gameName": "eastlondon",
+      "regionId": "ets2:region:south-africa",
+      "x": 115485.23828125,
+      "z": 607318.12890625,
+      "population": 267007,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:02410f6c-8f9b-59b1-afef-8525eaa5954f",
+      "operation": "add",
+      "name": "Fraserburg",
+      "gameName": "fraserburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 61975.94140625,
+      "z": 596054.1015625,
+      "population": 3029,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:8b43302b-1038-50dd-9df9-98f0f7d68930",
+      "operation": "add",
+      "name": "Gansbaai",
+      "gameName": "gansbaai",
+      "regionId": "ets2:region:south-africa",
+      "x": 44394.8125,
+      "z": 623236.0546875,
+      "population": 11598,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:97a61c63-b20b-58d2-8a3d-ffb9740016b7",
+      "operation": "add",
+      "name": "Garies",
+      "gameName": "garies",
+      "regionId": "ets2:region:south-africa",
+      "x": 32763.58203125,
+      "z": 582862.375,
+      "population": 2105,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:e33103c5-5a4f-505b-806c-af2d0aef089d",
+      "operation": "add",
+      "name": "George",
+      "gameName": "george",
+      "regionId": "ets2:region:south-africa",
+      "x": 69831.5234375,
+      "z": 616842.62109375,
+      "population": 157394,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:f75a47a3-351d-54ed-9fe2-a3d1bd287bab",
+      "operation": "add",
+      "name": "Graaff-Reinet",
+      "gameName": "graaffreinet",
+      "regionId": "ets2:region:south-africa",
+      "x": 87323.20703125,
+      "z": 599409.44921875,
+      "population": 35672,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:9cc4ace0-0fa6-5582-832e-9049faf25ba4",
+      "operation": "add",
+      "name": "Grabouw",
+      "gameName": "grabouw",
+      "regionId": "ets2:region:south-africa",
+      "x": 41000.14453125,
+      "z": 618348.42578125,
+      "population": 30337,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:d221d959-dcb2-53ab-8abb-1155c4bad80b",
+      "operation": "add",
+      "name": "Griekwastad",
+      "gameName": "griekwastad",
+      "regionId": "ets2:region:south-africa",
+      "x": 76476.26953125,
+      "z": 565784.75390625,
+      "population": 6428,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:5a7223c8-494c-501d-b806-8a9527206ab3",
+      "operation": "add",
+      "name": "Groblershoop",
+      "gameName": "groblershoop",
+      "regionId": "ets2:region:south-africa",
+      "x": 65758.4140625,
+      "z": 566277.06640625,
+      "population": 4938,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:3beb01b2-d937-52ef-877d-509ba868405b",
+      "operation": "add",
+      "name": "Hanover",
+      "gameName": "hanoverza",
+      "regionId": "ets2:region:south-africa",
+      "x": 87384.92578125,
+      "z": 587152.984375,
+      "population": 4594,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:706bafd3-da66-516e-9fca-76acc67b5b71",
+      "operation": "add",
+      "name": "Heidelberg",
+      "gameName": "heidelberg",
+      "regionId": "ets2:region:south-africa",
+      "x": 57178.14453125,
+      "z": 618130.9140625,
+      "population": 8259,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:f85e196b-33c6-5128-b8a0-6853fd6468e4",
+      "operation": "add",
+      "name": "Hofmeyr",
+      "gameName": "hofmeyr",
+      "regionId": "ets2:region:south-africa",
+      "x": 97995.17578125,
+      "z": 593754.25390625,
+      "population": 3680,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:a4aa40b9-113b-5eb9-b841-0955d7245b3d",
+      "operation": "add",
+      "name": "Hopetown",
+      "gameName": "hopetown",
+      "regionId": "ets2:region:south-africa",
+      "x": 83009.12109375,
+      "z": 573174.60546875,
+      "population": 10259,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:56ad3ba4-d714-5266-8ef5-98605eee418e",
+      "operation": "add",
+      "name": "Humansdorp",
+      "gameName": "humansdorp",
+      "regionId": "ets2:region:south-africa",
+      "x": 88616.15234375,
+      "z": 618052.62890625,
+      "population": 28990,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:36772173-6e6c-539f-b2b1-c663f5351ec1",
+      "operation": "add",
+      "name": "Jagersfontein",
+      "gameName": "jagersfontei",
+      "regionId": "ets2:region:south-africa",
+      "x": 95008.24609375,
+      "z": 575208.57421875,
+      "population": 5729,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd"
+      ]
+    },
+    {
+      "id": "city:0fd02446-94f4-5236-9770-2ed370a803bd",
+      "operation": "add",
+      "name": "James Calata",
+      "gameName": "jamescalata",
+      "regionId": "ets2:region:south-africa",
+      "x": 106970.86328125,
+      "z": 588179.02734375,
+      "population": 5496,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:6759b979-8f39-5d43-ac71-54a8d70142dd",
+      "operation": "add",
+      "name": "Jansenville",
+      "gameName": "jansenville",
+      "regionId": "ets2:region:south-africa",
+      "x": 88478.01953125,
+      "z": 606641.265625,
+      "population": 5612,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:2103fce6-b64f-5b09-9282-b2068440876b",
+      "operation": "add",
+      "name": "Kakamas",
+      "gameName": "kakamas",
+      "regionId": "ets2:region:south-africa",
+      "x": 54279.3828125,
+      "z": 564959.9921875,
+      "population": 9538,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:73401155-d45b-5e79-9239-6d82f280e4be",
+      "operation": "add",
+      "name": "Kathu",
+      "gameName": "kathu",
+      "regionId": "ets2:region:south-africa",
+      "x": 74493.5703125,
+      "z": 554828.12890625,
+      "population": 11510,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:cc61917a-d132-5edb-9f92-13f4a9f0a096",
+      "operation": "add",
+      "name": "Kenhardt",
+      "gameName": "kenhardt",
+      "regionId": "ets2:region:south-africa",
+      "x": 59081.48828125,
+      "z": 570786.9453125,
+      "population": 4843,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:e2f275f9-6ce8-570b-bd4f-929b85ac4a57",
+      "operation": "add",
+      "name": "Kimberley",
+      "gameName": "kimberley",
+      "regionId": "ets2:region:south-africa",
+      "x": 89392.42578125,
+      "z": 565467.1796875,
+      "population": 225160,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:83ab8a8b-f8fe-5c4d-acdd-84b486d916b5",
+      "operation": "add",
+      "name": "Klaarstroom",
+      "gameName": "klaarstroom",
+      "regionId": "ets2:region:south-africa",
+      "x": 70577.94921875,
+      "z": 610480.80078125,
+      "population": 584,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:221ed937-83fc-54e6-855b-981fa41d5fba",
+      "operation": "add",
+      "name": "Klawer",
+      "gameName": "klawer",
+      "regionId": "ets2:region:south-africa",
+      "x": 37981.296875,
+      "z": 594919.51171875,
+      "population": 6234,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:6c2d160b-7815-5c5d-9178-3510e7e2820b"
+      ]
+    },
+    {
+      "id": "city:420bc89f-5f9b-5fe1-9d0c-4968c70d8436",
+      "operation": "add",
+      "name": "Klipplaat",
+      "gameName": "klipplaat",
+      "regionId": "ets2:region:south-africa",
+      "x": 85429.20703125,
+      "z": 607332.89453125,
+      "population": 2967,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:5101fc3f-b04d-5f5f-a060-a3bfcceed34d",
+      "operation": "add",
+      "name": "Knysna",
+      "gameName": "knysna",
+      "regionId": "ets2:region:south-africa",
+      "x": 75217.59765625,
+      "z": 617389.71875,
+      "population": 51078,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:c1217d0a-e8a4-54d7-992c-05cd73d6f364",
+      "operation": "add",
+      "name": "Koffiefontein",
+      "gameName": "koffiefontei",
+      "regionId": "ets2:region:south-africa",
+      "x": 91548.2421875,
+      "z": 571535.71484375,
+      "population": 10402,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd"
+      ]
+    },
+    {
+      "id": "city:e42ef10a-0d2d-562e-9ce4-e02ac60ff5aa",
+      "operation": "add",
+      "name": "Komani",
+      "gameName": "komani",
+      "regionId": "ets2:region:south-africa",
+      "x": 106967.13671875,
+      "z": 596065.0859375,
+      "population": 105605,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:9bc39cbe-5ba5-52fa-9607-565c92795805",
+      "operation": "add",
+      "name": "Kuruman",
+      "gameName": "kuruman",
+      "regionId": "ets2:region:south-africa",
+      "x": 78369.83984375,
+      "z": 552451.53515625,
+      "population": 13057,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:dbeee20c-29b4-5241-873e-861b68b61c7e",
+      "operation": "add",
+      "name": "KwaMaqoma",
+      "gameName": "kwamaqoma",
+      "regionId": "ets2:region:south-africa",
+      "x": 104620.7421875,
+      "z": 604904.30078125,
+      "population": 25668,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:b8bd47aa-1c93-5b55-82b2-1f6b5dc44200",
+      "operation": "add",
+      "name": "Ladismith",
+      "gameName": "ladismith",
+      "regionId": "ets2:region:south-africa",
+      "x": 60001.71875,
+      "z": 612218.421875,
+      "population": 7725,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:900ef701-41b8-5d0d-ae53-9188686a4dc9",
+      "operation": "add",
+      "name": "Laingsburg",
+      "gameName": "laingsburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 56031.73828125,
+      "z": 608809.58203125,
+      "population": 5667,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:6e33170d-9aa3-5711-9d7e-c922ce09e326",
+      "operation": "add",
+      "name": "Loeriesfontein",
+      "gameName": "loeriesfonte",
+      "regionId": "ets2:region:south-africa",
+      "x": 44901.77734375,
+      "z": 586384,
+      "population": 2744,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:473eb42d-ddc8-5c64-87a3-ef8953a82a29",
+      "operation": "add",
+      "name": "Loxton",
+      "gameName": "loxton",
+      "regionId": "ets2:region:south-africa",
+      "x": 69054.94140625,
+      "z": 591624.57421875,
+      "population": 1053,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:e805ebec-d98a-59b3-8b4e-1a7691277e2a",
+      "operation": "add",
+      "name": "Mahikeng",
+      "gameName": "mahikeng",
+      "regionId": "ets2:region:south-africa",
+      "x": 96728.90234375,
+      "z": 537936.30078125,
+      "population": 53414,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:8801abdb-a977-56ca-9ce9-c8a7110f7dde"
+      ]
+    },
+    {
+      "id": "city:01bbef02-ded8-5065-974c-5863c8f3d7cb",
+      "operation": "add",
+      "name": "Makhanda",
+      "gameName": "makhanda",
+      "regionId": "ets2:region:south-africa",
+      "x": 103969.44140625,
+      "z": 609400.984375,
+      "population": 67264,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:01760449-6dbb-5255-a4fe-e9ca840216c5",
+      "operation": "add",
+      "name": "Maletswai",
+      "gameName": "maletswai",
+      "regionId": "ets2:region:south-africa",
+      "x": 105686.6484375,
+      "z": 584227.3671875,
+      "population": 40487,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:89d2d712-042c-537b-bf3c-18c9e3dd4b5e",
+      "operation": "add",
+      "name": "Malmesbury",
+      "gameName": "malmesbury",
+      "regionId": "ets2:region:south-africa",
+      "x": 39372.6015625,
+      "z": 611615.5390625,
+      "population": 35831,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:e90cd1a4-7d99-578f-aeba-7ab77d4ad2a4",
+      "operation": "add",
+      "name": "Middelburg",
+      "gameName": "middelburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 91270,
+      "z": 591933.51953125,
+      "population": 21098,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:34946823-d6c6-53d9-90f1-41f6e379f4a6",
+      "operation": "add",
+      "name": "Miga",
+      "gameName": "miga",
+      "regionId": "ets2:region:south-africa",
+      "x": 96029.60546875,
+      "z": 535447.34765625,
+      "population": 2046,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:848b6e5c-ce59-54e4-af97-91e236a840a9",
+      "operation": "add",
+      "name": "Modderrivier",
+      "gameName": "moderiver",
+      "regionId": "ets2:region:south-africa",
+      "x": 87867.7109375,
+      "z": 568314.703125,
+      "population": null,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [],
+      "populationUpperBound": 2846
+    },
+    {
+      "id": "city:8baf4469-54f3-5ec4-9dc7-dac4528f17b4",
+      "operation": "add",
+      "name": "Molteno",
+      "gameName": "molteno",
+      "regionId": "ets2:region:south-africa",
+      "x": 103014.41796875,
+      "z": 591291.25,
+      "population": 11553,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:70039d76-5934-5255-b52e-126de378589c",
+      "operation": "add",
+      "name": "Montagu",
+      "gameName": "montagu",
+      "regionId": "ets2:region:south-africa",
+      "x": 50234.76171875,
+      "z": 614768.9765625,
+      "population": 15176,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:97b7c03a-699f-5a1f-bcb9-e1751f8ac936",
+      "operation": "add",
+      "name": "Mossel Bay",
+      "gameName": "mosselbay",
+      "regionId": "ets2:region:south-africa",
+      "x": 66134.87890625,
+      "z": 619268.23828125,
+      "population": 61644,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:03b4dfcf-08b0-5eb9-873b-374da566e5ce",
+      "operation": "add",
+      "name": "Murraysburg",
+      "gameName": "murraysburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 81208.5078125,
+      "z": 596709.07421875,
+      "population": 5069,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:e42ae3cf-0f1c-5168-908a-cc503f0ece2b",
+      "operation": "add",
+      "name": "Nieuwoudtville",
+      "gameName": "nieuwoudtvil",
+      "regionId": "ets2:region:south-africa",
+      "x": 41262.89453125,
+      "z": 590628.375,
+      "population": 2093,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:2652e4a8-8579-55fe-9c53-76882d93cd37",
+      "operation": "add",
+      "name": "Noupoort",
+      "gameName": "noupoort",
+      "regionId": "ets2:region:south-africa",
+      "x": 90826.3046875,
+      "z": 588983.20703125,
+      "population": 7848,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:2dd3d5ac-49e1-5bb9-9a64-1e7f79a0193c",
+      "operation": "add",
+      "name": "Nxuba",
+      "gameName": "nxuba",
+      "regionId": "ets2:region:south-africa",
+      "x": 96696.578125,
+      "z": 598819.3359375,
+      "population": 36671,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:ec72d084-2655-5cd6-9a14-b9d4d3ce9a57",
+      "operation": "add",
+      "name": "Olifantshoek",
+      "gameName": "olifantshoek",
+      "regionId": "ets2:region:south-africa",
+      "x": 72349.875,
+      "z": 557301.75390625,
+      "population": 10233,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:271cb98e-6bc3-5bd0-9fe7-b1ae389a6b03",
+      "operation": "add",
+      "name": "Orania",
+      "gameName": "orania",
+      "regionId": "ets2:region:south-africa",
+      "x": 86447.265625,
+      "z": 575051.96875,
+      "population": 892,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:d986a2c8-b478-5183-addc-ca38c7cbaa77",
+      "operation": "add",
+      "name": "Oudtshoorn",
+      "gameName": "oudtshoorn",
+      "regionId": "ets2:region:south-africa",
+      "x": 67798.265625,
+      "z": 612923.75,
+      "population": 61507,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:b72504ce-aaf7-545d-9838-f6bcaa6c557e",
+      "operation": "add",
+      "name": "Paarl",
+      "gameName": "paarl",
+      "regionId": "ets2:region:south-africa",
+      "x": 40106.91796875,
+      "z": 613829.765625,
+      "population": 112045,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:a0a54edb-b18e-593d-996e-654e007603aa",
+      "operation": "add",
+      "name": "Paterson",
+      "gameName": "paterson",
+      "regionId": "ets2:region:south-africa",
+      "x": 99220.078125,
+      "z": 611350.5078125,
+      "population": 5582,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:bbc830dc-b681-5c01-aa2c-d6b177d1a980",
+      "operation": "add",
+      "name": "Gqeberha",
+      "gameName": "pe",
+      "regionId": "ets2:region:south-africa",
+      "x": 96097.6953125,
+      "z": 616285.09765625,
+      "population": 762000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:4a50158d-f75b-51e0-b245-abace7a8c16c",
+      "operation": "add",
+      "name": "Pearston",
+      "gameName": "pearston",
+      "regionId": "ets2:region:south-africa",
+      "x": 92063.40234375,
+      "z": 602701.4453125,
+      "population": 3435,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:79f44d65-6433-5618-9a27-9af597345cd3",
+      "operation": "add",
+      "name": "Peddie",
+      "gameName": "peddie",
+      "regionId": "ets2:region:south-africa",
+      "x": 108310.6796875,
+      "z": 609550.15234375,
+      "population": 4658,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:f6161231-1c30-5841-a694-2120a9b115b0",
+      "operation": "add",
+      "name": "Petrusburg",
+      "gameName": "petrusburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 95169.6640625,
+      "z": 568682.83203125,
+      "population": 8435,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd"
+      ]
+    },
+    {
+      "id": "city:6fef9f14-1264-58c2-9aa8-e7df8bf33718",
+      "operation": "add",
+      "name": "Petrusville",
+      "gameName": "petrusville",
+      "regionId": "ets2:region:south-africa",
+      "x": 88501.328125,
+      "z": 577963.4609375,
+      "population": 5211,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:542b4930-22b6-5300-b0ef-81ccacdf0cf5",
+      "operation": "add",
+      "name": "Philipstown",
+      "gameName": "philipstown",
+      "regionId": "ets2:region:south-africa",
+      "x": 87141.94921875,
+      "z": 581759.4609375,
+      "population": 3365,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:b9ab1df1-711e-5e93-80f1-d14594c67110",
+      "operation": "add",
+      "name": "Piketberg",
+      "gameName": "piketberg",
+      "regionId": "ets2:region:south-africa",
+      "x": 38533.65234375,
+      "z": 605601.1015625,
+      "population": 12075,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:05419acf-2101-571e-b9e1-9363399468d9",
+      "operation": "add",
+      "name": "Pofadder",
+      "gameName": "pofadder",
+      "regionId": "ets2:region:south-africa",
+      "x": 44564.5546875,
+      "z": 568324.77734375,
+      "population": 3287,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:33de59d5-be0c-5a00-b331-f86039989a4a",
+      "operation": "add",
+      "name": "Postmasburg",
+      "gameName": "postmasburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 74693.99609375,
+      "z": 560881.40625,
+      "population": 30089,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:2db75278-9239-5cc3-86f5-1b43fc9ff577",
+      "operation": "add",
+      "name": "Prieska",
+      "gameName": "prieska",
+      "regionId": "ets2:region:south-africa",
+      "x": 72502.52734375,
+      "z": 574050.64453125,
+      "population": 14246,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:7e719be0-cd37-57ac-9f71-172b323a9bc7",
+      "operation": "add",
+      "name": "Prince Albert",
+      "gameName": "princealbert",
+      "regionId": "ets2:region:south-africa",
+      "x": 66199.22265625,
+      "z": 609531.8203125,
+      "population": 7054,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:1c1b1860-b244-5d79-871d-a57c35211cd3",
+      "operation": "add",
+      "name": "Qonce",
+      "gameName": "qonce",
+      "regionId": "ets2:region:south-africa",
+      "x": 111159.73828125,
+      "z": 605892.8828125,
+      "population": 63400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:b5b7c97e-b5c6-5ea1-abcf-7016efea9393"
+      ]
+    },
+    {
+      "id": "city:71790a29-3522-59be-931e-4cc3917157d0",
+      "operation": "add",
+      "name": "Reddersburg",
+      "gameName": "reddersburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 101286.21875,
+      "z": 574287.13671875,
+      "population": 4886,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:ef52103a-e266-50f8-a897-d38ba1d5bdb4",
+      "operation": "add",
+      "name": "Richmond",
+      "gameName": "richmond",
+      "regionId": "ets2:region:south-africa",
+      "x": 82242.6328125,
+      "z": 591216.3359375,
+      "population": 5122,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:725d7c5e-f04e-5909-9b1a-da2880a2b44a",
+      "operation": "add",
+      "name": "Riversdale",
+      "gameName": "riversdale",
+      "regionId": "ets2:region:south-africa",
+      "x": 59415.16015625,
+      "z": 618255.96875,
+      "population": 16176,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:5c98b687-27f5-51f1-a1a0-e36662257bdb",
+      "operation": "add",
+      "name": "Robertson",
+      "gameName": "robertson",
+      "regionId": "ets2:region:south-africa",
+      "x": 48005.73046875,
+      "z": 614971.30859375,
+      "population": 27715,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:f837c31e-efe1-5a45-a0dd-59de8cfc2e22",
+      "operation": "add",
+      "name": "Rouxville",
+      "gameName": "rouxville",
+      "regionId": "ets2:region:south-africa",
+      "x": 106580.453125,
+      "z": 581340.03515625,
+      "population": 7310,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd"
+      ]
+    },
+    {
+      "id": "city:254e79d0-19c1-5e96-b1b0-c18bb98b293d",
+      "operation": "add",
+      "name": "Setlagole",
+      "gameName": "setlagole",
+      "regionId": "ets2:region:south-africa",
+      "x": 92317.0234375,
+      "z": 541453.6484375,
+      "population": 19452,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:8801abdb-a977-56ca-9ce9-c8a7110f7dde"
+      ]
+    },
+    {
+      "id": "city:ca18bc71-439a-55c0-8643-6a320cbf32f4",
+      "operation": "add",
+      "name": "Smithfield",
+      "gameName": "smithfield",
+      "regionId": "ets2:region:south-africa",
+      "x": 104206.75390625,
+      "z": 579272.99609375,
+      "population": 4779,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:8f5b7b7b-938e-571e-91e5-ec9fe6722f9a",
+      "operation": "add",
+      "name": "Springbok",
+      "gameName": "springbok",
+      "regionId": "ets2:region:south-africa",
+      "x": 31642.23828125,
+      "z": 573641.484375,
+      "population": 12790,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:9cb3ec5e-f5f8-55e0-98a3-46c93be88828",
+      "operation": "add",
+      "name": "Springfontein",
+      "gameName": "springfontei",
+      "regionId": "ets2:region:south-africa",
+      "x": 96670.23828125,
+      "z": 580279.0859375,
+      "population": 3699,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:6810c7de-dfde-5330-8431-d6e5456def7c",
+      "operation": "add",
+      "name": "Steynsburg",
+      "gameName": "steynsburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 97893.609375,
+      "z": 590098.7734375,
+      "population": 8519,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:b28c3c6c-7069-511e-98b1-3dd76c2f8be8",
+      "operation": "add",
+      "name": "Steytlerville",
+      "gameName": "steytlervill",
+      "regionId": "ets2:region:south-africa",
+      "x": 85877.37109375,
+      "z": 610345.79296875,
+      "population": 1835,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:6ca64417-d6b2-5ad0-8e2b-4d425ff3fd1f",
+      "operation": "add",
+      "name": "Still Bay",
+      "gameName": "stillbay",
+      "regionId": "ets2:region:south-africa",
+      "x": 61148.265625,
+      "z": 621119.3828125,
+      "population": 3514,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:cabc094f-f40f-5d1f-bbd3-461b7612adbe",
+      "operation": "add",
+      "name": "Struisbaai",
+      "gameName": "struisbaai",
+      "regionId": "ets2:region:south-africa",
+      "x": 49088.734375,
+      "z": 625821.7734375,
+      "population": 3877,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:8358cda1-1cee-5c2b-ab2c-509b3898bc08",
+      "operation": "add",
+      "name": "Strydenburg",
+      "gameName": "strydenburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 80073.109375,
+      "z": 576898.328125,
+      "population": 2987,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:0ccd4f4c-3735-5a5c-a2fb-ba3a9e93a1a2",
+      "operation": "add",
+      "name": "Stutterheim",
+      "gameName": "stutterheim",
+      "regionId": "ets2:region:south-africa",
+      "x": 111661.37109375,
+      "z": 603000.77734375,
+      "population": 24673,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:5f0ad2e9-2803-5bde-8d28-5c0ac4d6c658",
+      "operation": "add",
+      "name": "Sutherland",
+      "gameName": "sutherland",
+      "regionId": "ets2:region:south-africa",
+      "x": 54996.94921875,
+      "z": 600832.8984375,
+      "population": 2836,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:19b52a5c-aece-5e43-8c30-5f95e311370a",
+      "operation": "add",
+      "name": "Swellendam",
+      "gameName": "swellendam",
+      "regionId": "ets2:region:south-africa",
+      "x": 52996.30078125,
+      "z": 617431.60546875,
+      "population": 17537,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    },
+    {
+      "id": "city:b2e96371-ddfe-59db-ac7f-36f5cfde3b90",
+      "operation": "add",
+      "name": "Tarkastad",
+      "gameName": "tarkastad",
+      "regionId": "ets2:region:south-africa",
+      "x": 101641.5859375,
+      "z": 596923.84765625,
+      "population": 6059,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:22d05512-c2f8-5b11-9262-c1d3477ef283",
+      "operation": "add",
+      "name": "Thaba Nchu",
+      "gameName": "thabanchu",
+      "regionId": "ets2:region:south-africa",
+      "x": 108242.2734375,
+      "z": 569120.890625,
+      "population": 70118,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd"
+      ]
+    },
+    {
+      "id": "city:debcd553-7223-5da8-8344-4821ffc9b923",
+      "operation": "add",
+      "name": "Trompsburg",
+      "gameName": "trompsburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 97533.96875,
+      "z": 576838.44140625,
+      "population": 5338,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:178944b7-d8a8-5ca3-a514-a6eb8a8728fd"
+      ]
+    },
+    {
+      "id": "city:8e83902a-5ab9-54b0-8e35-377cc6f11062",
+      "operation": "add",
+      "name": "Uniondale",
+      "gameName": "uniondale",
+      "regionId": "ets2:region:south-africa",
+      "x": 75661.390625,
+      "z": 613871.0546875,
+      "population": 4525,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:78ab057d-0dc2-50cf-b5fc-3d517c680269",
+      "operation": "add",
+      "name": "Upington",
+      "gameName": "upington",
+      "regionId": "ets2:region:south-africa",
+      "x": 59265.5546875,
+      "z": 562437.3046875,
+      "population": 57220,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:c965308a-5609-51ad-9fae-8ccf6a800c4f",
+      "operation": "add",
+      "name": "Vanrhynsdorp",
+      "gameName": "vanrhynsdorp",
+      "regionId": "ets2:region:south-africa",
+      "x": 38529.8828125,
+      "z": 591496.6171875,
+      "population": 6272,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:6c2d160b-7815-5c5d-9178-3510e7e2820b"
+      ]
+    },
+    {
+      "id": "city:b3897a0e-87ea-58c6-b5d5-f03772c43e6d",
+      "operation": "add",
+      "name": "Vanwyksvlei",
+      "gameName": "vanwyksvlei",
+      "regionId": "ets2:region:south-africa",
+      "x": 64867.85546875,
+      "z": 580687.66796875,
+      "population": 1721,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:c1dfe2db-83c9-5618-b7e3-8574fb86e146",
+      "operation": "add",
+      "name": "Venterstad",
+      "gameName": "venterstad",
+      "regionId": "ets2:region:south-africa",
+      "x": 97962.43359375,
+      "z": 584814.21484375,
+      "population": 4989,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:9ff4f935-dfd9-50bd-a9f5-123b7e2f8053",
+      "operation": "add",
+      "name": "Victoria West",
+      "gameName": "victoriawest",
+      "regionId": "ets2:region:south-africa",
+      "x": 75576.69140625,
+      "z": 591000.9609375,
+      "population": 8254,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:2796d67d-634c-5b97-ae3b-15cddd77d26b"
+      ]
+    },
+    {
+      "id": "city:e59b39b3-2206-5d05-b2ac-d0b55166622a",
+      "operation": "add",
+      "name": "Vosburg",
+      "gameName": "vosburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 73400.55078125,
+      "z": 582920.578125,
+      "population": 1259,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:c739448a-6fdb-5800-8db0-173d890647a0",
+      "operation": "add",
+      "name": "Vryburg",
+      "gameName": "vryburg",
+      "regionId": "ets2:region:south-africa",
+      "x": 89169.67578125,
+      "z": 547835.83203125,
+      "population": 21182,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:12db62d8-eea8-5fa0-98f7-66a81c6c4989"
+      ]
+    },
+    {
+      "id": "city:4388d203-885f-508d-ac81-ff1ff9035887",
+      "operation": "add",
+      "name": "Welgemoed",
+      "gameName": "welgemoed",
+      "regionId": "ets2:region:south-africa",
+      "x": 65574.171875,
+      "z": 605372.8984375,
+      "population": 120,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:f23aa2c9-9c58-5026-aee5-a5e2480197eb",
+      "operation": "add",
+      "name": "Williston",
+      "gameName": "williston",
+      "regionId": "ets2:region:south-africa",
+      "x": 57149.0625,
+      "z": 590200.6875,
+      "population": 3368,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:daa7a913-38b9-582c-ad49-4f8d87a305ab",
+      "operation": "add",
+      "name": "Willowmore",
+      "gameName": "willowmore",
+      "regionId": "ets2:region:south-africa",
+      "x": 78479.6640625,
+      "z": 609994.4296875,
+      "population": 7678,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:0cbdfdb4-50f6-59ce-9bab-f9079faaf2f2"
+      ]
+    },
+    {
+      "id": "city:088951e8-9c4d-5fec-bb99-d045192fbfdf",
+      "operation": "add",
+      "name": "Witsand",
+      "gameName": "witsand",
+      "regionId": "ets2:region:south-africa",
+      "x": 56765.91015625,
+      "z": 621586.9921875,
+      "population": 439,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": []
+    },
+    {
+      "id": "city:69000530-9281-5254-b25b-ad3f52ce269b",
+      "operation": "add",
+      "name": "Worcester",
+      "gameName": "worcester",
+      "regionId": "ets2:region:south-africa",
+      "x": 44660.67578125,
+      "z": 613802.84375,
+      "population": 97078,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:04ff7845-8d91-53ec-82ac-210f525dddfc"
+      ]
+    }
+  ]
+}

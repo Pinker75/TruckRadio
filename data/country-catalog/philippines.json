@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "philippines",
+  "regions": [
+    {
+      "id": "ets2:region:philippines",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:c9f8aac5-9611-5c92-8d3e-6e41c3ab1dd8",
+      "operation": "add",
+      "name": "DZRH 666 AM",
+      "regionId": "ets2:region:philippines",
+      "regionName": "Филиппины",
+      "url": "https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:c42f9269-d7b3-5216-b087-e63e434de7e1",
+      "name": "Bongao",
+      "operation": "add",
+      "gameName": "bangao",
+      "regionId": "ets2:region:philippines",
+      "x": 558605.25,
+      "z": -187038.0078125,
+      "population": 18571,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:c9f8aac5-9611-5c92-8d3e-6e41c3ab1dd8"
+      ]
+    }
+  ]
+}

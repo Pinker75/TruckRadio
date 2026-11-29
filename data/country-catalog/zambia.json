@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "zambia",
+  "regions": [
+    {
+      "id": "ets2:region:zambia",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+      "operation": "add",
+      "name": "Q FM Zambia",
+      "regionId": "ets2:region:zambia",
+      "regionName": "Замбия",
+      "url": "https://s3.myradiostream.com:7620/listen.mp3"
+    },
+    {
+      "id": "station:5d570304-d067-56c6-b9cb-b1a419c2298a",
+      "operation": "add",
+      "name": "Radio Phoenix FM",
+      "regionId": "ets2:region:zambia",
+      "regionName": "Замбия",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_PHOENIXAAC_SC"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:9ba6db8e-65ff-5e51-86f3-a8839d50da86",
+      "name": "Choma",
+      "operation": "add",
+      "gameName": "choma",
+      "regionId": "ets2:region:zambia",
+      "x": 111355.546875,
+      "z": 455519.55078125,
+      "population": 98974,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:ce28ae05-2188-53d2-9395-1d35aaefbbbc",
+      "name": "Isoka",
+      "operation": "add",
+      "gameName": "isoka",
+      "regionId": "ets2:region:zambia",
+      "x": 157459.4921875,
+      "z": 391166.61328125,
+      "population": 31739,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:e97fcaf5-6e6f-5988-8d01-48d23d54a44c",
+      "name": "Kabwe",
+      "operation": "add",
+      "gameName": "kabwe",
+      "regionId": "ets2:region:zambia",
+      "x": 123703.328125,
+      "z": 431442.7421875,
+      "population": 288598,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:33056613-b23b-5aca-b256-6f47fb5ead49",
+      "name": "Kalomo",
+      "operation": "add",
+      "gameName": "kalomo",
+      "regionId": "ets2:region:zambia",
+      "x": 106517.22265625,
+      "z": 459595.55078125,
+      "population": 30781,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:de0d9642-4a0c-584e-aafe-94b6b31f9775",
+      "name": "Livingstone",
+      "operation": "add",
+      "gameName": "livingstone",
+      "regionId": "ets2:region:zambia",
+      "x": 101254.18359375,
+      "z": 466285.8046875,
+      "population": 178361,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:d297a35c-73ab-5a65-8a41-756db9987c94",
+      "name": "Lusaka",
+      "operation": "add",
+      "gameName": "lusaka",
+      "regionId": "ets2:region:zambia",
+      "x": 122321.13671875,
+      "z": 441425.0625,
+      "population": 2212301,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:b2700f26-8ca7-5dfa-ab1e-2b5af5bac21c",
+      "name": "Mazabuka",
+      "operation": "add",
+      "gameName": "mazabuka",
+      "regionId": "ets2:region:zambia",
+      "x": 118456.51953125,
+      "z": 446257.34375,
+      "population": 104412,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:21de795f-bb8b-5299-80ed-67ee3b76466d",
+      "name": "Mpika",
+      "operation": "add",
+      "gameName": "mpika",
+      "regionId": "ets2:region:zambia",
+      "x": 150670.140625,
+      "z": 406051.2421875,
+      "population": 63740,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    },
+    {
+      "id": "city:9edddc5f-48d8-5eae-8364-816c45f32926",
+      "name": "Serenje",
+      "operation": "add",
+      "gameName": "serenje",
+      "regionId": "ets2:region:zambia",
+      "x": 140643.10546875,
+      "z": 421919.109375,
+      "population": 30217,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:5585282f-5c0f-5c1e-bc96-00565679e40b",
+        "station:5d570304-d067-56c6-b9cb-b1a419c2298a"
+      ]
+    }
+  ]
+}

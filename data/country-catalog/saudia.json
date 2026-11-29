@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "saudia",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:1429db70-c91e-50cb-9c37-345f6e625719",
+      "gameName": "alwajh",
+      "regionId": "ets2:region:saudia",
+      "x": 132291.0,
+      "z": 126265.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 33868,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:47c35fc1-0a70-53fc-a486-3b7c6a06e979",
+      "gameName": "haql",
+      "regionId": "ets2:region:saudia",
+      "x": 115406.0,
+      "z": 106289.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 25652,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:4b0d4cd2-fd3a-5e9c-b959-305ead2b760f",
+      "gameName": "alkhuraybah",
+      "regionId": "ets2:region:saudia",
+      "x": 119755.0,
+      "z": 115484.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": false,
+      "stationIds": null,
+      "populationUpperBound": 2499
+    },
+    {
+      "id": "city:6b508855-b337-5b68-a234-bb2fb734a4ac",
+      "gameName": "muwaileh",
+      "regionId": "ets2:region:saudia",
+      "x": 123074.0,
+      "z": 118888.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 3787,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:a281502e-bb09-5441-8022-e86dc0f8aadd",
+      "gameName": "yanbu",
+      "regionId": "ets2:region:saudia",
+      "x": 146416.0,
+      "z": 135205.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 331916,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:a58b4f38-dc69-54ba-9a38-076db5f3df37",
+      "gameName": "albad2",
+      "regionId": "ets2:region:saudia",
+      "x": 117591.4,
+      "z": 113034.4,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 16583,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:b79c26af-b4ea-5986-8344-1e81c9ab0e3f",
+      "gameName": "alsharaf",
+      "regionId": "ets2:region:saudia",
+      "x": 118555.0,
+      "z": 108585.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": false,
+      "stationIds": null,
+      "populationUpperBound": 2499
+    },
+    {
+      "id": "city:e57cc578-7ebd-5007-bdc3-4de172e14a1b",
+      "gameName": "medinah",
+      "regionId": "ets2:region:saudia",
+      "x": 153635.0,
+      "z": 129098.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1411599,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:f137dff3-6947-525e-b14e-537c09062f9c",
+      "gameName": "duba1",
+      "regionId": "ets2:region:saudia",
+      "x": 125716.9,
+      "z": 121014.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 39543,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:94ba6c7c-6a71-5ae8-8987-d2e2dc69feb5",
+      "gameName": "dahaban",
+      "regionId": "ets2:region:saudia",
+      "x": 113712.0,
+      "z": 110822.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 0,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

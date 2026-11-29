@@ -1,0 +1,1069 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "myanmar",
+  "regions": [
+    {
+      "id": "ets2:region:myanmar",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1",
+      "operation": "add",
+      "name": "Cherry FM",
+      "regionId": "ets2:region:myanmar",
+      "regionName": "Мьянма",
+      "url": "https://cherry.akiyaresearch.com:444/stream/89/"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:0d12a953-01d2-5ca0-9698-8f8ea3f76f09",
+      "name": "Ann",
+      "operation": "add",
+      "gameName": "ann",
+      "regionId": "ets2:region:myanmar",
+      "x": 409796.82421875,
+      "z": -53286.79296875,
+      "population": 20761,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c96d91fa-acde-57a2-a790-1e6fec70f222",
+      "name": "Bhamo",
+      "operation": "add",
+      "gameName": "bhamo",
+      "regionId": "ets2:region:myanmar",
+      "x": 392714.06640625,
+      "z": -82529.0625,
+      "population": 76249,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:e4498021-fbac-5f85-9136-c8fde30eed1c",
+      "name": "Chauk",
+      "operation": "add",
+      "gameName": "chauk",
+      "regionId": "ets2:region:myanmar",
+      "x": 405600.03515625,
+      "z": -60662.66015625,
+      "population": 64691,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:ecfcc552-02ac-5b97-8aa7-3cefce6c7490",
+      "name": "Dawei",
+      "operation": "add",
+      "gameName": "dawei",
+      "regionId": "ets2:region:myanmar",
+      "x": 455177.546875,
+      "z": -60293.33984375,
+      "population": 122400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:296e0454-ecbd-54a7-b24e-1bdc1f8c3db4",
+      "name": "Gangaw",
+      "operation": "add",
+      "gameName": "gangaw",
+      "regionId": "ets2:region:myanmar",
+      "x": 396420.51171875,
+      "z": -60650.99609375,
+      "population": 20082,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:a55b7a33-431d-5c93-8348-9afe64ab663a",
+      "name": "Hakha",
+      "operation": "add",
+      "gameName": "hakha",
+      "regionId": "ets2:region:myanmar",
+      "x": 392350.390625,
+      "z": -59336.4453125,
+      "population": 32018,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:89a8cba3-a95c-5eb8-be8f-7448e01cbdf0",
+      "name": "Kalaw",
+      "operation": "add",
+      "gameName": "kalaw",
+      "regionId": "ets2:region:myanmar",
+      "x": 411754.65234375,
+      "z": -69658.73046875,
+      "population": 27300,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:8060ed7f-a0fe-5a2a-838c-a72156ee0433",
+      "name": "Kalay",
+      "operation": "add",
+      "gameName": "kalay",
+      "regionId": "ets2:region:myanmar",
+      "x": 390326.75390625,
+      "z": -63441.25390625,
+      "population": 207993,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:3a240ca1-81bf-5974-b887-9817972f7985",
+      "name": "Katha",
+      "operation": "add",
+      "gameName": "katha",
+      "regionId": "ets2:region:myanmar",
+      "x": 391064.53515625,
+      "z": -77850.84765625,
+      "population": 55613,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c709b199-cd18-51da-916f-abbb45fbbc1f",
+      "name": "Kawthaung",
+      "operation": "add",
+      "gameName": "kawthaung",
+      "regionId": "ets2:region:myanmar",
+      "x": 481473.046875,
+      "z": -50902.796875,
+      "population": 40600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:83faab6c-6987-587f-a881-d852188beb97",
+      "name": "Keng Tung",
+      "operation": "add",
+      "gameName": "kengtung",
+      "regionId": "ets2:region:myanmar",
+      "x": 415585,
+      "z": -87470,
+      "population": 43346,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:677eaa74-66c5-57db-ac4e-cf6dc0728dfd",
+      "name": "Kutkai",
+      "operation": "add",
+      "gameName": "kutkai",
+      "regionId": "ets2:region:myanmar",
+      "x": 399100.53125,
+      "z": -84271.08203125,
+      "population": 19900,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:fe396786-3bde-51dd-a303-4e6dde606a8e",
+      "name": "Kyaukme",
+      "operation": "add",
+      "gameName": "kyaukme",
+      "regionId": "ets2:region:myanmar",
+      "x": 402175.484375,
+      "z": -77218.55078125,
+      "population": 48900,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:0144f898-f9c9-5100-ae74-060f6cce9fea",
+      "name": "Kyaukpyu",
+      "operation": "add",
+      "gameName": "kyaukpyu",
+      "regionId": "ets2:region:myanmar",
+      "x": 410221.64453125,
+      "z": -49593.8515625,
+      "population": 33573,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:bb23bd8e-45b0-5f15-9d43-6e97a3bfe962",
+      "name": "Kyaukse",
+      "operation": "add",
+      "gameName": "kyaukse",
+      "regionId": "ets2:region:myanmar",
+      "x": 405063.01171875,
+      "z": -69666.84375,
+      "population": 39355,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:9fd77bce-e23c-586c-9ec0-0852b6fed325",
+      "name": "Lashio",
+      "operation": "add",
+      "gameName": "lashio",
+      "regionId": "ets2:region:myanmar",
+      "x": 401542.5625,
+      "z": -82061.9765625,
+      "population": 107242,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:619cc026-d040-5455-869a-08fa842bd249",
+      "name": "Laukkai, Kokang",
+      "operation": "add",
+      "gameName": "laukkai",
+      "regionId": "ets2:region:myanmar",
+      "x": 399745.73046875,
+      "z": -89160.7265625,
+      "population": 32900,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:0abf8918-e32e-5554-a000-cf5b1bb31323",
+      "name": "Loikaw",
+      "operation": "add",
+      "gameName": "loikaw",
+      "regionId": "ets2:region:myanmar",
+      "x": 419090.49609375,
+      "z": -70275.0703125,
+      "population": 62395,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:0c1a3fcb-aa94-5fa3-ab46-79035a27a445",
+      "name": "Magway",
+      "operation": "add",
+      "gameName": "magway",
+      "regionId": "ets2:region:myanmar",
+      "x": 410164.62890625,
+      "z": -59237.21484375,
+      "population": 87156,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c4f0b14b-a20c-540c-a783-7d7a4111cce4",
+      "name": "Mandalay",
+      "operation": "add",
+      "gameName": "mandalay",
+      "regionId": "ets2:region:myanmar",
+      "x": 402895.77734375,
+      "z": -70606.04296875,
+      "population": 1162500,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:6a77c773-9164-5e40-a52b-46671d6e7a33",
+      "name": "Maungdaw",
+      "operation": "add",
+      "gameName": "maungdaw",
+      "regionId": "ets2:region:myanmar",
+      "x": 398857.87109375,
+      "z": -47563.578125,
+      "population": 25000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:4633c86c-3935-5438-93f4-0908a924fe57",
+      "name": "Mawlamyine",
+      "operation": "add",
+      "gameName": "mawlamyine",
+      "regionId": "ets2:region:myanmar",
+      "x": 440839.68359375,
+      "z": -64880.71875,
+      "population": 229494,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:385d9d8c-49e6-58b2-8b5d-fdb91d80ce33",
+      "name": "Meiktila",
+      "operation": "add",
+      "gameName": "meiktila",
+      "regionId": "ets2:region:myanmar",
+      "x": 408391.91796875,
+      "z": -66235.27734375,
+      "population": 105231,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:e60952a2-4331-5f27-b434-b8cb98ba64eb",
+      "name": "Minbu",
+      "operation": "add",
+      "gameName": "minbu",
+      "regionId": "ets2:region:myanmar",
+      "x": 409756.640625,
+      "z": -58826.6015625,
+      "population": 27100,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:3b0fc28a-2d5f-5ee7-9cfb-148bbd18efff",
+      "name": "Mogok",
+      "operation": "add",
+      "gameName": "mogok",
+      "regionId": "ets2:region:myanmar",
+      "x": 398552.421875,
+      "z": -75585.80859375,
+      "population": 80108,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:d28a1da6-e82d-52d1-8c2a-7aa15e6d3fc9",
+      "name": "Mohnyin",
+      "operation": "add",
+      "gameName": "mohnyin",
+      "regionId": "ets2:region:myanmar",
+      "x": 387713.77734375,
+      "z": -79409.1640625,
+      "population": 35000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:d47d73f6-adf7-5efc-b868-62cafba7ebe9",
+      "name": "Mong La",
+      "operation": "add",
+      "gameName": "mongla",
+      "regionId": "ets2:region:myanmar",
+      "x": 414294.9921875,
+      "z": -90571.3359375,
+      "population": 14608,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:26a5683b-466c-5d83-a430-90842bb0dc44",
+      "name": "Mongyai",
+      "operation": "add",
+      "gameName": "mongyai",
+      "regionId": "ets2:region:myanmar",
+      "x": 405221.90625,
+      "z": -81998.90234375,
+      "population": 18147,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:d63b233e-dc29-523d-82a7-baa2aae7624e",
+      "name": "Monywa",
+      "operation": "add",
+      "gameName": "monywa",
+      "regionId": "ets2:region:myanmar",
+      "x": 399454.609375,
+      "z": -65893.88671875,
+      "population": 149582,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:71513dfc-074b-59e0-9dc5-637a15fc6658",
+      "name": "Mrauk-U",
+      "operation": "add",
+      "gameName": "mrauku",
+      "regionId": "ets2:region:myanmar",
+      "x": 401766.76171875,
+      "z": -51252.46484375,
+      "population": 42764,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:4fb70604-53ad-537e-97f1-327516bc96cc",
+      "name": "Muse",
+      "operation": "add",
+      "gameName": "muse",
+      "regionId": "ets2:region:myanmar",
+      "x": 395943.41015625,
+      "z": -85298.8203125,
+      "population": 140300,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:219d96bb-87c8-5ab3-a293-1e9064569448",
+      "name": "Myawaddy",
+      "operation": "add",
+      "gameName": "myawaddy",
+      "regionId": "ets2:region:myanmar",
+      "x": 441056.53515625,
+      "z": -68532.6171875,
+      "population": 115500,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:cbd1c976-a772-5ed9-9efb-e65dda3141c9",
+      "name": "Myeik",
+      "operation": "add",
+      "gameName": "myeik",
+      "regionId": "ets2:region:myanmar",
+      "x": 466179.484375,
+      "z": -57782.87890625,
+      "population": 96395,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:a3e4214d-1ba4-56ba-b668-617b023f3e7b",
+      "name": "Myingyan",
+      "operation": "add",
+      "gameName": "myingyan",
+      "regionId": "ets2:region:myanmar",
+      "x": 403775.7109375,
+      "z": -65333.046875,
+      "population": 129325,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:25900d18-0e15-598a-8390-6dea0d32e19e",
+      "name": "Myitkyina",
+      "operation": "add",
+      "gameName": "myitkyina",
+      "regionId": "ets2:region:myanmar",
+      "x": 386779.875,
+      "z": -86173.1640625,
+      "population": 312700,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:a6ad67d5-5418-57ab-a934-69f83ad412f3",
+      "name": "Naypyidaw",
+      "operation": "add",
+      "gameName": "naypyidaw",
+      "regionId": "ets2:region:myanmar",
+      "x": 415717.50390625,
+      "z": -64480.77734375,
+      "population": 358679,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:0db5fae9-f07a-543f-a2c9-fc9a87c16137",
+      "name": "Pakokku",
+      "operation": "add",
+      "gameName": "pakokku",
+      "regionId": "ets2:region:myanmar",
+      "x": 403691.71875,
+      "z": -63472.8515625,
+      "population": 84600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:968ef0fe-bfa1-537c-9b3c-f8b4caf5ebe3",
+      "name": "Palaw",
+      "operation": "add",
+      "gameName": "palaw",
+      "regionId": "ets2:region:myanmar",
+      "x": 463448.02734375,
+      "z": -59851.68359375,
+      "population": 22000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:561afdca-7e16-54e9-bbf7-900cf7c12771",
+      "name": "Pangkham",
+      "operation": "add",
+      "gameName": "pangkham",
+      "regionId": "ets2:region:myanmar",
+      "x": 409208.640625,
+      "z": -87164.4296875,
+      "population": 22500,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c39a008c-0c62-5bc6-b80a-6d3edf3fec85",
+      "name": "Putao",
+      "operation": "add",
+      "gameName": "putao",
+      "regionId": "ets2:region:myanmar",
+      "x": 376094.578125,
+      "z": -91633.265625,
+      "population": 21140,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c235422b-7677-529c-bf10-150667b0b2b7",
+      "name": "Pyay",
+      "operation": "add",
+      "gameName": "pyay",
+      "regionId": "ets2:region:myanmar",
+      "x": 418671.48046875,
+      "z": -56833.73828125,
+      "population": 122064,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c35f6c9c-ebc4-50ac-a6fc-ce61360801a7",
+      "name": "Pyin Oo Lwin",
+      "operation": "add",
+      "gameName": "pyinoolwin",
+      "regionId": "ets2:region:myanmar",
+      "x": 403593.75390625,
+      "z": -73172.3125,
+      "population": 202003,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:fbc13f0d-669d-5e2e-b7a2-10f6ce93609c",
+      "name": "Sagaing",
+      "operation": "add",
+      "gameName": "sagaing",
+      "regionId": "ets2:region:myanmar",
+      "x": 402848.75390625,
+      "z": -69535.3359375,
+      "population": 97018,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:469729d7-a2dc-539b-9bc7-4d3cce7d1353",
+      "name": "Shwebo",
+      "operation": "add",
+      "gameName": "shwebo",
+      "regionId": "ets2:region:myanmar",
+      "x": 398346.58203125,
+      "z": -70085.8671875,
+      "population": 90200,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:0c3b7511-addc-5851-b1f1-7d95ba06d478",
+      "name": "Sittwe",
+      "operation": "add",
+      "gameName": "sittwe",
+      "regionId": "ets2:region:myanmar",
+      "x": 404328.6171875,
+      "z": -48290.58984375,
+      "population": 87053,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:2387b9b0-ff3c-5fc2-b4c6-069235c14c30",
+      "name": "Tachileik",
+      "operation": "add",
+      "gameName": "tachileik",
+      "regionId": "ets2:region:myanmar",
+      "x": 421022,
+      "z": -86813,
+      "population": 87400,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:570c0fd4-5b52-5a30-9d1e-371349cfe5f8",
+      "name": "Tamu",
+      "operation": "add",
+      "gameName": "tamu",
+      "regionId": "ets2:region:myanmar",
+      "x": 385370.6953125,
+      "z": -67753.98828125,
+      "population": 49300,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:7d88b316-5fa3-5f79-9e4d-4b69825231ec",
+      "name": "Tanai",
+      "operation": "add",
+      "gameName": "tanai",
+      "regionId": "ets2:region:myanmar",
+      "x": 379765.390625,
+      "z": -85510.86328125,
+      "population": 58600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:5f8bd9c5-1240-52d3-9740-66d433380e92",
+      "name": "Tangyan",
+      "operation": "add",
+      "gameName": "tangyan",
+      "regionId": "ets2:region:myanmar",
+      "x": 405676,
+      "z": -84092,
+      "population": 60859,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:3c0da7c4-8353-5056-ae9a-d212ed2fc93c",
+      "name": "Taunggyi",
+      "operation": "add",
+      "gameName": "taunggyi",
+      "regionId": "ets2:region:myanmar",
+      "x": 412067.9609375,
+      "z": -72444.7578125,
+      "population": 181600,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:993ef3cf-5ceb-596d-96bf-82eeb955a737",
+      "name": "Thandwe",
+      "operation": "add",
+      "gameName": "thandwe",
+      "regionId": "ets2:region:myanmar",
+      "x": 418368.96875,
+      "z": -50975.76953125,
+      "population": 37553,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:409c2eb5-0d2d-5231-b2c4-5b0e1bdb4e11",
+      "name": "Aunglan",
+      "operation": "add",
+      "gameName": "thayet",
+      "regionId": "ets2:region:myanmar",
+      "x": 415396.8828125,
+      "z": -58344.359375,
+      "population": 67537,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:727dcf55-c6a6-5ed3-b9b7-237a68869b69",
+      "name": "Thayetchaung",
+      "operation": "add",
+      "gameName": "thayetchaung",
+      "regionId": "ets2:region:myanmar",
+      "x": 456766.4375,
+      "z": -59977.98828125,
+      "population": 18833,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:4b9d069d-a4c3-58af-806f-f63859cb8436",
+      "name": "Yamethin",
+      "operation": "add",
+      "gameName": "yamethin",
+      "regionId": "ets2:region:myanmar",
+      "x": 411818.328125,
+      "z": -66580.328125,
+      "population": 27943,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:b684264e-dfe8-5528-9fd9-14d6e63a4937",
+      "name": "Ye-U",
+      "operation": "add",
+      "gameName": "yeumm",
+      "regionId": "ets2:region:myanmar",
+      "x": 396584.671875,
+      "z": -69025.6015625,
+      "population": 27091,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:381b5a45-21fe-56f3-8764-42965c7ac18d",
+      "name": "Bokpyin",
+      "operation": "add",
+      "gameName": "bokpyin",
+      "regionId": "ets2:region:myanmar",
+      "x": 474592.0078125,
+      "z": -55641.32421875,
+      "population": 5384,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:27315695-7ad4-5200-8504-84b02836a908",
+      "name": "Hopang",
+      "operation": "add",
+      "gameName": "hopang",
+      "regionId": "ets2:region:myanmar",
+      "x": 401251.359375,
+      "z": -88486.87890625,
+      "population": 7809,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:460ab5a5-a74b-5676-9f05-30f9533d00c0",
+      "name": "Hsenwi",
+      "operation": "add",
+      "gameName": "hsenwi",
+      "regionId": "ets2:region:myanmar",
+      "x": 400038.7734375,
+      "z": -84056.875,
+      "population": 9152,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c7e839d2-ae62-5128-b239-6f679340ddc9",
+      "name": "Hsi Hseng",
+      "operation": "add",
+      "gameName": "hsihseng",
+      "regionId": "ets2:region:myanmar",
+      "x": 416419,
+      "z": -71936,
+      "population": 12073,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:c0214259-2c05-54d5-8d4d-3c397d53d5e9",
+      "name": "Launglon",
+      "operation": "add",
+      "gameName": "launglon",
+      "regionId": "ets2:region:myanmar",
+      "x": 456754.01953125,
+      "z": -59086.15625,
+      "population": 5334,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:d934d7eb-1dff-5c3d-8acf-bdf8a79078c2",
+      "name": "Loilem",
+      "operation": "add",
+      "gameName": "loilen",
+      "regionId": "ets2:region:myanmar",
+      "x": 412837.52734375,
+      "z": -75677.31640625,
+      "population": 13460,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:599c0268-a357-59e4-b0c9-573333bc6e78",
+      "name": "Mongmao",
+      "operation": "add",
+      "gameName": "mongmao",
+      "regionId": "ets2:region:myanmar",
+      "x": 404388.58203125,
+      "z": -88141.7578125,
+      "population": 5655,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:3a9daecf-1834-564c-8d22-24a3fdc37603",
+      "name": "Namhsan",
+      "operation": "add",
+      "gameName": "namhsan",
+      "regionId": "ets2:region:myanmar",
+      "x": 400000.51171875,
+      "z": -79052.06640625,
+      "population": 4138,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:6966d7dc-d58b-5720-a1fd-81b3b2cb1f85",
+      "name": "Nanyun",
+      "operation": "add",
+      "gameName": "nanyun",
+      "regionId": "ets2:region:myanmar",
+      "x": 374976.23828125,
+      "z": -84636.2578125,
+      "population": 2444,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:32d44dfe-5cc5-5629-9dad-95984a8caa6d",
+      "name": "Palauk",
+      "operation": "add",
+      "gameName": "palauk",
+      "regionId": "ets2:region:myanmar",
+      "x": 461532.3828125,
+      "z": -60430.69921875,
+      "population": 6176,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:e3cf1490-3534-5590-8e1f-dae684c56e16",
+      "name": "Tanintharyi",
+      "operation": "add",
+      "gameName": "tanintharyi",
+      "regionId": "ets2:region:myanmar",
+      "x": 470005.3046875,
+      "z": -59436.29296875,
+      "population": 5514,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:1d41a62a-e3ab-511b-b262-7086ac4f1a8b",
+      "name": "Yebyu",
+      "operation": "add",
+      "gameName": "yebyu",
+      "regionId": "ets2:region:myanmar",
+      "x": 454163.82421875,
+      "z": -60766.16015625,
+      "population": 4744,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:17355b83-e45e-5709-8900-711c4405a959",
+      "name": "Monglin",
+      "operation": "add",
+      "gameName": "monglin",
+      "regionId": "ets2:region:myanmar",
+      "x": 407425.22265625,
+      "z": -86636.2265625,
+      "population": 70000,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:50e82065-dbcf-5c3a-9ef1-1c8e3581847b",
+      "name": "Mong Pawk",
+      "operation": "add",
+      "gameName": "mongyang",
+      "regionId": "ets2:region:myanmar",
+      "x": 410653.75,
+      "z": -87600.015625,
+      "population": 55054,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    },
+    {
+      "id": "city:e826e07f-0ad7-50a9-b5b3-3732236baa75",
+      "name": "Bagan",
+      "operation": "add",
+      "gameName": "nyaungu",
+      "regionId": "ets2:region:myanmar",
+      "x": 404003.63671875,
+      "z": -62087.3515625,
+      "population": 9179,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:68bc0faa-fdc3-54ec-acd1-b4303f92a0a1"
+      ]
+    }
+  ]
+}

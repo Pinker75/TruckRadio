@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "andorra",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:27fdc53f-8872-56a6-8816-8963a6080552",
+      "gameName": "andorra",
+      "regionId": "ets2:region:andorra",
+      "x": -39815.9,
+      "z": 42009.7,
+      "relativeWhitenoise": 1.1,
+      "operation": "update",
+      "population": 24836,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

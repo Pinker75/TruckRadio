@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "iran",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:305bf6a2-da73-57c7-b3f7-135498ea0649",
+      "gameName": "punel",
+      "regionId": "ets2:region:iran",
+      "x": 167976.8,
+      "z": 38541.19,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 2892,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:5e1bb4d0-dac3-519b-8940-f1ed16b63e85",
+      "gameName": "babol",
+      "regionId": "ets2:region:iran",
+      "x": 184928.6,
+      "z": 36120.24,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 250217,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:5feadad2-3ae1-588d-9cc8-bae028b37f38",
+      "gameName": "gorgan",
+      "regionId": "ets2:region:iran",
+      "x": 191546.8,
+      "z": 30292.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 350676,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:7fa48a7d-a680-57fd-af65-06a32addc1fd",
+      "gameName": "rasht",
+      "regionId": "ets2:region:iran",
+      "x": 171486.8,
+      "z": 38430.41,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 679995,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:9d309e4d-8c00-5c10-9f7d-02449d777e2e",
+      "gameName": "amol",
+      "regionId": "ets2:region:iran",
+      "x": 184253.9,
+      "z": 36974.75,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 237528,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:a8e441ae-f548-5f09-b6ba-851f68613992",
+      "gameName": "chalus",
+      "regionId": "ets2:region:iran",
+      "x": 180013.1,
+      "z": 37884.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 65196,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:aa04fffa-0e38-5452-9734-f2609bbf7b76",
+      "gameName": "hashtpar",
+      "regionId": "ets2:region:iran",
+      "x": 166161.4,
+      "z": 37340.69,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 54178,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:ac46201a-e61e-5959-980f-eff1a8d03102",
+      "gameName": "astara",
+      "regionId": "ets2:region:iran",
+      "x": 165103.7,
+      "z": 35357.87,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 51579,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c983090d-2818-53f4-ba2a-b03589eb6fcb",
+      "gameName": "tehran",
+      "regionId": "ets2:region:iran",
+      "x": 182502.3,
+      "z": 43419.62,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 8693706,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:cff37204-4136-588e-8836-1423e163c45b",
+      "gameName": "sari",
+      "regionId": "ets2:region:iran",
+      "x": 187100.5,
+      "z": 34315.65,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 309820,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

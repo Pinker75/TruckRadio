@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "equatorial-guinea",
+  "regions": [
+    {
+      "id": "ets2:region:equatorial_g",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:90cfc677-c156-5222-9484-4bcd5ac47fde",
+      "operation": "add",
+      "name": "RFI Afrique",
+      "regionId": "ets2:region:equatorial_g",
+      "regionName": "Экваториальная Гвинея",
+      "url": "https://rfiafrique64k.ice.infomaniak.ch/rfiafrique-64.mp3"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:050686b3-11fd-59ba-9072-770fe9568972",
+      "name": "Luba",
+      "operation": "add",
+      "gameName": "luba",
+      "regionId": "ets2:region:equatorial_g",
+      "x": -35462.26171875,
+      "z": 294377.0078125,
+      "population": 17431,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:90cfc677-c156-5222-9484-4bcd5ac47fde"
+      ]
+    },
+    {
+      "id": "city:c32d59d1-3420-5fbc-82a6-68cea59288d4",
+      "name": "Malabo",
+      "operation": "add",
+      "gameName": "malabo",
+      "regionId": "ets2:region:equatorial_g",
+      "x": -33893.13671875,
+      "z": 292907.6953125,
+      "population": 256916,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:90cfc677-c156-5222-9484-4bcd5ac47fde"
+      ]
+    }
+  ]
+}

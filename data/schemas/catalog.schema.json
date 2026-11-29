@@ -1,0 +1,549 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:truckradio:catalog:1",
+  "title": "Truck Radio ETS2 catalogue, unverified geography",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "catalogVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "game": {
+      "const": "ets2"
+    },
+    "upstreamCommit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Source"
+      }
+    },
+    "licenseNotice": {
+      "type": "string",
+      "minLength": 1
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Region"
+      }
+    },
+    "stations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Station"
+      }
+    },
+    "streams": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Stream"
+      }
+    },
+    "regionStations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/RegionStation"
+      }
+    },
+    "cities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/City"
+      }
+    },
+    "cityArrays": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CityArray"
+      }
+    },
+    "mapProfiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/MapProfile"
+      }
+    },
+    "originalMergeOrder": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "originalMergedCityCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "dispositions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Disposition"
+      }
+    },
+    "diagnostics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Diagnostic"
+      }
+    },
+    "legacyCityProperties": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "relative_radius": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "relative_whitenoise": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "catalogVersion",
+    "game",
+    "upstreamCommit",
+    "sources",
+    "licenseNotice",
+    "regions",
+    "stations",
+    "streams",
+    "regionStations",
+    "cities",
+    "cityArrays",
+    "mapProfiles",
+    "originalMergeOrder",
+    "originalMergedCityCount",
+    "dispositions",
+    "diagnostics",
+    "legacyCityProperties"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "Provenance": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "variable": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "raw": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "file",
+        "variable",
+        "locator",
+        "raw"
+      ],
+      "additionalProperties": false
+    },
+    "Region": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relativeRadius": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "hasStationList": {
+          "type": "boolean"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        }
+      },
+      "required": [
+        "id",
+        "legacyKey",
+        "name",
+        "relativeRadius",
+        "hasStationList",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "Station": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "station",
+            "separator",
+            "invalid"
+          ]
+        },
+        "playableCandidate": {
+          "type": "boolean"
+        },
+        "streamIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "playableCandidate",
+        "streamIds",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "Stream": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "originalUrl": {
+          "type": "string"
+        },
+        "normalizedUrl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "candidate",
+            "rejected"
+          ]
+        },
+        "diagnostics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "id",
+        "stationId",
+        "originalUrl",
+        "normalizedUrl",
+        "status",
+        "diagnostics"
+      ],
+      "additionalProperties": false
+    },
+    "RegionStation": {
+      "type": "object",
+      "properties": {
+        "regionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "relativeRadius": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "regionId",
+        "stationId",
+        "order",
+        "relativeRadius"
+      ],
+      "additionalProperties": false
+    },
+    "City": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gameName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "regionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "arrayId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        },
+        "relativeRadius": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "relativeWhitenoise": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        }
+      },
+      "required": [
+        "id",
+        "gameName",
+        "name",
+        "regionId",
+        "arrayId",
+        "x",
+        "y",
+        "z",
+        "relativeRadius",
+        "relativeWhitenoise",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "CityArray": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "variable": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceLine": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "activeInOriginal": {
+          "type": "boolean"
+        },
+        "cityIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "id",
+        "variable",
+        "sourceLine",
+        "activeInOriginal",
+        "cityIds"
+      ],
+      "additionalProperties": false
+    },
+    "MapProfile": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "game": {
+          "const": "ets2"
+        },
+        "gameVersion": {
+          "const": "1.61"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification": {
+          "const": "unverified"
+        },
+        "enabled": {
+          "const": false
+        },
+        "candidateArrayIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "mapDlcs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "modSnapshotSha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "id",
+        "game",
+        "gameVersion",
+        "name",
+        "verification",
+        "enabled",
+        "candidateArrayIds",
+        "mapDlcs",
+        "modSnapshotSha256",
+        "limitations"
+      ],
+      "additionalProperties": false
+    },
+    "Disposition": {
+      "type": "object",
+      "properties": {
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "enum": [
+            "imported",
+            "separator",
+            "rejected"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "locator",
+        "stationId",
+        "result",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "Source": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "license": {
+          "const": "MPL-2.0"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "license"
+      ],
+      "additionalProperties": false
+    },
+    "Diagnostic": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "code",
+        "locator",
+        "message"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

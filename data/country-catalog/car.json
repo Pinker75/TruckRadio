@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "car",
+  "regions": [
+    {
+      "id": "ets2:region:car",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:e2d57e7a-f51f-5445-b64d-633fda06a04b",
+      "operation": "add",
+      "name": "Radio Ndeke Luka",
+      "regionId": "ets2:region:car",
+      "regionName": "Центральноафриканская Республика",
+      "url": "https://stream.radiondekeluka.org/ndekeluka"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:70feb9d3-d4ee-574e-81ff-7f16dd71166e",
+      "name": "Alindao",
+      "operation": "add",
+      "gameName": "alindao",
+      "regionId": "ets2:region:car",
+      "x": 61620.3984375,
+      "z": 280003.640625,
+      "population": 32588,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:69fd6698-ddd1-552f-b281-f9b9d559562c",
+      "name": "Bambari",
+      "operation": "add",
+      "gameName": "bambari",
+      "regionId": "ets2:region:car",
+      "x": 55053.97265625,
+      "z": 276303.26953125,
+      "population": 83029,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:ece3b72d-876f-5732-b8a2-8c31f3a2b513",
+      "name": "Bangassou",
+      "operation": "add",
+      "gameName": "bangassou",
+      "regionId": "ets2:region:car",
+      "x": 75778.16015625,
+      "z": 282111.2109375,
+      "population": 54059,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:3988029d-8ce3-54f0-a14c-3f28aa904fc2",
+      "name": "Bossangoa",
+      "operation": "add",
+      "gameName": "bossangoa",
+      "regionId": "ets2:region:car",
+      "x": 27204.39453125,
+      "z": 273336.5859375,
+      "population": 55353,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:d04f22ee-cdde-539b-853e-221e76c8983e",
+      "name": "Bouca",
+      "operation": "add",
+      "gameName": "bouca",
+      "regionId": "ets2:region:car",
+      "x": 33668.53125,
+      "z": 273667.828125,
+      "population": 19320,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:e1d2da66-4aa8-5949-9cbc-8abf747c0361",
+      "name": "Dékoa",
+      "operation": "add",
+      "gameName": "dekoa",
+      "regionId": "ets2:region:car",
+      "x": 39505.5234375,
+      "z": 272837.48046875,
+      "population": 19639,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:13fa13b7-f3c4-5acf-8e19-4c0356120606",
+      "name": "Grimari",
+      "operation": "add",
+      "gameName": "grimari",
+      "regionId": "ets2:region:car",
+      "x": 49222.44921875,
+      "z": 276511.0390625,
+      "population": 14941,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:c4f8347a-34f7-54d3-86cd-3de1d80e73da",
+      "name": "Kembé",
+      "operation": "add",
+      "gameName": "kembe",
+      "regionId": "ets2:region:car",
+      "x": 68067.14453125,
+      "z": 283429.2265625,
+      "population": 7317,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:1bb1caf9-92d1-5b6a-af08-003af1cd0945",
+      "name": "Obo",
+      "operation": "add",
+      "gameName": "obo",
+      "regionId": "ets2:region:car",
+      "x": 101766.0390625,
+      "z": 274691.92578125,
+      "population": 14402,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:3ccfa4c1-e7af-5bc4-bf83-1e2c9ec8d4da",
+      "name": "Paoua",
+      "operation": "add",
+      "gameName": "paoua",
+      "regionId": "ets2:region:car",
+      "x": 22619.41796875,
+      "z": 269000.19921875,
+      "population": 47703,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:98b2517f-43b4-5a5f-a7f0-b877148e92ed",
+      "name": "Zémio",
+      "operation": "add",
+      "gameName": "zemio",
+      "regionId": "ets2:region:car",
+      "x": 91827.6171875,
+      "z": 278441.4296875,
+      "population": 17829,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    },
+    {
+      "id": "city:1a740dcd-a863-59b8-b801-e0d8005eb3aa",
+      "name": "Boytabie",
+      "operation": "add",
+      "gameName": "boytabie",
+      "regionId": "ets2:region:car",
+      "x": 95599.7265625,
+      "z": 275462.43359375,
+      "population": 21420,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:e2d57e7a-f51f-5445-b64d-633fda06a04b"
+      ]
+    }
+  ]
+}

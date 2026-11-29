@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "ets2-quper-japan-translation-v1",
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "arrayId": "ets2:array:cities_japan",
+  "enabled": true,
+  "offsetX": -3442.37166069448,
+  "offsetZ": -12907.978660672161
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "westsahara",
+  "regions": [
+    {
+      "id": "ets2:region:westsahara",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:982b5e91-d3ef-5371-ba24-b4745bddd441",
+      "operation": "add",
+      "name": "SNRT Radio Dakhla",
+      "regionId": "ets2:region:westsahara",
+      "regionName": "Западная Сахара",
+      "url": "https://cdn.live.easybroadcast.io/live/radio_dakhla/playlist.m3u8"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:1e7d2bc9-7fc9-5ae8-9b37-f6044af3b55d",
+      "name": "Boujdour",
+      "operation": "add",
+      "gameName": "boujdour",
+      "regionId": "ets2:region:westsahara",
+      "x": -145387.76953125,
+      "z": 109949.26953125,
+      "population": 57360,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:982b5e91-d3ef-5371-ba24-b4745bddd441"
+      ]
+    },
+    {
+      "id": "city:763d89df-994f-5099-9764-0218c7023d2e",
+      "name": "Dakhla",
+      "operation": "add",
+      "gameName": "dakhla",
+      "regionId": "ets2:region:westsahara",
+      "x": -158635.1875,
+      "z": 119405.6328125,
+      "population": 165463,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:982b5e91-d3ef-5371-ba24-b4745bddd441"
+      ]
+    },
+    {
+      "id": "city:4a7260e2-7deb-599c-9de1-cfbec08db191",
+      "name": "Laâyoune",
+      "operation": "add",
+      "gameName": "laayoune",
+      "regionId": "ets2:region:westsahara",
+      "x": -136030.26171875,
+      "z": 106584.25,
+      "population": 262791,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:982b5e91-d3ef-5371-ba24-b4745bddd441"
+      ]
+    },
+    {
+      "id": "city:2d6b2c25-4c7a-58b9-91cd-9681faf4df80",
+      "name": "Es Semara",
+      "operation": "add",
+      "gameName": "samaraeh",
+      "regionId": "ets2:region:westsahara",
+      "x": -128919.4609375,
+      "z": 110968.09375,
+      "population": 56607,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:982b5e91-d3ef-5371-ba24-b4745bddd441"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "mali",
+  "regions": [
+    {
+      "id": "ets2:region:mali",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+      "operation": "add",
+      "name": "Radio Madjoura",
+      "regionId": "ets2:region:mali",
+      "regionName": "Мали",
+      "url": "https://stream.streamgenial.stream/x8fv35kvaq8uv"
+    },
+    {
+      "id": "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f",
+      "operation": "add",
+      "name": "Radio Dambé Bamako",
+      "regionId": "ets2:region:mali",
+      "regionName": "Мали",
+      "url": "https://node-26.zeno.fm/pynbqy45xreuv"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:91819667-6aa8-5495-b4c3-eb37b7f277f4",
+      "name": "Aguelhok",
+      "operation": "add",
+      "gameName": "aguelhok",
+      "regionId": "ets2:region:mali",
+      "x": -70257.16015625,
+      "z": 174982.05078125,
+      "population": 1666,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:382b7643-74c0-5b3d-8084-bf8e8c4a5e28",
+      "name": "Bamako",
+      "operation": "add",
+      "gameName": "bamako",
+      "regionId": "ets2:region:mali",
+      "x": -136804.91796875,
+      "z": 204741.5546875,
+      "population": 4170005,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:bcb753cb-56c9-59ec-979d-ff238c396432",
+      "name": "Banamba",
+      "operation": "add",
+      "gameName": "banamba",
+      "regionId": "ets2:region:mali",
+      "x": -133107.3828125,
+      "z": 200506.49609375,
+      "population": 23561,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:16736f61-50b5-573f-93db-a074410c1326",
+      "name": "Bankass",
+      "operation": "add",
+      "gameName": "bankass",
+      "regionId": "ets2:region:mali",
+      "x": -106087.8125,
+      "z": 204607.74609375,
+      "population": 19239,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:368741f5-da53-5a79-b438-759a70bc3d13",
+      "name": "Bla",
+      "operation": "add",
+      "gameName": "bla",
+      "regionId": "ets2:region:mali",
+      "x": -125240.69921875,
+      "z": 208635.765625,
+      "population": 35776,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:5d817c58-9e8c-5a48-8743-d5a6720c2644",
+      "name": "Bougouni",
+      "operation": "add",
+      "gameName": "bougouni",
+      "regionId": "ets2:region:mali",
+      "x": -137703.8125,
+      "z": 214514.76171875,
+      "population": 111150,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:a54ab9e8-002e-5afe-abf3-512452ebb46d",
+      "name": "Bourem",
+      "operation": "add",
+      "gameName": "bourem",
+      "regionId": "ets2:region:mali",
+      "x": -80246.09765625,
+      "z": 189565.9375,
+      "population": 9100,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:5fbd9aeb-db40-5f46-80ee-0422991c3cad",
+      "name": "Diema",
+      "operation": "add",
+      "gameName": "diema",
+      "regionId": "ets2:region:mali",
+      "x": -142118.71484375,
+      "z": 190331.9609375,
+      "population": 13445,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:18dda409-9301-5cc6-8bd0-7f28d9e3a541",
+      "name": "Fana",
+      "operation": "add",
+      "gameName": "fana",
+      "regionId": "ets2:region:mali",
+      "x": -132143.59765625,
+      "z": 205065.29296875,
+      "population": 64419,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:5eb47c84-1c95-5a49-bcc3-93c88e734ab9",
+      "name": "Gao",
+      "operation": "add",
+      "gameName": "gao",
+      "regionId": "ets2:region:mali",
+      "x": -79256.6796875,
+      "z": 194184.296875,
+      "population": 141929,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:a0e44bb0-3e8a-5373-8b22-9d8e2841dabd",
+      "name": "Gossi",
+      "operation": "add",
+      "gameName": "gossi",
+      "regionId": "ets2:region:mali",
+      "x": -88661.71875,
+      "z": 195772.921875,
+      "population": 1351,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:bee54eae-60a2-5585-bb2c-9529b9931b12",
+      "name": "Kayes",
+      "operation": "add",
+      "gameName": "kayes",
+      "regionId": "ets2:region:mali",
+      "x": -156146.703125,
+      "z": 185671.7890625,
+      "population": 217943,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:b0e4e91c-d3ea-5785-ab17-e2818dc456ce",
+      "name": "Kenieba",
+      "operation": "add",
+      "gameName": "kenieba",
+      "regionId": "ets2:region:mali",
+      "x": -156935.13671875,
+      "z": 197024.73828125,
+      "population": 31268,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:690f3a22-1dd0-5f67-b482-344d026a1434",
+      "name": "Kidiana",
+      "operation": "add",
+      "gameName": "kidiana",
+      "regionId": "ets2:region:mali",
+      "x": -132749.92578125,
+      "z": 221325.59765625,
+      "population": 7383,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:a52449ee-533c-5eac-b4b2-fd3aecbe0eea",
+      "name": "Kita",
+      "operation": "add",
+      "gameName": "kita",
+      "regionId": "ets2:region:mali",
+      "x": -145660.1171875,
+      "z": 198117.0390625,
+      "population": 93166,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:84dcd051-a544-5ff6-b18e-0cd136c68b4e",
+      "name": "Kolokani",
+      "operation": "add",
+      "gameName": "kolokani",
+      "regionId": "ets2:region:mali",
+      "x": -136865.609375,
+      "z": 198924.8046875,
+      "population": 17424,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:f2874cc1-dcee-5432-932d-0182688c5c47",
+      "name": "Koumantou",
+      "operation": "add",
+      "gameName": "koumantou",
+      "regionId": "ets2:region:mali",
+      "x": -131626.23046875,
+      "z": 216021.5234375,
+      "population": 20498,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:c22f3691-928a-5d65-a313-c9fdb5fff847",
+      "name": "Koutiala",
+      "operation": "add",
+      "gameName": "koutiala",
+      "regionId": "ets2:region:mali",
+      "x": -122456.375,
+      "z": 211894.3046875,
+      "population": 214271,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:4d33e932-c4da-5bef-b4c6-eb73c348513a",
+      "name": "lere",
+      "operation": "add",
+      "gameName": "lere",
+      "regionId": "ets2:region:mali",
+      "x": -109759.046875,
+      "z": 192557.734375,
+      "population": 5930,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:d083228b-5bfb-50ca-a62c-f284f51e2046",
+      "name": "Manankoro",
+      "operation": "add",
+      "gameName": "manankoro",
+      "regionId": "ets2:region:mali",
+      "x": -139670.17578125,
+      "z": 221047.51171875,
+      "population": 6688,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:5eb2e54e-7658-50b8-825e-e3402afff4a4",
+      "name": "Mopti",
+      "operation": "add",
+      "gameName": "mopti",
+      "regionId": "ets2:region:mali",
+      "x": -108548.89453125,
+      "z": 199634.66015625,
+      "population": 132668,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:8eaa20fc-33b9-5e4b-8664-830421e1729c",
+      "name": "Nara",
+      "operation": "add",
+      "gameName": "nara",
+      "regionId": "ets2:region:mali",
+      "x": -128187.3046875,
+      "z": 190420.01171875,
+      "population": 26273,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:0a0436d8-1050-5919-8278-b9732c8a4963",
+      "name": "Niafunke",
+      "operation": "add",
+      "gameName": "niafunke",
+      "regionId": "ets2:region:mali",
+      "x": -105446.05078125,
+      "z": 190628.28515625,
+      "population": 11833,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:bb2eb274-a9e6-5d1a-bf49-7513eddd0912",
+      "name": "Niono",
+      "operation": "add",
+      "gameName": "niono",
+      "regionId": "ets2:region:mali",
+      "x": -121973.8203125,
+      "z": 197680.0859375,
+      "population": 51441,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:d8332b44-16d8-5b69-be77-d5ec572def93",
+      "name": "Nioro du Sahel",
+      "operation": "add",
+      "gameName": "niorodusahel",
+      "regionId": "ets2:region:mali",
+      "x": -142503.9453125,
+      "z": 185054.58984375,
+      "population": 53387,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:b1558a12-c3ce-52c1-a50f-f72c4a1023ac",
+      "name": "Ouelessebougou",
+      "operation": "add",
+      "gameName": "ouelesseboug",
+      "regionId": "ets2:region:mali",
+      "x": -139202.5625,
+      "z": 209707.35546875,
+      "population": 15516,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:19dfccc6-0da2-5a5f-9ead-652b822972c2",
+      "name": "San",
+      "operation": "add",
+      "gameName": "san",
+      "regionId": "ets2:region:mali",
+      "x": -118113.75,
+      "z": 207473.66015625,
+      "population": 119681,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:ef21058e-ebe8-5699-9a53-059892e8d5a0",
+      "name": "Sandare",
+      "operation": "add",
+      "gameName": "sandare",
+      "regionId": "ets2:region:mali",
+      "x": -148315.4609375,
+      "z": 187333.28515625,
+      "population": 6326,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:62324a43-a0ef-5934-849c-84891a2fa55f",
+      "name": "Segou",
+      "operation": "add",
+      "gameName": "segou",
+      "regionId": "ets2:region:mali",
+      "x": -129611.49609375,
+      "z": 203589.79296875,
+      "population": 194273,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:f0c4cbed-84c5-50f9-b83a-d6b1ed8fc573",
+      "name": "Sikasso",
+      "operation": "add",
+      "gameName": "sikasso",
+      "regionId": "ets2:region:mali",
+      "x": -126111.5859375,
+      "z": 218382.390625,
+      "population": 434717,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:a534dafb-0b7b-5836-8a24-f7b35cba527d",
+      "name": "Timbuktu",
+      "operation": "add",
+      "gameName": "timbuktu",
+      "regionId": "ets2:region:mali",
+      "x": -98014.7109375,
+      "z": 186903.26953125,
+      "population": 84821,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:437284ec-45c2-52f0-9e31-b09e7c4fe39f",
+      "name": "Yanfolila",
+      "operation": "add",
+      "gameName": "yanfolila",
+      "regionId": "ets2:region:mali",
+      "x": -143313.62890625,
+      "z": 214494.2109375,
+      "population": 34349,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    },
+    {
+      "id": "city:0c701988-5ba3-5942-9c6c-4826a48c4aaa",
+      "name": "Zegoua",
+      "operation": "add",
+      "gameName": "zegoua",
+      "regionId": "ets2:region:mali",
+      "x": -127319.8515625,
+      "z": 224502.51171875,
+      "population": 38385,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:bc8bcfc3-763f-5684-9755-e905ce1b1fb3",
+        "station:5cbfb8c3-2d2c-50d2-a1ea-df591fe2b13f"
+      ]
+    }
+  ]
+}

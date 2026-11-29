@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "kosovo",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:2354ef28-7206-5875-a7dc-a330fd299d21",
+      "gameName": "pristina",
+      "regionId": "ets2:region:kosovo",
+      "x": 42673.64,
+      "z": 43605.76,
+      "relativeWhitenoise": 0.85,
+      "operation": "update",
+      "population": 143469,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "palestine",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:0648b6b2-131b-5b70-a9ed-26b697ec521a",
+      "gameName": "ramallah",
+      "regionId": "ets2:region:westbank",
+      "x": 114230.0,
+      "z": 91507.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 46528,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:649e556d-1e2b-5952-9c9c-799f15898237",
+      "gameName": "jericho",
+      "regionId": "ets2:region:westbank",
+      "x": 115719.0,
+      "z": 92042.1,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 24353,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:c8ca1458-71a4-5fc9-ac06-c512a0b3915c",
+      "gameName": "bethlehem",
+      "regionId": "ets2:region:westbank",
+      "x": 113935.0,
+      "z": 93047.44,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 34143,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:9f79e249-8a71-5273-8c80-8cf002ffd765",
+      "name": "Gaza",
+      "operation": "add",
+      "gameName": "gaza",
+      "regionId": "ets2:region:westbank",
+      "x": 110667.515625,
+      "z": 95208.796875,
+      "population": 590481,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    }
+  ]
+}

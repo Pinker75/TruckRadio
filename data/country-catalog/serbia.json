@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "serbia",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:2f3c3749-3bdf-5461-8c1f-b31bf1ac1338",
+      "gameName": "subotica",
+      "regionId": "ets2:region:serbia",
+      "x": 34209.18,
+      "z": 27748.21,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 88752,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:3bc020fb-2b9f-5c46-9e91-a7d19c8d6eb9",
+      "gameName": "kragujevac",
+      "regionId": "ets2:region:serbia",
+      "x": 40681.15,
+      "z": 36682.63,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 146315,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:44ee26fb-5954-5608-864a-141a9fb4d7e4",
+      "gameName": "vranje",
+      "regionId": "ets2:region:serbia",
+      "x": 45138.33,
+      "z": 43968.55,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 50954,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:76a1c705-f4ad-523d-9d12-1c72d32c1303",
+      "gameName": "novi sad",
+      "regionId": "ets2:region:serbia",
+      "x": 36108.23,
+      "z": 30002.01,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 260438,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:7c98f41b-17b9-515d-b886-5813dc075cd1",
+      "gameName": "niš",
+      "regionId": "ets2:region:serbia",
+      "x": 45301.26,
+      "z": 39664.18,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 178976,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:89b4c642-d1a4-55d4-a64c-71e74474e769",
+      "gameName": "belgrade",
+      "regionId": "ets2:region:serbia",
+      "x": 39346.9,
+      "z": 32075.29,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1197714,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

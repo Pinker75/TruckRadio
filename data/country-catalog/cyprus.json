@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "cyprus",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:036c763c-67e4-5ba0-8704-50ef65322284",
+      "gameName": "larnaka",
+      "regionId": "ets2:region:cyprus",
+      "x": 103263.0,
+      "z": 77087.2,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 52046,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:307c7b33-6e90-52c7-b44d-67a4c9cb049d",
+      "gameName": "lemesos",
+      "regionId": "ets2:region:cyprus",
+      "x": 100517.0,
+      "z": 79269.4,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 107970,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:5504fc4d-91d1-5b87-9acf-17958477b49a",
+      "gameName": "lefkosia",
+      "regionId": "ets2:region:ncyprus",
+      "x": 101945.0,
+      "z": 75661.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 61378,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:7af179f4-ba1c-53cf-9787-b7fec95b23da",
+      "gameName": "lefkosia",
+      "regionId": "ets2:region:cyprus",
+      "x": 101945.0,
+      "z": 75661.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 61378,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:8f9c27ad-eea7-5db5-a5dd-d930f2875518",
+      "gameName": "girne",
+      "regionId": "ets2:region:ncyprus",
+      "x": 102051.0,
+      "z": 74897.88,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 33207,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:ae574fe7-684b-5ce3-8e84-62ea15f021b0",
+      "gameName": "pafos",
+      "regionId": "ets2:region:cyprus",
+      "x": 97732.6,
+      "z": 79057.9,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 37991,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "libVLCSharp": "3.10.2",
+  "libVLC": "3.0.24",
+  "files": [
+    {
+      "path": "lab/stage1/.tools/libvlcsharp/lib/net10.0/LibVLCSharp.dll",
+      "bytes": 230400,
+      "sha256": "d85fb86f27f5af7d0cae7fcbe155c01ac9d4f69ca85152fed480db969c00b619"
+    },
+    {
+      "path": "lab/stage1/evidence/audio-min-manifest.json",
+      "bytes": 8929,
+      "sha256": "ecd02a5e3fb9ffc5c79e35a160c0ebd58a3ac85ec11192be3ed2f9825b8569eb"
+    }
+  ]
+}

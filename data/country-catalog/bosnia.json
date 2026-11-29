@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "bosnia",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:36fbe0d8-ec72-5f0d-9cc4-92f0889f3d34",
+      "name": "Doboj",
+      "operation": "add",
+      "gameName": "doboj_wbpd",
+      "regionId": "ets2:region:bosnia",
+      "x": 29572.421875,
+      "z": 33414.37890625,
+      "population": 24349,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:005c0c41-3362-5eff-95df-dc93bad62eb5",
+      "name": "Gradiška",
+      "operation": "add",
+      "gameName": "grdsk_wbpd",
+      "regionId": "ets2:region:bosnia",
+      "x": 26002.31640625,
+      "z": 31047.09375,
+      "population": 13691,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:0de68f66-f0fc-5d16-a33a-c8a9b9433831",
+      "gameName": "bihać",
+      "regionId": "ets2:region:bosnia",
+      "x": 21009.56,
+      "z": 32936.13,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 39690,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:131cd3b4-b7ab-5a12-874c-9e4e435dd73b",
+      "gameName": "karakaj",
+      "regionId": "ets2:region:bosnia",
+      "x": 34239.14,
+      "z": 33699.96,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 2731,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:2780eeb5-737c-5f1a-8c7c-5cd7063ad9cd",
+      "gameName": "zenica",
+      "regionId": "ets2:region:bosnia",
+      "x": 28716.82,
+      "z": 36216.93,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 70553,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:4e567fa3-84e9-5f80-9abe-bedc12b36cd3",
+      "gameName": "mostar",
+      "regionId": "ets2:region:bosnia",
+      "x": 28483.79,
+      "z": 41005.78,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 60195,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:97583e9d-7733-544c-a949-4f7b8381f756",
+      "gameName": "tuzla",
+      "regionId": "ets2:region:bosnia",
+      "x": 32062.65,
+      "z": 33987.56,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 74457,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:d5977a78-ffc1-59cc-857c-08b7b9199416",
+      "gameName": "sarajevo",
+      "regionId": "ets2:region:bosnia",
+      "x": 30802.46,
+      "z": 38346.24,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 348363,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:dda8a8b5-1e4b-5237-92cf-2302851facf4",
+      "gameName": "banja luka",
+      "regionId": "ets2:region:bosnia",
+      "x": 26087.24,
+      "z": 33233.34,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 135059,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

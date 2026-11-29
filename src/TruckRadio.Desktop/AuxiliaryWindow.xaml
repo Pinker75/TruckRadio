@@ -1,0 +1,62 @@
+<local:PlayerWindow x:Class="TruckRadio.Desktop.AuxiliaryWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:TruckRadio.Desktop"
+ Width="700" Height="520" MinWidth="520" MinHeight="360" ShowInTaskbar="False" WindowStartupLocation="CenterOwner" Style="{StaticResource {x:Type Window}}">
+ <Grid Margin="16,8,16,16">
+  <Grid x:Name="CatalogRoot" Visibility="Collapsed"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <StackPanel><TextBlock Text="{Binding StationsNotice}" Foreground="{DynamicResource MutedBrush}" FontSize="12" Margin="0,0,0,4"/><Label Content="Поиск по названию или региону" Target="{Binding ElementName=SearchBox}"/><TextBox x:Name="SearchBox" Text="{Binding Search,UpdateSourceTrigger=PropertyChanged}" IsEnabled="{Binding Ready}"/></StackPanel>
+   <Grid Grid.Row="1" Margin="0,12,0,12"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="130"/></Grid.ColumnDefinitions>
+    <ComboBox x:Name="FilterBox" ItemsSource="{Binding Filters}" SelectedItem="{Binding Filter}" AutomationProperties.Name="Фильтр каталога"/>
+    <TextBlock Grid.Column="1" Text="{Binding CountLabel}" VerticalAlignment="Center" HorizontalAlignment="Right" Foreground="{DynamicResource MutedBrush}" FontSize="14"/>
+   </Grid>
+   <ListBox Grid.Row="2" x:Name="StationsList" ItemsSource="{Binding Visible}" SelectedItem="{Binding Selected}" ScrollViewer.CanContentScroll="True" ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling" AutomationProperties.Name="Радиостанции">
+    <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+     <Setter Property="AutomationProperties.ItemStatus" Value="{Binding PlayingStatus}"/>
+     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+      <Border x:Name="StationItem" CornerRadius="8" Background="Transparent" BorderBrush="Transparent" BorderThickness="2" Padding="{TemplateBinding Padding}"><ContentPresenter/></Border>
+      <ControlTemplate.Triggers>
+       <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="StationItem" Property="Background" Value="{DynamicResource SurfaceBrush}"/></Trigger>
+       <Trigger Property="IsSelected" Value="True"><Setter TargetName="StationItem" Property="Background" Value="{DynamicResource HoverBrush}"/></Trigger>
+       <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="StationItem" Property="BorderBrush" Value="{DynamicResource AccentBrush}"/></Trigger>
+       <DataTrigger Binding="{Binding IsPlaying}" Value="True"><Setter TargetName="StationItem" Property="Background" Value="{DynamicResource HoverBrush}"/><Setter TargetName="StationItem" Property="BorderBrush" Value="{DynamicResource AccentBrush}"/></DataTrigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate></Setter.Value></Setter>
+    </Style></ListBox.ItemContainerStyle>
+    <ListBox.ItemTemplate><DataTemplate><Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="140"/><ColumnDefinition Width="100"/></Grid.ColumnDefinitions><TextBlock Text="{Binding DisplayName}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" ToolTip="{Binding DisplayName}"/><TextBlock Grid.Column="1" Text="{Binding Region}" Foreground="{DynamicResource MutedBrush}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/><StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right"><TextBlock Text="{Binding SignalText}" Foreground="{DynamicResource MutedBrush}" FontSize="12" VerticalAlignment="Center" Margin="0,0,8,0"/>
+    <Button Width="30" MinHeight="28" Padding="4" Margin="0" ToolTip="{Binding FavoriteHint}" AutomationProperties.Name="{Binding FavoriteHint}" Command="{Binding DataContext.FavoriteRowCommand,RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding}"><Path Data="M12,1 L15.4,8 L23,9 L17.5,14.5 L19,22 L12,18.3 L5,22 L6.5,14.5 L1,9 L8.6,8 Z" Width="15" Height="15" Stretch="Uniform" Stroke="{DynamicResource AccentBrush}" StrokeThickness="1.5"><Path.Style><Style TargetType="Path"><Setter Property="Fill" Value="Transparent"/><Style.Triggers><DataTrigger Binding="{Binding Favorite}" Value="True"><Setter Property="Fill" Value="{DynamicResource AccentBrush}"/></DataTrigger></Style.Triggers></Style></Path.Style></Path></Button></StackPanel></Grid></DataTemplate></ListBox.ItemTemplate>
+   </ListBox>
+   <WrapPanel Grid.Row="3" Margin="0,14,0,0"><Button Content="Включить выбранную" Command="{Binding TuneCommand}"/></WrapPanel>
+  </Grid>
+  <ScrollViewer x:Name="ShortcutsRoot" Visibility="Collapsed" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"><StackPanel>
+   <TextBlock Text="Выберите поле, нажмите сочетание с Ctrl, Alt или Shift и нажмите «Назначить». Во время настройки сочетания не выполняют команды." Foreground="{DynamicResource MutedBrush}" FontSize="12" Margin="0,0,0,10"/>
+   <ItemsControl x:Name="ShortcutsList"><ItemsControl.ItemTemplate><DataTemplate><Border BorderBrush="{DynamicResource LineBrush}" BorderThickness="0,0,0,1" Padding="0,0,0,7" Margin="0,0,8,7">
+    <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="148"/><ColumnDefinition/><ColumnDefinition Width="90"/><ColumnDefinition Width="82"/></Grid.ColumnDefinitions><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+     <TextBlock Text="{Binding Name}" FontWeight="SemiBold" FontSize="13" VerticalAlignment="Center" Margin="0,0,8,0"/>
+     <TextBox Grid.Column="1" Text="{Binding Label,Mode=OneWay}" IsReadOnly="True" PreviewKeyDown="CaptureShortcut" Margin="0,0,8,0" FontSize="13" AutomationProperties.Name="{Binding Name}"/>
+     <Button Grid.Column="2" Content="Назначить" Click="AssignShortcut" Padding="5,3" FontSize="12"/>
+     <Button Grid.Column="3" Content="Очистить" Click="ClearShortcut" Padding="5,3" FontSize="12" Margin="0"/>
+     <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3" Text="{Binding Status}" FontSize="11" Foreground="{DynamicResource MutedBrush}" Margin="0,3,0,0" AutomationProperties.LiveSetting="Polite"/>
+    </Grid>
+   </Border></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+  </StackPanel></ScrollViewer>
+  <ScrollViewer x:Name="SettingsRoot" Visibility="Collapsed" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"><StackPanel>
+   <Button Content="Горячие клавиши" Click="OpenShortcutSettings" HorizontalAlignment="Left" Margin="0,0,0,16"/>
+   <CheckBox x:Name="GamePanelToggle" Content="Показывать панель радио в игре" IsChecked="{Binding ShowGamePanel,Mode=TwoWay}"
+             IsEnabled="{Binding Ready}" Foreground="{DynamicResource TextBrush}" HorizontalAlignment="Left" Margin="0,0,0,12"/>
+   <TextBlock Text="{Binding GamePanelNotice}" Style="{StaticResource OptionalNotice}" Foreground="{DynamicResource DangerBrush}" Margin="0,0,0,12" AutomationProperties.LiveSetting="Polite"/>
+   <StackPanel DataContext="{Binding ConnectionSettings}" Margin="0,0,0,16">
+    <TextBlock Text="Подключение ETS2" FontWeight="SemiBold" Margin="0,0,0,8"/>
+    <Label Content="Папка установленной игры" Target="{Binding ElementName=GameFolderBox}"/>
+    <TextBox x:Name="GameFolderBox" Text="{Binding GameFolder,UpdateSourceTrigger=PropertyChanged}" IsReadOnly="True" TextWrapping="Wrap"/>
+    <Button Content="Выбрать папку игры…" Click="ChooseGameFolder" IsEnabled="{Binding CanEdit}" HorizontalAlignment="Left" Margin="0,6,0,12"/>
+    <Label Content="Журнал игры (game.log.txt)" Target="{Binding ElementName=GameLogBox}"/>
+    <TextBox x:Name="GameLogBox" Text="{Binding LogPath,UpdateSourceTrigger=PropertyChanged}" IsReadOnly="True" TextWrapping="Wrap"/>
+    <Button Content="Выбрать журнал…" Click="ChooseGameLog" IsEnabled="{Binding CanEdit}" HorizontalAlignment="Left" Margin="0,6,0,12"/>
+    <TextBlock Text="Стандартный путь журнала подставляется автоматически. Выберите другой, если документы ETS2 перенесены." Foreground="{DynamicResource MutedBrush}" FontSize="12" TextWrapping="Wrap" Margin="0,0,0,10"/>
+    <Button Content="Сохранить и проверить" Click="SaveGameConnection" IsEnabled="{Binding CanEdit}" HorizontalAlignment="Left" Margin="0,0,0,8"/>
+    <Button x:Name="InstallTelemetryButton" Content="Установить телеметрию" Click="InstallTelemetry" IsEnabled="{Binding CanInstall}" HorizontalAlignment="Left" Margin="0,0,0,8"/>
+    <TextBlock Text="Установка доступна после проверки путей. Перед установкой закройте ETS2." Foreground="{DynamicResource MutedBrush}" FontSize="12" TextWrapping="Wrap"/>
+    <TextBlock Text="{Binding Notice}" TextWrapping="Wrap" Margin="0,8,0,0" AutomationProperties.LiveSetting="Polite"/>
+   </StackPanel>
+   <TextBlock Text="{Binding SettingsStatus}" Style="{StaticResource OptionalNotice}" Foreground="{DynamicResource MutedBrush}" FontSize="13"/>
+  </StackPanel></ScrollViewer>
+ </Grid>
+</local:PlayerWindow>

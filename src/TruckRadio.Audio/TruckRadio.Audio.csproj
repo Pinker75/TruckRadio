@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework><PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <LibVLCSharpPath Condition="'$(LibVLCSharpPath)' == ''">$(MSBuildThisFileDirectory)../../lab/stage1/.tools/libvlcsharp/lib/net10.0/LibVLCSharp.dll</LibVLCSharpPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TruckRadio.Application/TruckRadio.Application.csproj" />
+    <Reference Include="LibVLCSharp"><HintPath>$(LibVLCSharpPath)</HintPath></Reference>
+    <InternalsVisibleTo Include="TruckRadio.AudioChecks" />
+    <InternalsVisibleTo Include="TruckRadio.MixerChecks" />
+    <InternalsVisibleTo Include="TruckRadio.OutputChecks" />
+    <InternalsVisibleTo Include="TruckRadio.DesktopChecks" />
+  </ItemGroup>
+</Project>

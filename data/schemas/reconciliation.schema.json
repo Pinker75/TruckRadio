@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:truckradio:reconciliation:1",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "newLocator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "newFingerprint": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "enum": [
+              "reuse",
+              "new"
+            ]
+          },
+          "previousId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "previousFingerprint": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "newLocator",
+          "newFingerprint",
+          "action",
+          "previousId",
+          "previousFingerprint"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "decisions"
+  ],
+  "additionalProperties": false
+}

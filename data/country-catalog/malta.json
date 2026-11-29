@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "malta",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:0746c411-fb5a-521d-a275-ce5577b1c3ac",
+      "gameName": "valletta",
+      "regionId": "ets2:region:malta",
+      "x": 13586.7,
+      "z": 83228.8,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 5189,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:922780b5-c292-516b-a91c-fc360ce34ec5",
+      "gameName": "mgarr",
+      "regionId": "ets2:region:malta",
+      "x": 10722.69,
+      "z": 81622.91,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": null,
+      "specialObject": false,
+      "stationIds": null,
+      "populationUpperBound": 3832
+    }
+  ]
+}

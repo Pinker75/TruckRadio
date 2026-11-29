@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "niger",
+  "regions": [
+    {
+      "id": "ets2:region:niger",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:450a36ee-be0a-5eea-b3e5-e737a9770c44",
+      "operation": "add",
+      "name": "Daandè Liptako",
+      "regionId": "ets2:region:niger",
+      "regionName": "Нигер",
+      "url": "https://play.radioking.io/daande-liptako/858626"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:f7d30bf7-cbe4-545e-8554-f78b64acc40a",
+      "name": "Aderbissinat",
+      "operation": "add",
+      "gameName": "aberbissinat",
+      "regionId": "ets2:region:niger",
+      "x": -29896.6171875,
+      "z": 206286.625,
+      "population": 4672,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": null
+    },
+    {
+      "id": "city:d12c7392-cf32-53f3-9537-a709e0976f90",
+      "name": "Abalak",
+      "operation": "add",
+      "gameName": "abalak",
+      "regionId": "ets2:region:niger",
+      "x": -40208.3984375,
+      "z": 206653.78515625,
+      "population": 21842,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:e2b9dfbe-df00-501b-a9ab-387da20c8222",
+      "name": "Agadez",
+      "operation": "add",
+      "gameName": "agadez",
+      "regionId": "ets2:region:niger",
+      "x": -28661.3359375,
+      "z": 198054.2265625,
+      "population": 110497,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:0fca5a5a-879a-5f19-90b7-1647e34a9de6",
+      "name": "Arlit",
+      "operation": "add",
+      "gameName": "arlit",
+      "regionId": "ets2:region:niger",
+      "x": -31808.55078125,
+      "z": 186325.5078125,
+      "population": 78651,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:317cf9d6-263b-5c80-a5f8-b65cc74b2ccb",
+      "name": "Ayérou",
+      "operation": "add",
+      "gameName": "ayorou",
+      "regionId": "ets2:region:niger",
+      "x": -74266.7265625,
+      "z": 207435.5703125,
+      "population": 11528,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:b4a59b40-044a-553e-a344-6817169891d0",
+      "name": "Birni N’Konni",
+      "operation": "add",
+      "gameName": "birninkonni",
+      "regionId": "ets2:region:niger",
+      "x": -48348.26953125,
+      "z": 215622.3671875,
+      "population": 63169,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:6fe7505e-f187-519d-a9a3-958adb35a4d2",
+      "name": "Diffa",
+      "operation": "add",
+      "gameName": "diffa",
+      "regionId": "ets2:region:niger",
+      "x": 616.66015625,
+      "z": 224462.2421875,
+      "population": 39960,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:1307fec9-b61f-5f80-82b7-df33a0fcf1c2",
+      "name": "Dogondoutchi",
+      "operation": "add",
+      "gameName": "dogondoutchi",
+      "regionId": "ets2:region:niger",
+      "x": -58659.62109375,
+      "z": 216660.6796875,
+      "population": 36971,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:6ef9e005-d095-5f34-bfff-bc291f923a9e",
+      "name": "Gouré",
+      "operation": "add",
+      "gameName": "goure",
+      "regionId": "ets2:region:niger",
+      "x": -15346.28515625,
+      "z": 219548.35546875,
+      "population": 18289,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:274f81d0-100b-5056-a249-0dff7c87d95d",
+      "name": "Maradi",
+      "operation": "add",
+      "gameName": "maradi",
+      "regionId": "ets2:region:niger",
+      "x": -37065.33984375,
+      "z": 220084.33984375,
+      "population": 267249,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:66539d1f-763c-5cea-93e8-d9c06459711e",
+      "name": "N’Guigmi",
+      "operation": "add",
+      "gameName": "nguigmi",
+      "regionId": "ets2:region:niger",
+      "x": 4208.3828125,
+      "z": 218233.421875,
+      "population": 23670,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:42904aed-0c93-5924-b356-7a2518d5c0ac",
+      "name": "Niamey",
+      "operation": "add",
+      "gameName": "niamey",
+      "regionId": "ets2:region:niger",
+      "x": -68350.0078125,
+      "z": 216804.265625,
+      "population": 1401149,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:5548ed11-392c-5442-b396-b45d7896ecf7",
+      "name": "Tahoua",
+      "operation": "add",
+      "gameName": "tahoua",
+      "regionId": "ets2:region:niger",
+      "x": -48219.2109375,
+      "z": 210253.12109375,
+      "population": 117826,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:dcc368f2-20a2-5cd6-bfe8-a9a24e2e309a",
+      "name": "Tanout",
+      "operation": "add",
+      "gameName": "tanout",
+      "regionId": "ets2:region:niger",
+      "x": -24813.95703125,
+      "z": 212083.80859375,
+      "population": 20339,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    },
+    {
+      "id": "city:acc9d545-5200-51c9-a1d2-65aea3b7d8a3",
+      "name": "Zinder",
+      "operation": "add",
+      "gameName": "zinder",
+      "regionId": "ets2:region:niger",
+      "x": -23782.58984375,
+      "z": 220073.61328125,
+      "population": 235605,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:450a36ee-be0a-5eea-b3e5-e737a9770c44"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "iraq",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:07789100-aa66-524f-ac95-de7a7ba38330",
+      "gameName": "hit",
+      "regionId": "ets2:region:iraq",
+      "x": 148240.1,
+      "z": 72657.38,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 70052,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:1e53fc5e-bf77-5fc3-a9c4-f237fba8dd04",
+      "gameName": "rutba",
+      "regionId": "ets2:region:iraq",
+      "x": 137980.0,
+      "z": 80112.0,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 30811,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:2847ae6e-3093-55ec-800d-68fff38031fa",
+      "gameName": "alqaim",
+      "regionId": "ets2:region:iraq",
+      "x": 142996.5,
+      "z": 70572.55,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 87666,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:6329e26f-35e3-545c-9212-97edcf9eae1a",
+      "gameName": "baiji",
+      "regionId": "ets2:region:iraq",
+      "x": 152591.3,
+      "z": 62036.2,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 61604,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:73cbac8e-9875-5142-a753-7c0e8014322d",
+      "gameName": "alnukhib",
+      "regionId": "ets2:region:iraq",
+      "x": 149413.9,
+      "z": 81816.39,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 2414,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:80bd6b05-d05d-5eda-ab9d-a06e74874b0c",
+      "gameName": "haditha",
+      "regionId": "ets2:region:iraq",
+      "x": 146319.0,
+      "z": 70940.06,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 56038,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

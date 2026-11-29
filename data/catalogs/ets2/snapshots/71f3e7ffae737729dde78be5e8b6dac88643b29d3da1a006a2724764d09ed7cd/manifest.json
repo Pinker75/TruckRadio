@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sha256": {
+    "catalog.json": "dbcb52779058fb00a72c2b70e27752483fc0c8795ef61369c0c2db5f7ae01c88",
+    "identity-ledger.json": "a025f573cd0ce8238c08afccb22f4547a410247bf85e5403d3d46ec2aec1015f",
+    "import-report.json": "ba11c9540f46890328c0d969467eb9f959c7a2eec3e6d7e901a24e2051e46d6e"
+  }
+}

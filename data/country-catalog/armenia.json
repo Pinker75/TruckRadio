@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "armenia",
+  "regions": [],
+  "replaceStationRegions": [],
+  "stations": [],
+  "cities": [
+    {
+      "id": "city:995e2d62-084b-55c3-b787-fb3332567204",
+      "gameName": "vanadzor",
+      "regionId": "ets2:region:armenia",
+      "x": 144184.9,
+      "z": 30097.3,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 78100,
+      "specialObject": false,
+      "stationIds": null
+    },
+    {
+      "id": "city:e859f9df-0b0d-5208-b05e-186e9c144759",
+      "gameName": "yerevan",
+      "regionId": "ets2:region:armenia",
+      "x": 142801.0,
+      "z": 33696.29,
+      "relativeWhitenoise": 1,
+      "operation": "update",
+      "population": 1141100,
+      "specialObject": false,
+      "stationIds": null
+    }
+  ]
+}

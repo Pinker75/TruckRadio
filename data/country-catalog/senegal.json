@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "senegal",
+  "regions": [
+    {
+      "id": "ets2:region:senegal",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:3d40dbba-3efe-562b-844e-d9209c4ef705",
+      "operation": "add",
+      "name": "Sud FM Sen Radio",
+      "regionId": "ets2:region:senegal",
+      "regionName": "Сенегал",
+      "url": "https://stream.zenolive.com/rq40edfn3reuv"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:b0974f40-c83b-5ae4-a955-447f7f77d135",
+      "name": "Bakel",
+      "operation": "add",
+      "gameName": "bakel",
+      "regionId": "ets2:region:senegal",
+      "x": -160661.58203125,
+      "z": 180507.953125,
+      "population": 18939,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:a4c1da2d-56bb-5e3a-a00c-049bff7a6ab3",
+      "name": "Bignona",
+      "operation": "add",
+      "gameName": "bignona",
+      "regionId": "ets2:region:senegal",
+      "x": -189850.61328125,
+      "z": 183372.72265625,
+      "population": 28642,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:e73b0c40-7d07-593f-bd31-4a173f288e6d",
+      "name": "Fatick",
+      "operation": "add",
+      "gameName": "fatick",
+      "regionId": "ets2:region:senegal",
+      "x": -186922.1640625,
+      "z": 173161.54296875,
+      "population": 39361,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:5202e0e5-6ff5-5ef2-955b-2862478bda0e",
+      "name": "Karang Poste",
+      "operation": "add",
+      "gameName": "karang",
+      "regionId": "ets2:region:senegal",
+      "x": -189160.0625,
+      "z": 177778.3203125,
+      "population": 26972,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:8d644c32-ab6f-572f-8c2b-ec33ebb29df6",
+      "name": "Kédougou",
+      "operation": "add",
+      "gameName": "kedougou",
+      "regionId": "ets2:region:senegal",
+      "x": -165638.140625,
+      "z": 193566.7578125,
+      "population": 59231,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:c6beb13b-e03d-5b88-bbcb-78ea08843952",
+      "name": "Kidira",
+      "operation": "add",
+      "gameName": "kidira",
+      "regionId": "ets2:region:senegal",
+      "x": -161377.0078125,
+      "z": 184078.34765625,
+      "population": 13551,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:7a96f62d-5592-50aa-929a-e5816bc7f7bf",
+      "name": "Ourossogui",
+      "operation": "add",
+      "gameName": "ourosogui",
+      "regionId": "ets2:region:senegal",
+      "x": -164911.4140625,
+      "z": 174508.70703125,
+      "population": 27222,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:fae1be5e-eee8-5cc4-8df7-a8671ff1fa19",
+      "name": "Passy",
+      "operation": "add",
+      "gameName": "passi",
+      "regionId": "ets2:region:senegal",
+      "x": -187065.5625,
+      "z": 175680.8828125,
+      "population": 18322,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    },
+    {
+      "id": "city:5c304252-48c6-522e-bf43-5c4a913b38c6",
+      "name": "Tambacounda",
+      "operation": "add",
+      "gameName": "tambacounda",
+      "regionId": "ets2:region:senegal",
+      "x": -171586.91796875,
+      "z": 182998.06640625,
+      "population": 149071,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:3d40dbba-3efe-562b-844e-d9209c4ef705"
+      ]
+    }
+  ]
+}

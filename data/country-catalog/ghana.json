@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "71f3e7ffae737729dde78be5e8b6dac88643b29d3da1a006a2724764d09ed7cd",
+  "profileId": "ets2:profile:quper-260",
+  "country": "ghana",
+  "regions": [
+    {
+      "id": "ets2:region:ghana",
+      "relativeRadius": 1
+    }
+  ],
+  "replaceStationRegions": [],
+  "stations": [
+    {
+      "id": "station:684b326b-4f64-5637-9653-84686091ec7e",
+      "operation": "add",
+      "name": "Info Radio 91.1 FM",
+      "regionId": "ets2:region:ghana",
+      "regionName": "Гана",
+      "url": "https://stream.zeno.fm/ey34mac27vzuv"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:b33d3268-0403-5f56-a6ea-fd42e0895b1c",
+      "name": "Accra",
+      "operation": "add",
+      "gameName": "akra",
+      "regionId": "ets2:region:ghana",
+      "x": -97552.3828125,
+      "z": 265969.83203125,
+      "population": 2070463,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:684b326b-4f64-5637-9653-84686091ec7e"
+      ]
+    },
+    {
+      "id": "city:51706e61-5efd-5f25-9f14-40fd5f43369b",
+      "name": "Atebubu",
+      "operation": "add",
+      "gameName": "atebubu",
+      "regionId": "ets2:region:ghana",
+      "x": -99090.37109375,
+      "z": 251525.94921875,
+      "population": 89748,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:684b326b-4f64-5637-9653-84686091ec7e"
+      ]
+    },
+    {
+      "id": "city:aed214ae-ba31-5a08-ab33-d2fbb74ccd05",
+      "name": "Kumasi",
+      "operation": "add",
+      "gameName": "kumasi",
+      "regionId": "ets2:region:ghana",
+      "x": -103646.6328125,
+      "z": 256354.55078125,
+      "population": 2035064,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:684b326b-4f64-5637-9653-84686091ec7e"
+      ]
+    },
+    {
+      "id": "city:20c4529b-8ea8-5dd2-af3b-6dbff82ed7da",
+      "name": "Salaga",
+      "operation": "add",
+      "gameName": "salaga",
+      "regionId": "ets2:region:ghana",
+      "x": -95387.9375,
+      "z": 243874.87890625,
+      "population": 73224,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:684b326b-4f64-5637-9653-84686091ec7e"
+      ]
+    },
+    {
+      "id": "city:00364502-8bbf-5ded-afa7-938b7eeb42da",
+      "name": "Tamale",
+      "operation": "add",
+      "gameName": "tamale",
+      "regionId": "ets2:region:ghana",
+      "x": -95539.765625,
+      "z": 238636.67578125,
+      "population": 371351,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:684b326b-4f64-5637-9653-84686091ec7e"
+      ]
+    },
+    {
+      "id": "city:050b8d87-79ed-5300-b87a-97bc6fcb283d",
+      "name": "Yeji",
+      "operation": "add",
+      "gameName": "yeji",
+      "regionId": "ets2:region:ghana",
+      "x": -95437.0546875,
+      "z": 246930.8515625,
+      "population": 74906,
+      "specialObject": false,
+      "relativeWhitenoise": 1,
+      "stationIds": [
+        "station:684b326b-4f64-5637-9653-84686091ec7e"
+      ]
+    }
+  ]
+}
