@@ -17,11 +17,19 @@ internal partial class RadioHudWindow : Window
     private const int MinimumWidth = 300;
     private readonly Func<IntPtr> foregroundWindow;
     private bool canShow;
+    private CoordinatorSnapshot? lastState;
+    private string lastStation = "";
+    private double? lastSignal;
 
     internal RadioHudWindow(Func<IntPtr>? foregroundWindow = null)
     {
         this.foregroundWindow = foregroundWindow ?? GetForegroundWindow;
         InitializeComponent();
+        System.ComponentModel.PropertyChangedEventHandler languageChanged = (_, e) => {
+            if (e.PropertyName == nameof(UiText.Revision)) UpdateReadout(lastState, lastStation, lastSignal);
+        };
+        UiText.Current.PropertyChanged += languageChanged;
+        Closed += (_, _) => UiText.Current.PropertyChanged -= languageChanged;
         SourceInitialized += (_, _) => {
             var handle = new WindowInteropHelper(this).Handle;
             var flags = GetWindowLongPtr(handle, ExtendedStyle).ToInt64() | PassMouseThrough | NoActivate;
@@ -32,7 +40,8 @@ internal partial class RadioHudWindow : Window
 
     internal void UpdateReadout(CoordinatorSnapshot? state, string station, double? signal)
     {
-        StationText.Text = state switch {
+        lastState=state;lastStation=station;lastSignal=signal;
+        var label = state switch {
             null or { PlayRequested: false } => "Радио выключено",
             { Playback: PlaybackState.NoStation or PlaybackState.WaitingForStations } => "Нет сигнала",
             { Playback: PlaybackState.AllStreamsFailed or PlaybackState.AddressQuarantined } => "Эфир недоступен",
@@ -40,9 +49,12 @@ internal partial class RadioHudWindow : Window
             { StationId: null } => "Подключение…",
             _ => station
         };
+        StationText.Text = state is { PlayRequested: true, StationId: not null,
+            Playback: not (PlaybackState.NoStation or PlaybackState.WaitingForStations or PlaybackState.AllStreamsFailed or PlaybackState.AddressQuarantined or PlaybackState.RetryWaiting) }
+            ? label : UiText.Current.Translate(label);
         SignalText.Text = state is { PlayRequested: true, StationId: not null } && signal is double percent
             ? $"{percent:0}%" : "—";
-        ModeText.Text = state?.Mode == SelectionMode.Auto ? "Авто" : "Вручную";
+        ModeText.Text = UiText.Current.Translate(state?.Mode == SelectionMode.Auto ? "Авто" : "Вручную");
     }
 
     internal bool UpdatePlacement(int? gamePid)

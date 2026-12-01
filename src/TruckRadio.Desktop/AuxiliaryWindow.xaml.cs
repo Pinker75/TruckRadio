@@ -12,19 +12,22 @@ public partial class AuxiliaryWindow:PlayerWindow
     internal AuxiliaryWindow(PlayerPanel panel,RadioViewModel model,ShortcutController? shortcuts)
     {
         InitializeComponent();Panel=panel;DataContext=model;this.shortcuts=shortcuts;
-        Title=panel switch{PlayerPanel.Catalog=>"Станции",PlayerPanel.Shortcuts=>"Горячие клавиши",PlayerPanel.Settings=>"Настройки",_=>throw new ArgumentOutOfRangeException(nameof(panel))};
+        void RefreshTitle() => Title=UiText.Current.Translate(panel switch{PlayerPanel.Catalog=>"Станции",PlayerPanel.Shortcuts=>"Горячие клавиши",PlayerPanel.Settings=>"Настройки",_=>throw new ArgumentOutOfRangeException(nameof(panel))});
+        System.ComponentModel.PropertyChangedEventHandler languageChanged=(_,e)=> {if(e.PropertyName==nameof(UiText.Revision))RefreshTitle();};
+        RefreshTitle();UiText.Current.PropertyChanged+=languageChanged;
+        Closed+=(_,_)=>UiText.Current.PropertyChanged-=languageChanged;
         switch(panel){case PlayerPanel.Catalog:CatalogRoot.Visibility=Visibility.Visible;break;
             case PlayerPanel.Shortcuts:ShortcutsRoot.Visibility=Visibility.Visible;Width=620;Height=540;ShortcutsList.ItemsSource=shortcuts?.Rows;break;
             case PlayerPanel.Settings:SettingsRoot.Visibility=Visibility.Visible;Width=520;Height=690;MinWidth=420;MinHeight=360;break;}
     }
     private void ChooseGameFolder(object sender,RoutedEventArgs e)
     {
-        var dialog=new Microsoft.Win32.OpenFolderDialog {Title="Выберите папку Euro Truck Simulator 2",Multiselect=false};
+        var dialog=new Microsoft.Win32.OpenFolderDialog {Title=UiText.Current.Translate("Выберите папку Euro Truck Simulator 2"),Multiselect=false};
         if(dialog.ShowDialog(this)==true&&DataContext is RadioViewModel model)model.ConnectionSettings.GameFolder=dialog.FolderName;
     }
     private void ChooseGameLog(object sender,RoutedEventArgs e)
     {
-        var dialog=new Microsoft.Win32.OpenFileDialog {Title="Выберите журнал ETS2",Filter="Журнал ETS2 (game.log.txt)|game.log.txt",CheckFileExists=true,Multiselect=false};
+        var dialog=new Microsoft.Win32.OpenFileDialog {Title=UiText.Current.Translate("Выберите журнал ETS2"),Filter=UiText.Current.Translate("Журнал ETS2 (game.log.txt)|game.log.txt"),CheckFileExists=true,Multiselect=false};
         if(dialog.ShowDialog(this)==true&&DataContext is RadioViewModel model)model.ConnectionSettings.LogPath=dialog.FileName;
     }
     private async void SaveGameConnection(object sender,RoutedEventArgs e){if(DataContext is RadioViewModel model)await model.ConnectionSettings.SaveAsync();}

@@ -1,13 +1,15 @@
-# Изображения проекта
+# Изображения проекта / Screenshots
 
-| Файл | Источник | Условия |
+Публикуются только окна TruckRadio, без посторонних окон и личных путей. Демонстрационные состояния не являются кадрами из игры.
+
+| Файл / File | Источник / Source | Условия / Conditions |
 | --- | --- | --- |
-| `player.png` | `lab/portable-build/github-preview-check/player-normal-entry.png` | Окно нового EXE от 28.11.2026, обычный запуск без аргументов, ожидание игры |
-| `stations.png` | `lab/portable-settings/compatibility-20261128-stations-checked/results/catalog-source.png` | Окно каталога из текущих исходников, демонстрационные координаты Парижа, воспроизведение остановлено |
-| `radio-hud.png` | `lab/portable-build/final-20261128/desktop-click-verified/radio-hud.png` | Реальное окно HUD от 28.11.2026, синтетическая станция и сигнал |
+| player.png | Проверка собственного EXE, 28.11.2026 | Обычный запуск, ожидание игры / Normal launch, waiting for ETS2 |
+| stations.png | Тестовое окно каталога, 28.11.2026 | Демонстрационные координаты Парижа, воспроизведение остановлено / Demonstration Paris coordinates, playback stopped |
+| radio-hud.png | WPF-тест панели, 28.11.2026 | Синтетическая станция и сигнал / Simulated station and signal |
+| player-en.png | Стенд локализации, 01.12.2026 | Английский интерфейс, станция из каталога, тестовый аудиосеанс без звука / English interface, catalogue station, silent test session |
+| stations-en.png | Стенд локализации, 01.12.2026 | Английские элементы управления, исходные имена станций, без живой позиции / English controls, original station names, no live position |
+| radio-hud-en.png | Стенд локализации, 01.12.2026 | Демонстрационная станция и сигнал / Demonstration station and signal |
+| logo.png | Существующий ресурс TruckRadio-preview.png | Логотип приложения / Existing application icon |
 
-Перед выпуском дополнить комплект кадром панели поверх ETS2. Подписи в README должны соответствовать происхождению изображений.
-
-Для игрового кадра подойдёт вид из кабины с читаемой панелью радио. В списке станций желательно показать понятный регион и несколько доступных эфиров. Перед публикацией проверить отсутствие личных путей, уведомлений, данных аккаунтов и посторонних окон.
-
-28.11.2026 пользователь разрешил сборку и запуск нового пакета. Windows Computer Use не загрузился из-за отсутствующего `@oai/sky`. Снимок нового EXE получен при ограниченной проверке собственного процесса через PrintWindow. Захватывалось окно проверяемого плеера, посторонние окна в изображение не включены.
+English images were rendered from the current WPF controls. They are not in-game captures. Local evidence: lab/localization/20261201/release-screenshots/results (not part of the public source snapshot).

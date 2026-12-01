@@ -17,10 +17,16 @@ PREFIXES = (
     'lab/stage1/telemetry-fixtures/',
 )
 EXTRA = (
-    'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CONTRIBUTING.md',
+    'README.md', 'README.en.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CONTRIBUTING.md',
     'GAME_COMPATIBILITY.md', '.gitignore',
     'src/TruckRadio.Application/GameCompatibility.cs',
     'src/TruckRadio.Desktop/GameExecutable.cs',
+    'src/TruckRadio.Desktop/UiText.cs',
+    'src/TruckRadio.Desktop/Strings.en.json',
+    'tests/localization/LocalizationChecks.csproj',
+    'tests/localization/Program.cs',
+    'tests/localization/run_checks.py',
+    'tools/portable/START_HERE.txt',
     'lab/stage1/evidence/audio-min-manifest.json',
     'lab/stage1/evidence/audio-min-license-summary.md',
     'references/quper-mega-boosty-map-161.txt',

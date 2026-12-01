@@ -148,8 +148,15 @@ def main():
     copy('tools/portable/README.txt', 'НАЧНИТЕ ЗДЕСЬ.txt')
     copy('LICENSE', 'LICENSE')
     copy('THIRD_PARTY_NOTICES.md', 'THIRD_PARTY_NOTICES.md')
-    for name in ['getting-started.md', 'compatibility.md', 'development.md', 'binding-rebuild.md', 'native-sources.md']:
-        copy(Path('docs') / name, Path('docs') / name)
+    for source in sorted((ROOT / 'docs').rglob('*')):
+        if source.is_file() and source.suffix.lower() in ('.md', '.png'):
+            copy(source, source.relative_to(ROOT))
+    for name in ['README.md', 'README.en.md']:
+        copy(name, name)
+    copy('tools/portable/START_HERE.txt', 'START_HERE.txt')
+    copy('docs/en/telemetry-installation.md', telemetry / 'INSTALLATION.en.md')
+    translated = output / telemetry / 'INSTALLATION.en.md'
+    translated.write_text(translated.read_text(encoding='utf-8').replace('(getting-started.md)', '(../docs/en/getting-started.md)').replace('(../getting-started.md)', '(../docs/getting-started.md)'), encoding='utf-8')
     copy('CONTRIBUTING.md', 'CONTRIBUTING.md')
     copy('lab/stage1/.tools/dotnet/LICENSE.txt', 'licenses/dotnet-LICENSE.txt')
     copy('lab/stage1/.tools/dotnet/ThirdPartyNotices.txt', 'licenses/dotnet-ThirdPartyNotices.txt')

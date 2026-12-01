@@ -223,7 +223,7 @@ public sealed class RadioViewModel : INotifyPropertyChanged
     public string VolumePercent=>$"{Volume:0}%";
     public string PlaybackStatus=>Status.Contains(" · ",StringComparison.Ordinal)?Status[(Status.IndexOf(" · ",StringComparison.Ordinal)+3)..]:Status;
     public string PlayActionLabel=>Current?.PlayRequested==true?"Остановить":"Воспроизвести";
-    public IReadOnlyList<Choice> Profiles { get; } = [new("ets2:profile:dlc", "Все DLC"), new("ets2:profile:quper-260", "Все DLC + Quper 260")];
+    public IReadOnlyList<Choice> Profiles { get; } = [new("ets2:profile:dlc", "Все DLC"), new("ets2:profile:quper-260", "Все DLC + Quper Mega Map Combo")];
     public IReadOnlyList<string> Filters {get;}
     public bool Ready { get => ready; private set { ready = value; Changed(); RefreshCommands(); } }
     public bool Busy { get => busy; private set { if(busy==value)return;busy = value; Changed(); RefreshCommands(); } }
@@ -257,6 +257,9 @@ public sealed class RadioViewModel : INotifyPropertyChanged
     public string VolumeLabel => $"Громкость {Volume:0}%";
     public StationRow? Selected { get => selected; set { if(ReferenceEquals(selected,value))return;selected = value;if(value is not null)pendingStation=value.Entry; Changed();RefreshSignal(); RefreshPlayerLabels();RefreshCommands(); } }
     public string StationTitle=>Current?.PlayRequested==true?Playing:pendingStation?.Name??Selected?.Name??Playing;
+    internal bool StationTitleIsName => Current?.PlayRequested==true
+        ? package?.Stations.Any(s=>s.Id==Current.StationId)==true
+        : pendingStation is not null || Selected is not null || package?.Stations.Any(s=>s.Id==Current?.StationId)==true;
     public string RegionLabel=>package?.Stations.FirstOrDefault(s=>s.Id==(Current?.PlayRequested==true?Current.StationId:pendingStation?.Id??Selected?.Entry.Id??Current?.StationId))?.RegionName??RegionStations().FirstOrDefault()?.RegionName??"Регион ещё не определён";
     public string PlaybackButtonLabel=>Current?.PlayRequested==true?"Stop":"Play";
     public string SourceSummary=>Current?.Connection switch {

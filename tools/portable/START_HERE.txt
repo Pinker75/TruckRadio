@@ -1,0 +1,42 @@
+TruckRadio — portable radio player for Windows x64
+
+Run TruckRadio.exe. Keep the entire folder together.
+You do not need to install .NET or VLC separately.
+Playback is stopped when the application opens.
+
+In Settings, choose the ETS2 installation folder and check game.log.txt.
+Click Save and verify. Close the game before installing telemetry using
+the button in the player. The module is in the folder named
+Подключение телеметрии ETS2 (ETS2 telemetry connection).
+Keep that folder name unchanged.
+
+If the telemetry module from TruckRadio 1.0.0 is already working,
+it does not need replacing for 1.1.0.
+
+Start ETS2, load your profile into the cab and wait for fresh position data.
+Choose a station or Auto, then press Play.
+
+Change Русский / English in Settings. The interface updates immediately;
+playback continues and your language choice is saved.
+
+The compact radio panel appears over ETS2 while the game is in the
+foreground. Its visibility is controlled in Settings. For control while
+driving, configure the player's global keyboard shortcuts.
+
+Connection is intended for ETS2 x64 1.x from 1.14 onward with compatible
+SCS telemetry. Compatibility with every version is not guaranteed.
+Radio geography targets Quper Mega Map Combo. Other map combinations
+may have different coverage. Internet access is required for streams.
+ATS and Windows x86 are not supported.
+
+Preferences and favourites are stored in %LOCALAPPDATA%\TruckRadio.
+Close the old player before opening a new release. Keep all data from
+the same release with its EXE.
+
+Full English guide: docs/en/getting-started.md
+Manual telemetry installation: docs/en/telemetry-installation.md
+Russian guide: docs/getting-started.md
+
+Licences and notices are included in licenses and THIRD_PARTY_NOTICES.md.
+New TruckRadio components use MPL-2.0; see LICENSE. Library sources are
+available separately in the third-party-sources release archive.

@@ -10,6 +10,8 @@ public partial class App : System.Windows.Application
     public App() => RunDiagnostics.Install(Dispatcher);
     protected override void OnStartup(StartupEventArgs e)
     {
+        UiText.Current.Configure(RunDiagnostics.DirectoryPath is {} diagnostic ? Path.Combine(diagnostic,"settings")
+            : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"TruckRadio"));
         RunDiagnostics.Record("app-startup");
         base.OnStartup(e);
         // A packaged app uses its own folder; explicit laboratory launchers remain supported.
@@ -23,7 +25,7 @@ public partial class App : System.Windows.Application
         bool waiting=args.Length==5&&args[2]=="--wait-ets2"&&args[3]=="--ets2-arrays";
         bool pilot=(args.Length==6||args.Length==8&&args[6]=="--ets2-arrays")&&args[2]=="--ets2-pid"&&args[4]=="--ets2-session";
         if ((args.Length != 2 && !smoke&&!pilot&&!waiting) || args[0] != "--root" || !Path.IsPathFullyQualified(args[1])) {
-            MessageBox.Show("Запустите TruckRadio.exe из полной папки программы.", "TruckRadio"); Shutdown(2); return;
+            MessageBox.Show(UiText.Current.Translate("Запустите TruckRadio.exe из полной папки программы."), "TruckRadio"); Shutdown(2); return;
         }
         TelemetryEndpoint? endpoint=null;PilotProcess? process=null;
         string[]? arrays=waiting?args[4].Split(',',StringSplitOptions.RemoveEmptyEntries|StringSplitOptions.TrimEntries):pilot&&args.Length==8?args[7].Split(',',StringSplitOptions.RemoveEmptyEntries|StringSplitOptions.TrimEntries):null;
@@ -33,7 +35,7 @@ public partial class App : System.Windows.Application
                 if(!int.TryParse(args[3],out var pid)||pid<=0||!Guid.TryParseExact(args[5],"N",out var session)||session==Guid.Empty||arrays is not null&&(arrays.Length is <1 or >64||arrays.Distinct(StringComparer.Ordinal).Count()!=arrays.Length))throw new InvalidDataException("Invalid pilot endpoint or geography");
                 process=new(pid);endpoint=new(pid,session);
             } catch {
-                MessageBox.Show("Не удалось подтвердить текущий сеанс ETS2. Запустите пилот повторно после загрузки игры.","TruckRadio");Shutdown(2);return;
+                MessageBox.Show(UiText.Current.Translate("Не удалось подтвердить текущий сеанс ETS2. Запустите пилот повторно после загрузки игры."),"TruckRadio");Shutdown(2);return;
             }
         }
         var vm = new RadioViewModel(Path.GetFullPath(args[1]),liveEndpoint:endpoint,liveAvailable:process is null?null:process.Available,liveArrays:arrays,autoConnect:!pilot&&!smoke);

@@ -108,7 +108,7 @@ public partial class MainWindow : PlayerWindow
         hudTimer.Stop();radioHud?.Close();
         foreach(var panel in panels.Values.ToArray())panel.Close();
         try { if (DataContext is RadioViewModel vm) await vm.CloseAsync(); }
-        catch { MessageBox.Show("Не удалось подтвердить полное освобождение аудио. Закройте процесс TruckRadio перед повторным запуском.", "TruckRadio"); }
+        catch { MessageBox.Show(UiText.Current.Translate("Не удалось подтвердить полное освобождение аудио. Закройте процесс TruckRadio перед повторным запуском."), "TruckRadio"); }
         finally { closed = true; _ = Dispatcher.BeginInvoke(new Action(Close)); }
     }
     public AuxiliaryWindow OpenPanel(PlayerPanel kind)

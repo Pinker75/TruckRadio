@@ -7,8 +7,9 @@ import shutil
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-VERSION = '1.0.0'
+VERSION = '1.1.0'
 DOCUMENTS = (
+    'README.md', 'README.en.md',
     'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CONTRIBUTING.md',
     'docs/getting-started.md', 'docs/compatibility.md',
     'docs/development.md', 'docs/binding-rebuild.md', 'docs/native-sources.md',
@@ -51,6 +52,12 @@ def main():
         target = staged / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / name, target)
+    for folder in ('docs/en', 'docs/images'):
+        shutil.copytree(ROOT / folder, staged / folder, dirs_exist_ok=True)
+    shutil.copy2(ROOT / 'tools/portable/START_HERE.txt', staged / 'START_HERE.txt')
+    shutil.copy2(ROOT / 'docs/en/telemetry-installation.md', staged / 'Подключение телеметрии ETS2/INSTALLATION.en.md')
+    translated = staged / 'Подключение телеметрии ETS2/INSTALLATION.en.md'
+    translated.write_text(translated.read_text(encoding='utf-8').replace('(getting-started.md)', '(../docs/en/getting-started.md)').replace('(../getting-started.md)', '(../docs/getting-started.md)'), encoding='utf-8')
     shutil.copy2(ROOT / 'tools/portable/README.txt', staged / 'НАЧНИТЕ ЗДЕСЬ.txt')
     shutil.copy2(ROOT / 'data/catalogs/ets2/NOTICES.md', staged / 'data/catalogs/ets2/NOTICES.md')
     shutil.copy2(ROOT / 'data/audio/local-radio/README.md', staged / 'licenses/audio-provenance.md')
@@ -98,7 +105,12 @@ def main():
             bundle.write(path, 'third-party-sources/files/' + path.name)
         for name in ['downloads.json', 'native-source-plan.json', 'native-source-coverage.json']:
             bundle.write(vendor / name, 'third-party-sources/' + name)
-        bundle.write(ROOT / 'docs/native-sources.md', 'third-party-sources/README.md')
+        russian = (ROOT / 'docs/native-sources.md').read_text(encoding='utf-8').replace('(en/native-sources.md)', '(README.en.md)')
+        english = (ROOT / 'docs/en/native-sources.md').read_text(encoding='utf-8').replace('(../native-sources.md)', '(README.md)')
+        english = english.replace('(../../README.en.md)', '(https://github.com/Pinker75/TruckRadio/blob/v' + VERSION + '/README.en.md)')
+        english = english.replace('(binding-rebuild.md)', '(https://github.com/Pinker75/TruckRadio/blob/v' + VERSION + '/docs/en/binding-rebuild.md)')
+        bundle.writestr('third-party-sources/README.md', russian)
+        bundle.writestr('third-party-sources/README.en.md', english)
     with zipfile.ZipFile(vendor_archive) as bundle:
         if bundle.testzip() is not None:
             raise ValueError('Vendor source archive CRC check failed')
