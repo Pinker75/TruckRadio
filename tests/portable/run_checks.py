@@ -32,6 +32,8 @@ isolated.update(DOTNET_ROOT=str(run/'absent-dotnet'),DOTNET_ROOT_X64=str(run/'ab
                 LOCALAPPDATA=str(run/'.localappdata'))
 for key in ['TRUCKRADIO_DIAGNOSTIC_DIR','TRUCKRADIO_STARTUP_ONLY','VLC_PLUGIN_PATH']:
     isolated.pop(key,None)
+isolated['TRUCKRADIO_STARTUP_ONLY']='1'
+map_profile=manifest.get('mapProfile')
 if manifest.get('singleFile'):
     assert not list(relocated.glob('*.dll')), 'Loose root DLLs remain'
     assert len(list(relocated.glob('*.exe')))==1
@@ -47,16 +49,34 @@ if manifest.get('singleFile'):
                        cwd=run,env=isolated,stdout=log,stderr=subprocess.STDOUT,check=True,timeout=60)
     result=json.loads((smoke/'scenario-result.json').read_text())
     assert result['passed'] and result['nativeVerified'] and not result['audioDeviceUsed'],result
-    assert result['geographyCityCount']==2117 and result['centralAsiaEmittingCenters']==40 and result['kazakhstanEmittingCenters']==61 and result['kyrgyzstanEmittingCenters']==6 and result['receptionProfileVerified'],result
-    if (relocated/'data/geography/ets2-quper-russia-coordinates-v1.json').exists():
-        assert result['russiaCoordinatesVerified'],result
+    if map_profile:
+        map_root=relocated/'data/map-profiles'
+        snapshot=json.loads((map_root/'current.json').read_bytes())['snapshot']
+        assert snapshot==map_profile['snapshot']
+        folder=map_root/'snapshots'/snapshot
+        map_manifest=(folder/'manifest.json').read_bytes()
+        assert hashlib.sha256(map_manifest).hexdigest()==snapshot
+        for name, expected in json.loads(map_manifest)['sha256'].items():
+            assert hashlib.sha256((folder/name).read_bytes()).hexdigest()==expected
+        projection=json.loads((folder/'projection.json').read_bytes())
+        assert projection['profileId']==map_profile['id']
+        assert result['preparedProfileLoaded'] and result['geographyCityCount']==len(projection['coverageCities']),result
+        assert result['stationCount']==len(projection['stations']),result
+        assert result['playableStations']==sum(s['playableCandidate'] for s in projection['stations']),result
+        geography_check=f"Packaged executable loads {map_profile['id']} with {result['geographyCityCount']} emitting points"
+    else:
+        assert result['geographyCityCount']==2117 and result['centralAsiaEmittingCenters']==40 and result['kazakhstanEmittingCenters']==61 and result['kyrgyzstanEmittingCenters']==6,result
+        if (relocated/'data/geography/ets2-quper-russia-coordinates-v1.json').exists():
+            assert result['russiaCoordinatesVerified'],result
+        geography_check='Packaged executable loads 2117 centers, including 61 Kazakhstan, 6 Kyrgyzstan and 40 Central Asia centers'
+    assert result['receptionProfileVerified'],result
     assert result['darkOnlyVerified'] and result['runtimeVersion']==manifest['runtime'],result
     assert result['nativeRuntimePaths'] and all(Path(p).is_relative_to(cache) for p in result['nativeRuntimePaths']),result
     probe_result=dict(runtime=result['nativeRuntimePaths'],checks=[
         'Single EXE; no loose DLLs in root', 'Catalog and geography loaded in single-file app',
         'Original PCM and packaged native decoder verified without audio device',
         'Runtime extracted from bundle with absent DOTNET_ROOT',
-        'Packaged executable loads 2117 centers, including 61 Kazakhstan, 6 Kyrgyzstan and 40 Central Asia centers',
+        geography_check,
         'Packaged executable starts dark-only on its declared runtime',
         'Packaged executable contains the approved stereo-to-mono and cutoff profile'])
 else:
@@ -105,7 +125,8 @@ while time.monotonic()<deadline and process.poll() is None:
     windows.clear();user32.EnumWindows(window_callback,0)
     if windows and (diagnostics/'events.jsonl').exists():
         events=[json.loads(line) for line in (diagnostics/'events.jsonl').read_text(encoding='utf-8').splitlines()]
-        if any(e['kind']=='window-loaded' for e in events):break
+        expected_event='coverage-profile-ready' if map_profile else 'window-loaded'
+        if any(e['kind']==expected_event for e in events):break
     time.sleep(.2)
 assert windows and process.poll() is None,'GUI did not open; see diagnostics'
 time.sleep(2)
@@ -113,6 +134,8 @@ for handle in windows:user32.PostMessageW(handle,0x0010,0,0) # WM_CLOSE, no forc
 assert process.wait(timeout=30)==0
 events=[json.loads(line) for line in (diagnostics/'events.jsonl').read_text(encoding='utf-8').splitlines()]
 assert not any(e['kind'].startswith('unhandled') or e['kind']=='audio-factory-requested' for e in events)
+if map_profile:
+    assert any(e['kind']=='coverage-profile-ready' for e in events), 'Normal startup did not load the prepared map profile'
 for row in manifest['files']:
     with (relocated/row['path']).open('rb') as source:
         assert hashlib.file_digest(source,'sha256').hexdigest()==row['sha256'],row['path']

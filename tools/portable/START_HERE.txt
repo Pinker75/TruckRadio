@@ -11,7 +11,7 @@ the button in the player. The module is in the folder named
 Keep that folder name unchanged.
 
 If the telemetry module from TruckRadio 1.0.0 is already working,
-it does not need replacing for 1.1.0.
+it does not need replacing for 1.2.0.
 
 Start ETS2, load your profile into the cab and wait for fresh position data.
 Choose a station or Auto, then press Play.

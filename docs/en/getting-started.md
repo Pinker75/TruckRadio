@@ -28,7 +28,7 @@ The preference is stored in `%LOCALAPPDATA%/TruckRadio/ui-language.json`. Damage
 
 ## Stations, shortcuts and the radio panel
 
-The Stations window provides search by name or region, favourites and **Play selected**. Selecting a row alone does not start playback. Auto chooses by reception, prefers favourites when conditions are equal and handles stream failures.
+The Stations window provides search by name or region, favourites and **Play selected**. Selecting a row alone does not start playback. Auto chooses by reception, prefers favourites at or above 60% and returns to them after five seconds of sustained reception and handles stream failures.
 
 Configure global keyboard shortcuts in Settings. They control playback, station selection, volume and Auto/Manual. Shortcut conflicts are reported in the shortcut settings.
 
@@ -38,7 +38,7 @@ The radio panel appears when telemetry is connected and ETS2 is in the foregroun
 
 Extract each new release into a separate folder. Settings and favourites are stored in `%LOCALAPPDATA%/TruckRadio` and remain available when you replace the application folder. Always keep the EXE and data from the same release together.
 
-Version 1.1.0 uses the same telemetry DLL as 1.0.0. If that module is already installed and working, it does not need replacing.
+Version 1.2.0 uses the same telemetry DLL as 1.1.0. If that module is already installed and working, it does not need replacing.
 
 For older telemetry restricted to ETS2 1.61, close the game and back up `TruckRadio.TelemetryBridge.dll` outside `plugins`, then install the newer module through Settings. The installer will explain this when it recognises the older DLL. Keep the backup if you need to return to the older player.
 

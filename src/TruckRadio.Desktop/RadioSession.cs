@@ -46,7 +46,7 @@ public sealed class RadioSession : IAsyncDisposable
         pinnedEndpoint=endpoint;
         if(endpoint is not null)liveSource=new(endpoint);
         this.sourceAvailable=sourceAvailable;
-        this.package = package; Map = package.CreateMap(package.HasTransmit?"ets2:profile:quper-260":"ets2:profile:dlc", []);
+        this.package = package; Map = package.CreateMap(package.HasPreparedMap||package.HasTransmit?"ets2:profile:quper-260":"ets2:profile:dlc", []);
         var rows = package.Stations.ToDictionary(s => s.Id);
         player = new LazyPlayer(() => factory(id => rows.TryGetValue(id, out var row) && row.Address is not null
             ? new(new Uri(row.Address), Format,verifiedFormats is not null&&verifiedFormats.TryGetValue(id,out var known)?known:null) : null));
@@ -99,10 +99,10 @@ public sealed class RadioSession : IAsyncDisposable
     public Task<CoordinatorSnapshot> RestoreFavoritesAsync(IReadOnlyDictionary<string,string> favorites)=>Run(async ()=> {
         var next=new Dictionary<string,string>(favorites);
         var result=await Send(new SetFavorites(next));
-        Map=new(Map.ProfileId,Map.Cities,Map.Regions,Map.Stations,Map.StreamKeys,next);return result;
+        Map=Map.WithFavorites(next);return result;
     });
     public Task<CoordinatorSnapshot> RestoreFavoriteStationsAsync(IEnumerable<string> ids)=>Run(async()=> {
-        var known=package.Stations.Where(s=>s.Playable).Select(s=>s.Id).ToHashSet(StringComparer.Ordinal);
+        var known=package.Stations.Select(s=>s.Id).ToHashSet(StringComparer.Ordinal);
         favoriteStationIds=ids.Where(known.Contains).ToHashSet(StringComparer.Ordinal);
         preferredChanged=true;
         await ApplyPreferredAsync(Position);return State;
@@ -117,11 +117,13 @@ public sealed class RadioSession : IAsyncDisposable
     private async Task ApplyPreferredAsync(WorldPosition? position)
     {
         if(favoriteStationIds is null)return;
-        var eligible=position is null?null:StationReception.Eligible(CoverageCalculator.Evaluate(position,Map.Cities,Map.Regions,Map.Stations));
-        var next=package.Stations.Where(s=>s.Playable&&favoriteStationIds.Contains(s.Id)&&Map.Stations.Any(candidate=>candidate.Id==s.Id)).GroupBy(s=>s.RegionId)
+        var eligible=position is null?null:StationReception.Eligible(CoverageCalculator.Evaluate(position,Map.Cities,Map.Regions,Map.Stations,currentStationId:State.PlayRequested?State.StationId:null));
+        var networkFavorites=Map.ExpandNetworkFavorites(favoriteStationIds);
+        var currentFavoriteIds=Map.Stations.Where(s=>s.Playable&&networkFavorites.Contains(s.Id)).Select(s=>s.Id).ToHashSet(StringComparer.Ordinal);
+        var next=package.Stations.Where(s=>currentFavoriteIds.Contains(s.Id)).GroupBy(s=>s.RegionId)
             .ToDictionary(g=>g.Key,g=>(g.FirstOrDefault(s=>eligible?.Contains(s.Id)==true)??g.First()).Id);
         if(!preferredChanged&&next.Count==Map.Favorites.Count&&next.All(p=>Map.Favorites.TryGetValue(p.Key,out var id)&&id==p.Value))return;
-        await Send(new SetFavorites(next,new HashSet<string>(favoriteStationIds,StringComparer.Ordinal)));preferredChanged=false;Map=new(Map.ProfileId,Map.Cities,Map.Regions,Map.Stations,Map.StreamKeys,next);
+        await Send(new SetFavorites(next,currentFavoriteIds));preferredChanged=false;Map=Map.WithFavorites(next);
     }
     public Task<CoordinatorSnapshot> PrepareAsync(string profile, IReadOnlyList<string> arrays,JapanGeographyCorrection? correction=null,KazakhstanGeographyAddition? addition=null,KyrgyzstanGeographyAddition? kyrgyzstan=null,CentralAsiaGeographyCorrection? centralAsia=null,RussiaCoordinatesCorrection? russia=null) => Run(async () => {
         var next = package.CreateMap(profile, arrays, Map.Favorites);
@@ -141,7 +143,7 @@ public sealed class RadioSession : IAsyncDisposable
         if (next.TryGetValue(station.RegionId, out var id) && id == station.Id) next.Remove(station.RegionId);
         else next[station.RegionId] = station.Id;
         var result = await Send(new SetFavorites(next));
-        Map = new(Map.ProfileId, Map.Cities, Map.Regions, Map.Stations, Map.StreamKeys, next); return result;
+        Map = Map.WithFavorites(next); return result;
     });
     public Task<CoordinatorSnapshot> ReplayAsync(WorldPosition position, bool paused = false) => Run(() => {
         if(Live)throw new InvalidOperationException("Replay cannot replace a live source");

@@ -61,6 +61,16 @@ def main():
     repository.mkdir()
     tracked = subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode('utf-8').split('\0')
     selected = {name for name in tracked if name.startswith(PREFIXES)}
+    map_root = ROOT / 'data/map-profiles'
+    pointer = map_root / 'current.json'
+    snapshot = json.loads(pointer.read_bytes())['snapshot']
+    if not re.fullmatch(r'[0-9a-f]{64}', snapshot):
+        raise ValueError('Invalid map snapshot ID')
+    selected.add(pointer.relative_to(ROOT).as_posix())
+    selected.update(p.relative_to(ROOT).as_posix() for p in (map_root / 'snapshots' / snapshot).glob('*.json'))
+    selected.update(('tools/portable/MEGA-MAP-0.2.md', 'tests/application/AutoSelectionChecks.cs',
+                     'tests/application/AutoRecoveryChecks.cs', 'lab/map-revision/20261206/recovery-scan-v2/reconciliation/map-labels.json',
+                     'lab/map-revision/20261210/step-6-review/coverage-by-map-node.json'))
     selected.update(name for name in EXTRA if (ROOT / name).is_file())
     selected.add('tools/release/prepare_review.py')
     selected.update(path.relative_to(ROOT).as_posix() for path in (ROOT / 'licenses').rglob('*') if path.is_file())

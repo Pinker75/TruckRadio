@@ -70,7 +70,7 @@ static class AutoRecoveryChecks
         });
         check("auto-movement-reorders-untried-regions-by-current-signal",()=> {
             var map=new RadioMap("ets2:profile:dlc",
-                [new("ca","a","a",0,0),new("cb","b","b",6500,0),new("cc","c","c",-4500,0)],
+                [new("ca","a","a",0,0),new("cb","b","b",6500,0),new("cc","c","c",-6000,0)],
                 [new("a"),new("b"),new("c")],[new("a1","a"),new("a2","a"),new("b1","b"),new("c1","c")]);
             var h=new Harness(map);h.Send(new SetFavorites(new Dictionary<string,string>{{"c","c1"}}));h.Auto();h.Frame(0);h.Fail();
             h.Frame(2000);h.Fail();

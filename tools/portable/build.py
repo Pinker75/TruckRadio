@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import urllib.request
@@ -48,10 +49,34 @@ def country_catalog_files(directory):
     return sorted(files.values())
 
 
+def map_profile_files(profile_id):
+    root = ROOT / 'data/map-profiles'
+    pointer = root / 'current.json'
+    snapshot = json.loads(pointer.read_bytes())['snapshot']
+    if not re.fullmatch(r'[0-9a-f]{64}', snapshot):
+        raise ValueError('Invalid map snapshot ID')
+    folder = root / 'snapshots' / snapshot
+    manifest = folder / 'manifest.json'
+    if digest(manifest) != snapshot:
+        raise ValueError('Map profile manifest differs from the active snapshot ID')
+    hashes = json.loads(manifest.read_bytes())['sha256']
+    required = {'cities.json', 'legacy-links.json', 'references.json', 'identity-review.json',
+                'profile.json', 'station-catalog.json', 'profile-assignments.json', 'projection.json'}
+    if hashes.keys() != required:
+        raise ValueError('Unexpected files in map profile manifest')
+    for name, expected in hashes.items():
+        if digest(folder / name) != expected:
+            raise ValueError(f'Map profile file differs from manifest: {name}')
+    if json.loads((folder / 'projection.json').read_bytes())['profileId'] != profile_id:
+        raise ValueError('Requested map profile is not active')
+    return snapshot, [pointer, manifest, *(folder / name for name in sorted(required))]
+
+
 def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument('output', type=Path)
     parser.add_argument('--countries-from', type=Path, default=COUNTRY_CATALOG)
+    parser.add_argument('--map-profile', help='Include the active snapshot, requiring this exact profile ID')
     args = parser.parse_args()
     output = args.output.resolve()
     if not output.is_relative_to(ROOT / 'dist') or output.exists():
@@ -61,6 +86,7 @@ def main():
         parser.error('Use a country data folder inside the project')
     try:
         country_files = country_catalog_files(country_data)
+        map_snapshot, map_files = map_profile_files(args.map_profile) if args.map_profile else (None, [])
     except (OSError, ValueError, KeyError, TypeError) as error:
         parser.error(f'Invalid country catalog: {error}')
     if not country_files:
@@ -135,6 +161,12 @@ def main():
     copy('lab/stage1/evidence/audio-min-manifest.json', 'audio/audio-min-manifest.json')
     for source in country_files:
         copy(source, Path('data/countries') / source.name)
+    for source in map_files:
+        copy(source, source.relative_to(ROOT))
+    if map_snapshot:
+        guide = {'prepared:mega-map-0.1-country110-126': 'MEGA-MAP-0.1.md',
+                 'prepared:mega-map-0.2': 'MEGA-MAP-0.2.md'}[args.map_profile]
+        copy(Path('tools/portable') / guide, guide)
     native = ROOT / 'lab/stage1/.tools/vlc-audio-min-v2'
     for row in json.loads((ROOT / 'lab/stage1/evidence/audio-min-manifest.json').read_text(encoding='utf-8')):
         source = native / row['path']
@@ -177,9 +209,14 @@ def main():
                   source=origins.get(p.relative_to(output).as_posix(), 'dotnet publish win-x64 self-contained; source in project/src'))
              for p in sorted(output.rglob('*')) if p.is_file()]
     manifest_path=work/(output.name+'-manifest.json')
-    manifest_path.write_text(json.dumps(dict(schemaVersion=1, platform='win-x64',
+    manifest = dict(schemaVersion=1, platform='win-x64',
         runtime=version, selfContained=True, singleFile=True, cleanWindowsTested=False,
-        personalLocalPackage=True, files=files), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        personalLocalPackage=True, files=files)
+    if map_snapshot:
+        manifest['mapProfile'] = dict(id=args.map_profile, snapshot=map_snapshot)
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    if map_snapshot:
+        shutil.copy2(manifest_path, output / 'manifest.json')
     print(json.dumps(dict(output=str(output), files=len(files), bytes=sum(f['bytes'] for f in files)), ensure_ascii=False))
 
 

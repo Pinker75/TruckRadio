@@ -135,12 +135,13 @@ public sealed class RadioViewModel : INotifyPropertyChanged
     }
     private bool CanSelect(StationEntry? station)=>station is not null&&(diagnosticAccess||session?.Position is not null&&eligibleIds.Contains(station.Id));
     private void ToggleFavorite(StationRow row)=>_ = Operate(async()=>{
-        if(!favoriteIds.Remove(row.Entry.Id))favoriteIds.Add(row.Entry.Id);
+        var family=session!.Map.ExpandNetworkFavorites(new HashSet<string>{row.Entry.Id});
+        if(favoriteIds.Overlaps(family))favoriteIds.ExceptWith(family);else favoriteIds.Add(row.Entry.Id);
         return await session!.RestoreFavoriteStationsAsync(favoriteIds);
     },persist:true);
     private void UpdateReception()
     {
-        reception=session?.Position is {} position?CoverageCalculator.Evaluate(position,session.Map.Cities,session.Map.Regions,session.Map.Stations):null;
+        reception=session?.Position is {} position?CoverageCalculator.Evaluate(position,session.Map.Cities,session.Map.Regions,session.Map.Stations,currentStationId:Current?.PlayRequested==true?Current.StationId:null):null;
         eligibleIds=reception is null?new(StringComparer.Ordinal):StationReception.Eligible(reception);
         RefreshSignal();Changed(nameof(StationsNotice));
     }
@@ -183,7 +184,7 @@ public sealed class RadioViewModel : INotifyPropertyChanged
         int index=Array.FindIndex(stations,s=>s.Id==id);
         var target=stations[index<0?(direction>0?0:stations.Length-1):(index+direction+stations.Length)%stations.Length];
         bool requested=session.State.PlayRequested;
-        Selected=new(target,favoriteIds.Contains(target.Id));
+        Selected=new(target,session.Map.ExpandNetworkFavorites(favoriteIds).Contains(target.Id));
         if(!requested)return await session.DispatchAsync(new SetManual());
         await PrepareAudioStartAsync();CheckManualFormat(target);
         return await session.DispatchAsync(new SelectManual(target.Id));
@@ -248,8 +249,10 @@ public sealed class RadioViewModel : INotifyPropertyChanged
         if (profile == value) return; profile = value; Changed(); var profileId = value.Id;
         // A changed profile starts in Stop/Manual without an implicit geography selection.
         _ = Operate(async () => {
-            ReplayRunning = false; Geography = "География не выбрана · Auto недоступен"; Source = "Нет источника координат";
-            await session!.PrepareAsync(profileId, []); return await session.DispatchAsync(new SetManual());
+            ReplayRunning = false; Source = "Нет источника координат";
+            await session!.PrepareAsync(profileId, []);
+            Geography = session.Map.SilenceOutsideCoverage ? PreparedGeography : "География не выбрана · Auto недоступен";
+            return await session.DispatchAsync(new SetManual());
         },persist:true);
     } }
     public AudioFormat Format { get => format; set { if (format == value) return; format = value; Changed(); _ = Operate(() => session!.SetFormatAsync(value)); } }
@@ -292,14 +295,21 @@ public sealed class RadioViewModel : INotifyPropertyChanged
             throw new AudioOperationException(AudioFailure.Capture(0,"format-selection",error,"HLS_MODE_REQUIRED"),error);
         }
     }
+    private const string PreparedGeography = "Mega Map 0.2 · расчётное покрытие";
+    internal RadioMap? LoadedMap => session?.Map;
+
     public async Task InitializeAsync()
     {
         try {
             var loaded = await Task.Run(() => CatalogPackage.Load(Path.Combine(root, "data/catalogs/ets2")));
-            if(liveArrays is null&&(liveEndpoint is not null||discover is not null)&&!Directory.Exists(Path.Combine(root,CountryCatalogs.RelativePath)))
-                loaded=loaded.WithTransmit(TransmitRadioAddition.Load(Path.Combine(root,TransmitRadioAddition.RelativePath),loaded));
-            if(liveArrays is null&&(liveEndpoint is not null||discover is not null))
-                loaded=CountryCatalogs.AttachIfPresent(root,loaded);
+            if(liveArrays is null&&(liveEndpoint is not null||discover is not null)) {
+                loaded=CatalogPackage.AttachPreparedMapIfPresent(root,loaded);
+                if(!loaded.HasPreparedMap) {
+                    if(!Directory.Exists(Path.Combine(root,CountryCatalogs.RelativePath)))
+                        loaded=loaded.WithTransmit(TransmitRadioAddition.Load(Path.Combine(root,TransmitRadioAddition.RelativePath),loaded));
+                    loaded=CountryCatalogs.AttachIfPresent(root,loaded);
+                }
+            }
             if (closing) return;
             package = loaded;
             session = sessionFactory?.Invoke(loaded) ?? new RadioSession(loaded, resolve => {
@@ -318,22 +328,27 @@ public sealed class RadioViewModel : INotifyPropertyChanged
                     throw new AudioOperationException(AudioFailure.Capture(0,"decoder-init",error),error);
                 }
             },VerifiedStreamFormats.Load(root,loaded),liveEndpoint,liveAvailable,discover:discover);
+            IReadOnlyCollection<string> savedRegionalFavorites = [];
             if(settingsStore is {} store) {
                 var (restored,panelVisible)=await Task.Run(()=>(store.Load(),store.LoadGamePanel()));
                 showGamePanel=panelVisible;Changed(nameof(ShowGamePanel));
                 volume=restored.Value.Volume*100;Changed(nameof(Volume));Changed(nameof(VolumeLabel));Changed(nameof(VolumePercent));
-                var favorites=restored.Value.Favorites.Where(f=>loaded.Stations.Any(s=>s.Id==f.Value&&s.RegionId==f.Key&&s.Playable)).ToDictionary();
+                savedRegionalFavorites=restored.Value.Favorites.Values;
+                var favorites=restored.Value.Favorites.Where(f=>session.Map.Stations.Any(s=>s.Id==f.Value&&s.RegionId==f.Key&&s.Playable)).ToDictionary();
                 await session.RestoreFavoritesAsync(favorites);
                 await session.DispatchAsync(restored.Value.Mode==SelectionMode.Auto?new SetAuto():new SetManual());
                 settingsNotice=restored.Notice;
                 if(favorites.Count!=restored.Value.Favorites.Count)settingsNotice="Недоступные записи избранного пропущены; остальные настройки восстановлены.";
                 Changed(nameof(SettingsStatus));
             }
-            var restoredFavorites=favoriteStore?.Load(session.Map.Favorites.Values)??(new HashSet<string>(session.Map.Favorites.Values,StringComparer.Ordinal),"");
-            favoriteIds=restoredFavorites.Item1.Where(id=>loaded.Stations.Any(s=>s.Id==id&&s.Playable)).ToHashSet(StringComparer.Ordinal);
+            var restoredFavorites=favoriteStore?.Load(savedRegionalFavorites)??(new HashSet<string>(savedRegionalFavorites,StringComparer.Ordinal),"");
+            favoriteIds=restoredFavorites.Item1.Where(id=>loaded.Stations.Any(s=>s.Id==id)).ToHashSet(StringComparer.Ordinal);
             if(restoredFavorites.Item2.Length>0){settingsNotice=restoredFavorites.Item2;Changed(nameof(SettingsStatus));}
             await session.RestoreFavoriteStationsAsync(favoriteIds);
-            if(liveEndpoint is not null||discover is not null) {
+            if(loaded.HasPreparedMap) {
+                profile=Profiles[1];Changed(nameof(Profile));
+                Geography=PreparedGeography;
+            } else if(liveEndpoint is not null||discover is not null) {
                 profile=Profiles[1];Changed(nameof(Profile));
                 try {
                     var arrays = liveArrays ?? GeographyPreset.Load(Path.Combine(root,GeographyPreset.RelativePath),loaded).ArrayIds;
@@ -354,6 +369,8 @@ public sealed class RadioViewModel : INotifyPropertyChanged
                 await session.DispatchAsync(new SetManual());
             }
             Ready = true; Apply(await session.DispatchAsync(new SetVolume(volume / 100))); await FilterAsync(false);
+            if (session.Map.SilenceOutsideCoverage)
+                RunDiagnostics.Record("coverage-profile-ready");
         } catch (Exception error) { ShowFailure(AudioFailure.Capture(0,"catalog-load",error)); Status = "Запуск остановлен"; }
     }
     private async Task Operate(Func<Task<CoordinatorSnapshot>> work, bool refreshList = true,bool persist=false,bool audioWork=false,bool background=false)
@@ -484,8 +501,11 @@ public sealed class RadioViewModel : INotifyPropertyChanged
         var mapIds=session.Map.Stations.Select(s=>s.Id).ToHashSet(StringComparer.Ordinal);
         var query = Search.Trim(); var kind = Filter; var entries = package.Stations.Where(s=>mapIds.Contains(s.Id)).ToArray();
         var playingId=Current is {PlayRequested:true,Playback:PlaybackState.Playing}?Current.StationId:null;
-        var favorites = new HashSet<string>(favoriteIds,StringComparer.Ordinal);
+        var favorites = session.Map.ExpandNetworkFavorites(favoriteIds);
         HashSet<string>? available = !diagnosticAccess||kind=="Доступные по координатам"?new(eligibleIds,StringComparer.Ordinal):null;
+        if(available is not null && playingId is not null && !available.Contains(playingId) &&
+            session.Map.Stations.FirstOrDefault(s=>s.Id==playingId)?.Network is {} network &&
+            session.Map.Stations.Any(s=>s.Network==network&&available.Contains(s.Id)))playingId=null;
         var signals=reception is null?new Dictionary<string,double>():session.Map.Stations
             .Where(s=>reception.ForStation(s) is not null).ToDictionary(s=>s.Id,s=>StationReception.Percent(reception.ForStation(s)!.Q));
         if(playingId is not null&&entries.FirstOrDefault(s=>s.Id==playingId) is {} playing&&SignalTarget is {} currentSignal)

@@ -18,7 +18,9 @@ public sealed class RadioCoordinator
     private CoverageResult? coverage;
     private long now, eventOrder, actionOrder, generation;
     private string? stationId, regionId, recoveryRegion;
-    private (string StationId, long Since)? strongerStation;
+    private const double FavoriteThreshold = .60;
+    private const int FavoriteDwellMs = 5000;
+    private (string StationId, long Since, int Dwell)? strongerStation;
     private double volume = 1, actualVolume = 1, randomSample = 0.5;
     private double? q;
     private bool requested, outstanding, needsAlternative;
@@ -65,7 +67,7 @@ public sealed class RadioCoordinator
                         var position = telemetry.Current!;
                         try
                         {
-                            coverage = CoverageCalculator.Evaluate(new(position.X, position.Z), map.Cities, map.Regions, map.Stations);
+                            coverage = CoverageCalculator.Evaluate(new(position.X, position.Z), map.Cities, map.Regions, map.Stations, currentStationId: requested ? stationId : null);
                             if(failedRetuneKeys.Count>0) {
                                 var availableKeys=coverage.AvailableStations.Select(s=>map.StreamKeys[s.Id]).ToHashSet(StringComparer.Ordinal);
                                 failedRetuneKeys.IntersectWith(availableKeys);
@@ -77,6 +79,11 @@ public sealed class RadioCoordinator
                             reason = "unrepresentable-position-or-reception";
                             break;
                         }
+                        if (mode == SelectionMode.Manual && requested && playback == PlaybackState.Playing &&
+                            stationId is not null && Station().Network is {} network &&
+                            coverage.AvailableStations.FirstOrDefault(s => s.Network == network) is {} nextFeed &&
+                            nextFeed.Id != stationId && budget.NextAvailableAt(map.StreamKeys[nextFeed.Id], now) <= now)
+                            StartSelection(nextFeed);
                         EvaluateAuto();
                         UpdateReception();
                     }
@@ -177,7 +184,7 @@ public sealed class RadioCoordinator
                     var favoriteIds=favorites.StationIds??favorites.Values.Values.ToHashSet(StringComparer.Ordinal);
                     if(favoriteIds.Any(id=>!map.Stations.Any(s=>s.Playable&&s.Id==id)))throw new ArgumentException("Invalid favorite station");
                     favoriteStationIds=new(favoriteIds,StringComparer.Ordinal);
-                    map = new RadioMap(map.ProfileId, map.Cities, map.Regions, map.Stations, map.StreamKeys, favorites.Values);
+                    map = map.WithFavorites(favorites.Values);
                     break;
                 case AudioFeedback feedback:
                     HandleFeedback(feedback);
@@ -199,6 +206,7 @@ public sealed class RadioCoordinator
         if (mode != SelectionMode.Auto || !requested || telemetry.State != ConnectionState.Driving || coverage is null) return;
         var best=AutoCandidates().FirstOrDefault();
         if(best is null) {
+            if(map.SilenceOutsideCoverage) { WaitForCoverage(); return; }
             strongerStation=null;
             if(!autoPassActive)ClearAutoRecovery();
             // Do not leave a pending play able to run against obsolete geography.
@@ -211,23 +219,37 @@ public sealed class RadioCoordinator
             // Movement or an expired address budget can expose an untried candidate before the deadline.
             autoRetryAt=null;autoRepeatPass=false;AutoNext();return;
         }
+        if (!force && playback == PlaybackState.Playing && stationId is not null && Station().Network is {} network
+            && AutoCandidates().FirstOrDefault(s => s.Network == network) is {} winner
+            && winner.Id != stationId && budget.NextAvailableAt(map.StreamKeys[winner.Id], now) <= now) {
+            StartSelection(winner, confirmedRetune: true);
+            return;
+        }
         bool keepWorkingStation=!force&&playback==PlaybackState.Playing&&CurrentStationEligible();
         if(!force&&playback!=PlaybackState.NoStation&&CurrentStationEligible()) {
             double current=Signal(stationId);
-            var challenger=AutoCandidates().FirstOrDefault(s=>s.Id!=stationId&&
-                !failedKeys.Contains(map.StreamKeys[s.Id])&&!failedRetuneKeys.Contains(map.StreamKeys[s.Id])&&
-                budget.NextAvailableAt(map.StreamKeys[s.Id],now)<=now);
-            if(current>=.80||challenger is null||Signal(challenger.Id)-current<.10-1e-12) {
-                strongerStation=null;
+            bool holdingFavorite = IsFavorite(Station());
+            var alternatives = AutoCandidates().Where(s => s.Id != stationId &&
+                !failedKeys.Contains(map.StreamKeys[s.Id]) && !failedRetuneKeys.Contains(map.StreamKeys[s.Id]) &&
+                budget.NextAvailableAt(map.StreamKeys[s.Id], now) <= now).ToArray();
+            var returning = holdingFavorite ? null : alternatives.FirstOrDefault(PreferredFavorite);
+            var challenger = returning ?? alternatives.FirstOrDefault(s => holdingFavorite || !IsFavorite(s));
+            int dwell = holdingFavorite || returning is not null ? FavoriteDwellMs : 3000;
+            if (challenger is null || returning is null &&
+                (current >= (holdingFavorite ? FavoriteThreshold : .80) - 1e-12 ||
+                 Signal(challenger.Id) - current < (holdingFavorite ? .15 : .10) - 1e-12)) {
+                strongerStation = null;
                 return;
             }
-            best=challenger;
-            if(playback==PlaybackState.Playing) {
-                if(strongerStation is not {} pending||pending.StationId!=best.Id) {
-                    strongerStation=(best.Id,now);
+            best = challenger;
+            if (playback == PlaybackState.Playing) {
+                if (strongerStation is not {} pending || pending.StationId != best.Id || pending.Dwell != dwell) {
+                    strongerStation = (best.Id, now, dwell);
                     return;
                 }
-                if(now-pending.Since<3000)return;
+                if (now - pending.Since < dwell) return;
+            } else if (dwell == FavoriteDwellMs) {
+                return;
             }
         }
         strongerStation=null;
@@ -251,7 +273,7 @@ public sealed class RadioCoordinator
         q = null;
         if(mode==SelectionMode.Auto) {
             ClearAutoRecovery();
-            AutoNext(confirmedRetune?station.Id:null);
+            AutoNext(confirmedRetune?station.Id:null, preferFavorites: true);
             return;
         }
         Attempt();
@@ -361,15 +383,26 @@ public sealed class RadioCoordinator
         strongerStation=null;
         autoRetryAt=null;autoPending=autoRepeatPass=autoPassActive=false;autoBackoff=0;autoTieOrder.Clear();
     }
+
+    private void WaitForCoverage()
+    {
+        ClearAutoRecovery();
+        if(stationId is not null || outstanding || retry is not null) Invalidate();
+        stationId=regionId=null;
+        q=null;
+        playback=PlaybackState.NoStation;
+        reason="no-playable-local-station";
+    }
     private double Signal(string? id)=>id is not null&&stationIndex.TryGetValue(id,out var station)&&coverage?.ForStation(station) is {} reception
         ?ReceptionCalculator.Signal(reception.Q):0;
     private bool IsFavorite(RadioCandidate station)=>favoriteStationIds.Contains(station.Id)||
         map.Favorites.TryGetValue(station.RegionId,out var favorite)&&favorite==station.Id;
+    private bool PreferredFavorite(RadioCandidate station) => IsFavorite(station) && Signal(station.Id) >= FavoriteThreshold - 1e-12;
     private RadioCandidate[] AutoCandidates()=>coverage?.AvailableStations
         .Where(s=>s.Playable&&s.RegionId!="global")
         .OrderByDescending(s=>Signal(s.Id)).ThenByDescending(IsFavorite)
         .GroupBy(s=>map.StreamKeys[s.Id],StringComparer.Ordinal).Select(g=>g.First()).ToArray()??[];
-    private void AutoNext(string? confirmedStationId=null)
+    private void AutoNext(string? confirmedStationId=null, bool preferFavorites=false)
     {
         if(!requested||mode!=SelectionMode.Auto)return;
         autoPassActive=true;
@@ -378,10 +411,15 @@ public sealed class RadioCoordinator
         }
         autoPending=false;
         var candidates=AutoCandidates();
+        if(map.SilenceOutsideCoverage&&candidates.Length==0) { WaitForCoverage(); return; }
         var untried=candidates.Where(s=>!failedKeys.Contains(map.StreamKeys[s.Id])).ToArray();
         if(untried.Length>0) {
             var eligible=untried.Where(s=>budget.NextAvailableAt(map.StreamKeys[s.Id],now)<=now).ToArray();
             if(eligible.Length>0) {
+                if (preferFavorites && confirmedStationId is null) {
+                    var preferred = eligible.Where(PreferredFavorite).ToArray();
+                    if (preferred.Length > 0) eligible = preferred;
+                }
                 double strength=Signal(eligible[0].Id);
                 var strongest=confirmedStationId is null
                     ?eligible.Where(s=>Signal(s.Id)==strength).ToArray()

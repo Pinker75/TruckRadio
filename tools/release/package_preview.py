@@ -7,7 +7,7 @@ import shutil
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-VERSION = '1.1.0'
+VERSION = '1.2.0'
 DOCUMENTS = (
     'README.md', 'README.en.md',
     'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CONTRIBUTING.md',
@@ -79,7 +79,7 @@ def main():
         'Лицензии и уведомления сторонних компонентов сохранены в папке licenses.\n', encoding='utf-8')
     files = [dict(path=p.relative_to(staged).as_posix(), bytes=p.stat().st_size, sha256=digest(p))
              for p in sorted(staged.rglob('*')) if p.is_file()]
-    manifest = dict(version=VERSION, reviewOnly=False, platform='win-x64', runtime=original['runtime'],
+    manifest = dict(**{k: original[k] for k in ('selfContained', 'singleFile', 'mapProfile') if k in original}, version=VERSION, reviewOnly=False, platform='win-x64', runtime=original['runtime'],
                     manifestExcludesItself=True, sourceArchive=source_name, sourceArchiveSha256=digest(source_archive),
                     originalBuildManifest=original_manifest.relative_to(ROOT).as_posix(), files=files)
     (staged / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')

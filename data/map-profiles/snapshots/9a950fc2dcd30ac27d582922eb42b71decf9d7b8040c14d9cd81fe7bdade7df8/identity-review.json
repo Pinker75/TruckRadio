@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "documentKind": "identity-review",
+  "cases": [
+    {
+      "id": "review:db9427b7318110f2097a",
+      "legacyIds": [
+        "city:0212cef1-d151-588e-a8a7-8258b3e39473"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:0212cef1-d151-588e-a8a7-8258b3e39473"
+    },
+    {
+      "id": "review:38be314f1df200847dd5",
+      "legacyIds": [
+        "city:03fb3fb0-5001-5060-81d6-80788a00157d"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:03fb3fb0-5001-5060-81d6-80788a00157d"
+    },
+    {
+      "id": "review:c791e0611763dc853a00",
+      "legacyIds": [
+        "city:0980a6bd-9bae-53f4-9c72-29831e7b699d"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:0980a6bd-9bae-53f4-9c72-29831e7b699d"
+    },
+    {
+      "id": "review:3c9eef0a176b11bde051",
+      "legacyIds": [
+        "city:0a31e9c2-2282-5cdd-8da9-fe66160d774b"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:0a31e9c2-2282-5cdd-8da9-fe66160d774b"
+    },
+    {
+      "id": "review:4d5e6c7453daf0452f62",
+      "legacyIds": [
+        "city:12418793-dcc4-5c01-9a76-f0af0ae0561b"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:12418793-dcc4-5c01-9a76-f0af0ae0561b"
+    },
+    {
+      "id": "review:a1854b8954c31a0f54e0",
+      "legacyIds": [
+        "city:16ba3c65-f42f-5094-af48-7da29df242e4"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:16ba3c65-f42f-5094-af48-7da29df242e4"
+    },
+    {
+      "id": "review:d21ebb4598e5b480cc4a",
+      "legacyIds": [
+        "city:1b57cd66-2554-52e6-b473-5345189a04e1"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:1b57cd66-2554-52e6-b473-5345189a04e1"
+    },
+    {
+      "id": "review:9c8098f1b632195ab03e",
+      "legacyIds": [
+        "city:1cc3a9ad-aa77-5885-820e-f0035959a6b2"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:1cc3a9ad-aa77-5885-820e-f0035959a6b2"
+    },
+    {
+      "id": "review:7d458b58a75de281f397",
+      "legacyIds": [
+        "city:1ce8b239-3db3-5853-8d06-e7bee88e0e1f"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:1ce8b239-3db3-5853-8d06-e7bee88e0e1f"
+    },
+    {
+      "id": "review:2af202f8e27e5036152d",
+      "legacyIds": [
+        "city:214eb0fe-6ba0-5a8b-98a0-18f4cc42ba98"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:214eb0fe-6ba0-5a8b-98a0-18f4cc42ba98"
+    },
+    {
+      "id": "review:ea3a37ca37b52c96a18d",
+      "legacyIds": [
+        "city:35e5f587-7751-538d-be15-b523bece3cdc"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:35e5f587-7751-538d-be15-b523bece3cdc"
+    },
+    {
+      "id": "review:f3ab0616144692e8abf7",
+      "legacyIds": [
+        "city:388096c9-fbef-5951-bfbb-34c36b40248a"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:388096c9-fbef-5951-bfbb-34c36b40248a"
+    },
+    {
+      "id": "review:77e598c42920f4876d84",
+      "legacyIds": [
+        "city:45d07702-4a2f-50ed-a739-07c8ad25e802"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "explicitly-open-identity; no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:45d07702-4a2f-50ed-a739-07c8ad25e802"
+    },
+    {
+      "id": "review:d52189678d517763bf30",
+      "legacyIds": [
+        "city:6c73ed43-aa66-5f7b-b528-da3f3b031fd4"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:6c73ed43-aa66-5f7b-b528-da3f3b031fd4"
+    },
+    {
+      "id": "review:81168fc0b3ae3a76a474",
+      "legacyIds": [
+        "city:6f4ff03f-178c-5f12-ab3d-e18a72a07f32"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:6f4ff03f-178c-5f12-ab3d-e18a72a07f32"
+    },
+    {
+      "id": "review:12f447a05405c8df837b",
+      "legacyIds": [
+        "city:85c85913-5ba4-52b9-9083-2cdb89113376"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:85c85913-5ba4-52b9-9083-2cdb89113376"
+    },
+    {
+      "id": "review:7d724ab68f044542cc45",
+      "legacyIds": [
+        "city:8f25358f-d7e0-5327-b344-b1196e79d7e2"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:8f25358f-d7e0-5327-b344-b1196e79d7e2"
+    },
+    {
+      "id": "review:512d148063caa475e49f",
+      "legacyIds": [
+        "city:9498a407-f805-5a86-84c8-669660d7cd92"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:9498a407-f805-5a86-84c8-669660d7cd92"
+    },
+    {
+      "id": "review:30029b34cab836cadec4",
+      "legacyIds": [
+        "city:99810a28-a802-508d-b511-cce91f089a1d"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:99810a28-a802-508d-b511-cce91f089a1d"
+    },
+    {
+      "id": "review:4dfe5461e657c1c66d56",
+      "legacyIds": [
+        "city:b62b1f1f-c2f4-59cb-8f37-14d96b1077a0"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:b62b1f1f-c2f4-59cb-8f37-14d96b1077a0"
+    },
+    {
+      "id": "review:d241f3e27cb44f9429d7",
+      "legacyIds": [
+        "city:c009ca10-37d4-56db-8909-7c0bc6645f4e"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:c009ca10-37d4-56db-8909-7c0bc6645f4e"
+    },
+    {
+      "id": "review:cb2a4cdaa99dcb8a0102",
+      "legacyIds": [
+        "city:cb5b77c5-357f-563a-bf9b-b8a0dc226498"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:cb5b77c5-357f-563a-bf9b-b8a0dc226498"
+    },
+    {
+      "id": "review:7ba17350246d424f9a13",
+      "legacyIds": [
+        "city:d0d173ad-ad81-5e6b-aba5-968771460b9f"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:d0d173ad-ad81-5e6b-aba5-968771460b9f"
+    },
+    {
+      "id": "review:af94b8401258cb7de1df",
+      "legacyIds": [
+        "city:dced5e77-1a4b-5c6a-bd35-6bcea28896b4"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:dced5e77-1a4b-5c6a-bd35-6bcea28896b4"
+    },
+    {
+      "id": "review:8818e6a35ccafb868626",
+      "legacyIds": [
+        "city:e864b441-8b50-522a-815a-a7ee0d1611c1"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:e864b441-8b50-522a-815a-a7ee0d1611c1"
+    },
+    {
+      "id": "review:170475403db49eb18fda",
+      "legacyIds": [
+        "city:e992d4ff-2eb9-5c22-9ec3-0be529ac87a4"
+      ],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "no-prior-identity-proof",
+      "sourceIds": [
+        "source:identity-intake"
+      ],
+      "rawRecordKey": "records/city:e992d4ff-2eb9-5c22-9ec3-0be529ac87a4"
+    },
+    {
+      "id": "review:pilot:map-identity:607267e6b9800302",
+      "legacyIds": [],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "Map label may name a commune, settlement or site. Do not equate San Gregorio with Punta Delgada/Estancia, or Primavera with Cerro Sombrero without sufficient map evidence.",
+      "sourceIds": [
+        "source:pilot:decisions",
+        "source:map-objects",
+        "source:definitions"
+      ],
+      "rawRecordKey": "mapObject:0x607267e6b9800302"
+    },
+    {
+      "id": "review:brazil:map-identity:5c8c973b82800674",
+      "legacyIds": [],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "Coxim/MS district is a candidate; primary exact locality points only show Peabiru/PR homonym. Preserve uncertainty pending precise map/place evidence.",
+      "sourceIds": [
+        "source:brazil:decisions",
+        "source:map-objects",
+        "source:definitions"
+      ],
+      "rawRecordKey": "mapObject:0x5c8c973b82800674"
+    },
+    {
+      "id": "review:brazil:map-identity:5c893953fe80079f",
+      "legacyIds": [],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "Generic name and uncertain represented settlement/site; no join with the distant exact-name locality.",
+      "sourceIds": [
+        "source:brazil:decisions",
+        "source:map-objects",
+        "source:definitions"
+      ],
+      "rawRecordKey": "mapObject:0x5c893953fe80079f"
+    },
+    {
+      "id": "review:country16-20:map-identity:670147962c800001",
+      "legacyIds": [],
+      "candidateCityIds": [],
+      "status": "open",
+      "reason": "At least two same-name populated places: Ardabil/Kowsar at37.6064,48.2657 and East Azerbaijan at37.36518,46.26064. Current game label/position near Hashtpar does not prove which entity; no population70 or new canonical ID assigned.",
+      "sourceIds": [
+        "source:batch16-20:decisions",
+        "source:map-objects",
+        "source:definitions",
+        "source:batch16-20:file:iran-geonames-east.html",
+        "source:batch16-20:file:iran-nga-ardabil.html",
+        "source:batch16-20:file:iran-mikailabad.html"
+      ],
+      "rawRecordKey": "mapObject:0x670147962c800001"
+    }
+  ]
+}

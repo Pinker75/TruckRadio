@@ -36,15 +36,17 @@ public sealed class RadioMap
     public IReadOnlyList<CoverageRegion> Regions { get; }
     public IReadOnlyList<RadioCandidate> Stations { get; }
     public IReadOnlyDictionary<string, string> Favorites { get; }
+    public bool SilenceOutsideCoverage { get; }
     // Opaque canonical address keys, not URLs. Aliases of one stream must share one key.
     public IReadOnlyDictionary<string, string> StreamKeys { get; }
 
     public RadioMap(string profileId, IEnumerable<CoverageCity> cities, IEnumerable<CoverageRegion> regions,
         IEnumerable<RadioCandidate> stations, IReadOnlyDictionary<string, string>? streamKeys = null,
-        IReadOnlyDictionary<string, string>? favorites = null)
+        IReadOnlyDictionary<string, string>? favorites = null, bool silenceOutsideCoverage = false)
     {
         if (profileId is not ("ets2:profile:dlc" or "ets2:profile:quper-260")) throw new ArgumentException("Unsupported profile");
         ProfileId = profileId;
+        SilenceOutsideCoverage = silenceOutsideCoverage;
         Cities = Array.AsReadOnly(cities.ToArray()); Regions = Array.AsReadOnly(regions.ToArray());
         Stations = Array.AsReadOnly(stations.ToArray());
         _ = CoverageCalculator.Evaluate(new(0, 0), Cities, Regions, Stations);
@@ -54,6 +56,16 @@ public sealed class RadioMap
         Favorites = new System.Collections.ObjectModel.ReadOnlyDictionary<string, string>(
             favorites is null ? [] : new Dictionary<string, string>(favorites, StringComparer.Ordinal));
     }
+
+    public HashSet<string> ExpandNetworkFavorites(IReadOnlySet<string> ids)
+    {
+        var networks = Stations.Where(s => s.Network is not null && ids.Contains(s.Id)).Select(s => s.Network!).ToHashSet();
+        return Stations.Where(s => ids.Contains(s.Id) || s.Network is not null && networks.Contains(s.Network))
+            .Select(s => s.Id).ToHashSet(StringComparer.Ordinal);
+    }
+
+    public RadioMap WithFavorites(IReadOnlyDictionary<string, string> favorites) =>
+        new(ProfileId, Cities, Regions, Stations, StreamKeys, favorites, SilenceOutsideCoverage);
 
     // The caller must verify the complete immutable package before creating the projection.
     public static RadioMap FromPreparedProjection(ApproximateMapProjection projection,

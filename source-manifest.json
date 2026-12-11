@@ -1,5 +1,5 @@
 {
-  "baseCommit": "de807911e55a911dcb8f58d48921f90548203cb3",
+  "baseCommit": "f32758fb139ae39b92b23c4a52d2f5e63e7b8191",
   "includesUncommittedChanges": true,
   "licenseApproved": true,
   "cleanCheckoutBuildVerified": false,
@@ -36,13 +36,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 6050,
-      "sha256": "e8ecfad92b0167f6c538c7c3576c3ef0091782924f9ca9ce3811d9d50bd699a3"
+      "bytes": 6099,
+      "sha256": "1e3fcafbe565793135d93ff576bf7e89b1f10dfc1ce7204a90c36575b1009aa2"
     },
     {
       "path": "README.md",
-      "bytes": 9644,
-      "sha256": "9fd7857bc6da45807981fed81f62c18b15e6270905c3f2fb3f26b06c35e5f0dc"
+      "bytes": 9709,
+      "sha256": "0dfb6e72e507559c954bf1ff7728180405405a631d84215742ca0264e40da0c8"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -720,6 +720,56 @@
       "sha256": "8919bf429b8c1ded9d3460e7c98ec2b584f75ea5f73f76d0863d1fce1c467538"
     },
     {
+      "path": "data/map-profiles/current.json",
+      "bytes": 107,
+      "sha256": "cf31b77bf380d84b994bf6b774569769ace7c0a3fbf625e853ea32a4c208aace"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/cities.json",
+      "bytes": 3698923,
+      "sha256": "f13552516787f940c531f00943e23713231974f0edaa983a43070a2259e6bda6"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/identity-review.json",
+      "bytes": 11991,
+      "sha256": "4fb6a767f72ec8ab7a839975868b1feaf5a84339a6d339b34237b7eb458a4970"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/legacy-links.json",
+      "bytes": 1556993,
+      "sha256": "14d64d916adad15c85b46a49023bcba9018f92cfc092aa8e6dec3b5cc8bf1c77"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/manifest.json",
+      "bytes": 785,
+      "sha256": "9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/profile-assignments.json",
+      "bytes": 501127,
+      "sha256": "e9a9241bae9f401073e29b099ac06643257cbf3a196943b45fb15228dd53a975"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/profile.json",
+      "bytes": 5446459,
+      "sha256": "9c7fbf592af01ef7849a4f8ce6fecc77f5e3ec2f8dd976381af3116e1a31a6e0"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/projection.json",
+      "bytes": 2488764,
+      "sha256": "8f1ebbf590c0c4acc2bc8a22a2347e79f49cbe9c7c03c21778cf3e8378dc4c78"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/references.json",
+      "bytes": 619664,
+      "sha256": "e802d1f78275727845bd98bb8c90a3fef1ea11c81448e5ed93fe730dfa2b6eb3"
+    },
+    {
+      "path": "data/map-profiles/snapshots/9a950fc2dcd30ac27d582922eb42b71decf9d7b8040c14d9cd81fe7bdade7df8/station-catalog.json",
+      "bytes": 1182614,
+      "sha256": "2ca1928a105c3f9835eb95412d013358b1eb3c0c6c84e88a63a57bfa7ba97ace"
+    },
+    {
       "path": "data/playback/verified-formats.json",
       "bytes": 139068,
       "sha256": "67ad8742e1c47a6085f1fff170517c695834ba8edbaa0ba038c391b2194145d5"
@@ -776,8 +826,8 @@
     },
     {
       "path": "docs/en/getting-started.md",
-      "bytes": 4850,
-      "sha256": "84de74ea3851b1fdcfc40c40a0f18a46f2c84edb0bfa2547dddd0e6603950f11"
+      "bytes": 4902,
+      "sha256": "a541311c096efba1135754ef9206962f157983d06e70e7848d37365c421e15e0"
     },
     {
       "path": "docs/en/native-sources.md",
@@ -790,14 +840,19 @@
       "sha256": "3d1a3013eb5a0480ec322760e2b1369df4d01d9e5ab36abb089866b7668c6d0d"
     },
     {
+      "path": "docs/en/releases/v1.2.0.md",
+      "bytes": 1040,
+      "sha256": "91b829cacc243221755d5d0799ce7d14c7603affc70285e83ae58151be16fa7c"
+    },
+    {
       "path": "docs/en/releasing.md",
       "bytes": 1594,
       "sha256": "7cf3455719a803565668a3c09fc76168897c54896a00476ab2798df1d79bbed2"
     },
     {
       "path": "docs/en/story.md",
-      "bytes": 4443,
-      "sha256": "837934c3a45676ef7821ddc790b630b2922cb5c26d0e0239ed64d91a9cbb9c01"
+      "bytes": 4627,
+      "sha256": "cdce0cd91d2ddc3031abde80e089a915762db06658f6ad67c2cce0fa31c5c70c"
     },
     {
       "path": "docs/en/telemetry-installation.md",
@@ -811,8 +866,8 @@
     },
     {
       "path": "docs/getting-started.md",
-      "bytes": 8378,
-      "sha256": "f0440525cf3c37eaedd63002162321eac589256fb2c9844c3f906b4c2f964324"
+      "bytes": 8500,
+      "sha256": "f471ad39ddb86608f5a755f60e25b62150e304714101cd3b9adaa4156584d704"
     },
     {
       "path": "docs/images/README.md",
@@ -870,14 +925,29 @@
       "sha256": "f1fb1e22e50f3da10480606fae5d7b69456175db1bf30c61dc852748ae0ed545"
     },
     {
+      "path": "docs/releases/v1.2.0.md",
+      "bytes": 1790,
+      "sha256": "555c48de35ed7b852f1c0d0772037d9fdf0c1384e300cc24f7205b87799e0a6a"
+    },
+    {
       "path": "docs/releasing.md",
       "bytes": 3435,
       "sha256": "168e367733c3c9351ca73a2e0ed8d51241b49697c991b2389a3e4b3311993a79"
     },
     {
       "path": "docs/story.md",
-      "bytes": 10999,
-      "sha256": "b195183fd3e6bd825745ab1188cb1cad644823fb5c135d03ff2a940b8db82521"
+      "bytes": 11225,
+      "sha256": "153b84b7f11dcb9993a9cd90958e5d59639c31f0cb43034220e1d0228e189448"
+    },
+    {
+      "path": "lab/map-revision/20261206/recovery-scan-v2/reconciliation/map-labels.json",
+      "bytes": 5976791,
+      "sha256": "08540c3688543946f1464f49f9aee441d320de79f0bfea8220ab5ab567c3bcda"
+    },
+    {
+      "path": "lab/map-revision/20261210/step-6-review/coverage-by-map-node.json",
+      "bytes": 1844568,
+      "sha256": "e754bc338cb444b01d20a5da1d1fcc2bb31905075e4e3b7802ccc8663aa988df"
     },
     {
       "path": "lab/stage1/evidence/audio-min-license-summary.md",
@@ -1696,8 +1766,8 @@
     },
     {
       "path": "src/TruckRadio.Application/Contracts.cs",
-      "bytes": 3981,
-      "sha256": "1774361efed24bd92afc2a499449f41a62ff870bee382bf14dc1b09090ca32a5"
+      "bytes": 4698,
+      "sha256": "d35c277e1125417ee9f3d1fc36b8682fb33cf1a28cac3aa08a761bc43c74e7ac"
     },
     {
       "path": "src/TruckRadio.Application/GameCompatibility.cs",
@@ -1711,8 +1781,8 @@
     },
     {
       "path": "src/TruckRadio.Application/RadioCoordinator.cs",
-      "bytes": 24462,
-      "sha256": "644dfe5fc87b0fccc233175cb48101d681b17d8c79220b47eeb669cdcc461814"
+      "bytes": 26981,
+      "sha256": "bbb6dcb9d1638ae09d119e1acd838a3cd19cef33b6322a2ce627f5a90ad97ffc"
     },
     {
       "path": "src/TruckRadio.Application/RecoveryBudget.cs",
@@ -1821,8 +1891,8 @@
     },
     {
       "path": "src/TruckRadio.Data/CatalogPackage.cs",
-      "bytes": 15625,
-      "sha256": "dba0ed4249438a8a23143e75d5ffb2b56f82e100942bba774282976ad6b48443"
+      "bytes": 16765,
+      "sha256": "4d850b1e9721836337553b9ee04b5083477f3580c0dd6cd5a5ae577de8b0a305"
     },
     {
       "path": "src/TruckRadio.Data/CentralAsiaGeographyCorrection.cs",
@@ -1865,9 +1935,14 @@
       "sha256": "896bb2ba528ff99cee6400a8bae817f53ca202386b0dd057249da33439f9c8e8"
     },
     {
+      "path": "src/TruckRadio.Data/PreparedMap.cs",
+      "bytes": 5739,
+      "sha256": "eb4e692a7cb273798c5be4112f9601bf7f0b6aa6690ba6ecacc20fdffe579258"
+    },
+    {
       "path": "src/TruckRadio.Data/README.md",
-      "bytes": 2639,
-      "sha256": "d46924c8a751bbf17f79367dbdf6d595da0a2ede6be6d0e0223f907839383e3d"
+      "bytes": 3989,
+      "sha256": "2e3387940278202e17254b1a5b4962937aadf21988ace69ea7aff6f5c28de961"
     },
     {
       "path": "src/TruckRadio.Data/RussiaCoordinatesCorrection.cs",
@@ -1891,8 +1966,8 @@
     },
     {
       "path": "src/TruckRadio.Desktop/App.xaml.cs",
-      "bytes": 8863,
-      "sha256": "fa0af5ff22826db860ce00713af1ffe90c31a8223df53a36b8fbf058d39bbb06"
+      "bytes": 9768,
+      "sha256": "33f3195159c0692f7ba2d29c0c4c5cbf888afdc842df779c1a2d222b28fbb260"
     },
     {
       "path": "src/TruckRadio.Desktop/Assets/TruckRadio-preview.png",
@@ -1986,8 +2061,8 @@
     },
     {
       "path": "src/TruckRadio.Desktop/README.md",
-      "bytes": 7371,
-      "sha256": "e0e6a306788d951fdcf6440dfc5f82b45b6567a92a8cbc8d4271f4cf15d167fa"
+      "bytes": 8946,
+      "sha256": "73290fe9e5e659c80fc1da7edb284677ad0368773f0c52d27d80685ac1f6c147"
     },
     {
       "path": "src/TruckRadio.Desktop/RadioHudWindow.xaml",
@@ -2001,13 +2076,13 @@
     },
     {
       "path": "src/TruckRadio.Desktop/RadioSession.cs",
-      "bytes": 11607,
-      "sha256": "724360fbf2b6c4cd852560cf776a5e10e7d841b3679575dfa9d561879dbcf25c"
+      "bytes": 11631,
+      "sha256": "f50deafda6d1a3eb83e1356488664acef5806184d1281c2f4bcbdd3ae0e70db6"
     },
     {
       "path": "src/TruckRadio.Desktop/RadioViewModel.cs",
-      "bytes": 43697,
-      "sha256": "c3f83323a784d428d382896f92187ee066d94458240dc906e5ceb37c9984606b"
+      "bytes": 44960,
+      "sha256": "2e031c85ace4ba9951bbeaa7e05a56dcf083a77ac903b43be58072de1c1b78dd"
     },
     {
       "path": "src/TruckRadio.Desktop/RunDiagnostics.cs",
@@ -2021,8 +2096,8 @@
     },
     {
       "path": "src/TruckRadio.Desktop/Strings.en.json",
-      "bytes": 25879,
-      "sha256": "0856ec1d2f6228a3a1e6e220e003059fbb4b2e79837c2e090d225e218eb00a66"
+      "bytes": 26243,
+      "sha256": "cd8f2fb6c6a6336d915fde94148905aa615e59c43a985d88183b32ab4711a432"
     },
     {
       "path": "src/TruckRadio.Desktop/Theme.xaml",
@@ -2032,7 +2107,7 @@
     {
       "path": "src/TruckRadio.Desktop/TruckRadio.Desktop.csproj",
       "bytes": 1327,
-      "sha256": "6478b2a554ded43a57119115120e7834241c72e007a8fc7562b60b0cf966f7ef"
+      "sha256": "ca4565fa314821d2ea981a477ad320c220caa057bbe3e819ce2b5294dc88dfb8"
     },
     {
       "path": "src/TruckRadio.Desktop/UiText.cs",
@@ -2056,8 +2131,8 @@
     },
     {
       "path": "src/TruckRadio.Domain/Coverage.cs",
-      "bytes": 11237,
-      "sha256": "40033d7a9c86f4c48382ea39b9ff0e8157165219992a214f990c9d557c5e6d55"
+      "bytes": 11972,
+      "sha256": "50576d0c4b8602d98480c796c734a0867d30fa6e25c65c036dbfe441e1dbb668"
     },
     {
       "path": "src/TruckRadio.Domain/LICENSE.md",
@@ -2167,12 +2242,12 @@
     {
       "path": "tests/application/AutoRecoveryChecks.cs",
       "bytes": 13176,
-      "sha256": "84cf1111aa3aa7e6edd679089c3d62aca1fad073485a840f76e762998e61b3be"
+      "sha256": "e15994c34dcd832f6649ece4293bb602fcc43a2a6906264964481fc4b78ea5af"
     },
     {
       "path": "tests/application/AutoSelectionChecks.cs",
-      "bytes": 6971,
-      "sha256": "71417bdc33210c40d427f619cad5e18bf1fb525c321a13c2e76f3407512fdfa5"
+      "bytes": 8775,
+      "sha256": "67c041a01d4f46c04762ac55f49050f338b32dfcd0a2a3c35c3d2e6aa2760695"
     },
     {
       "path": "tests/application/Program.cs",
@@ -2585,6 +2660,16 @@
       "sha256": "9e1d64870da5bb9679e196d188b7e6336a25034e53e4db21dbf8e9cbf47a47dd"
     },
     {
+      "path": "tests/map-profile/Program.cs",
+      "bytes": 14540,
+      "sha256": "585caab2209fbc182f50bb753dcc1c047e00890b095cdc73497329ee5d528a5f"
+    },
+    {
+      "path": "tests/map-profile/TruckRadio.MapProfileChecks.csproj",
+      "bytes": 629,
+      "sha256": "eab40abc8293d8661e0122a2dadd08dc0ceb55feed45b323a7a28beaac234165"
+    },
+    {
       "path": "tests/mixer/Program.cs",
       "bytes": 13941,
       "sha256": "9c888650186ea35474b09de9b65f26cb0a763d07455b27ee9a88a6d42aa6be39"
@@ -2681,8 +2766,8 @@
     },
     {
       "path": "tests/portable/run_checks.py",
-      "bytes": 8048,
-      "sha256": "26d2fefb6eb25730fb0d569b30966d0dd3e99a41030c5bb5cbd7a0c8894583e1"
+      "bytes": 9510,
+      "sha256": "c82b338ff985d98124ded2c93c53f7b68c4158ef8ad420e8e55ca45e0965d874"
     },
     {
       "path": "tests/portable/run_connections.py",
@@ -2785,6 +2870,11 @@
       "sha256": "81b1dc8c7a262f2635e80205e178fa5a527dd4b8448f0101fedb5e37c1036de8"
     },
     {
+      "path": "tools/portable/MEGA-MAP-0.2.md",
+      "bytes": 1003,
+      "sha256": "aa06220015df17edc9659a6a4a2c9306eacc0a948b34c7c22a59ed2ff5cc5013"
+    },
+    {
       "path": "tools/portable/NuGet.Config",
       "bytes": 188,
       "sha256": "8245649fd16bfe2b6cf0faff42e39f2199769cb7c90b72074c96cf98b48b132e"
@@ -2797,7 +2887,7 @@
     {
       "path": "tools/portable/START_HERE.txt",
       "bytes": 1936,
-      "sha256": "7a8219998a946fa3bf7befdde8e8b2a525b468c4c12adb0845d6ca039c267843"
+      "sha256": "d265cb1fb3e77780f3b1ee7acfe73b02845e6a3eb170d28fa1bd620dcb5ffa5a"
     },
     {
       "path": "tools/portable/audio-lock.json",
@@ -2806,8 +2896,8 @@
     },
     {
       "path": "tools/portable/build.py",
-      "bytes": 11083,
-      "sha256": "832136e1e1c0dfb501d9cbbb21561a60c60e72c32d0af5891e72826b2da942cf"
+      "bytes": 13070,
+      "sha256": "f908c97df72bc196ee95f63370e028dfa875e61b178cac9e1cf48468a7ee2dc4"
     },
     {
       "path": "tools/portable/make_icon.ps1",
@@ -2841,13 +2931,13 @@
     },
     {
       "path": "tools/release/package_preview.py",
-      "bytes": 7899,
-      "sha256": "1f7db36a6d8da622b496c1b509ff85c0113f4ece8061d2716ec17d52ac183646"
+      "bytes": 7991,
+      "sha256": "e0d7934e2ed780a3a85c7a64f002108a10d2385da4d8e5cbbc7c9f95e5641353"
     },
     {
       "path": "tools/release/prepare_review.py",
-      "bytes": 6559,
-      "sha256": "868bcf61ab262c2dac5000bb5b120da37e95ccfe632a71e875a59223bb046ea0"
+      "bytes": 7303,
+      "sha256": "4eb94b54cf269dcc8a834a5e5afbaed15f8e0dc141cb0947dba5e14210c1453c"
     }
   ],
   "excluded": []

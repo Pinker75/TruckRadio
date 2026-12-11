@@ -13,7 +13,7 @@ public sealed record StationEntry(string Id, string Name, string RegionId, strin
 public sealed record CityArrayEntry(string Id, string Name, int Cities);
 
 /// <summary>Frozen validated bytes. Never reopens a file after validation or evaluates source JavaScript.</summary>
-public sealed class CatalogPackage
+public sealed partial class CatalogPackage
 {
     private readonly JsonElement catalog;
     public string Snapshot { get; }
@@ -22,13 +22,15 @@ public sealed class CatalogPackage
     private readonly IReadOnlyDictionary<string, string> streamKeys;
     private readonly TransmitRadioAddition? transmit;
     private readonly CountryCatalogs? countries;
+    private readonly PreparedMap? prepared;
+    public bool HasPreparedMap => prepared is not null;
     public bool HasCountries=>countries is not null;
     public CatalogPackage WithCountries(CountryCatalogs addition)=>new(catalog,Snapshot,transmit,addition);
     public bool HasTransmit=>transmit?.Enabled==true;
     public CatalogPackage WithTransmit(TransmitRadioAddition addition)=>new(catalog,Snapshot,addition);
-    private CatalogPackage(JsonElement catalog, string snapshot,TransmitRadioAddition? transmit=null,CountryCatalogs? countries=null)
+    private CatalogPackage(JsonElement catalog, string snapshot,TransmitRadioAddition? transmit=null,CountryCatalogs? countries=null,PreparedMap? prepared=null)
     {
-        this.catalog = catalog.Clone(); Snapshot = snapshot;this.transmit=transmit;this.countries=countries;
+        this.catalog = catalog.Clone(); Snapshot = snapshot;this.transmit=transmit;this.countries=countries;this.prepared=prepared;
         var regions = Index(catalog, "regions"); var streams = Index(catalog, "streams");
         var links = catalog.GetProperty("regionStations").EnumerateArray().ToDictionary(r => S(r, "stationId"));
         Stations = Array.AsReadOnly(catalog.GetProperty("stations").EnumerateArray().Select(s => {
@@ -40,6 +42,13 @@ public sealed class CatalogPackage
         }).ToArray());
         if(HasTransmit)Stations=Array.AsReadOnly(Stations.Append(transmit!.Station).ToArray());
         if(countries is not null)Stations=Array.AsReadOnly(Stations.Where(s=>!countries.Stations.Any(n=>n.Id==s.Id)).Concat(countries.Stations).ToArray());
+        if(prepared is not null) {
+            var existing = Stations.ToDictionary(s => s.Id, StringComparer.Ordinal);
+            var active = prepared.Stations.Select(s => existing.TryGetValue(s.Id, out var old) && old.Address == s.Address
+                ? s with { StreamId = old.StreamId } : s);
+            var preparedIds = prepared.Stations.Select(s => s.Id).ToHashSet(StringComparer.Ordinal);
+            Stations = Array.AsReadOnly(active.Concat(Stations.Where(s => !preparedIds.Contains(s.Id))).ToArray());
+        }
         Arrays = Array.AsReadOnly(catalog.GetProperty("cityArrays").EnumerateArray()
             .Select(a => new CityArrayEntry(S(a, "id"), S(a, "variable"), a.GetProperty("cityIds").GetArrayLength())).ToArray());
         streamKeys = new ReadOnlyDictionary<string, string>(Stations.ToDictionary(s => s.Id,
@@ -48,6 +57,8 @@ public sealed class CatalogPackage
     }
     public RadioMap CreateMap(string profile, IReadOnlyList<string> arrays, IReadOnlyDictionary<string, string>? favorites = null,bool includeLocal=true)
     {
+        if (includeLocal && prepared is not null && profile == PreparedMap.Selection)
+            return new(profile, prepared.Cities, prepared.Regions, prepared.Candidates, streamKeys, favorites, silenceOutsideCoverage: true);
         // Empty explicit selection is Manual-only. Auto becomes available only after a valid nonempty projection.
         if (arrays.Count > 0) {
             var map=RadioMap.FromPreparedProjection(CatalogProjection.ReadForApproximateAuto(catalog, profile, arrays), streamKeys, favorites);
@@ -58,8 +69,11 @@ public sealed class CatalogPackage
         var manualRegions=catalog.GetProperty("regions").EnumerateArray()
             .Select(r => new CoverageRegion(S(r, "id"), r.GetProperty("relativeRadius").GetDouble()))
             .Concat(countries?.AddedRegions??[]);
-        var empty=new RadioMap(profile, [], manualRegions,
-            Stations.Where(s=>s.Id!=TransmitRadioAddition.StationId).Select(s => new RadioCandidate(s.Id, s.RegionId, s.Playable)), streamKeys, favorites);
+        var knownRegions = manualRegions.ToArray();
+        var regionIds = knownRegions.Select(r => RuntimeRegion(r.Id)).ToHashSet(StringComparer.Ordinal);
+        var empty=new RadioMap(profile, [], knownRegions,
+            Stations.Where(s=>s.Id!=TransmitRadioAddition.StationId&&(prepared is null||regionIds.Contains(s.RegionId)))
+                .Select(s => new RadioCandidate(s.Id, s.RegionId, s.Playable)), streamKeys, favorites);
         return includeLocal?transmit?.Apply(empty,false)??empty:empty;
     }
     public static CatalogPackage Load(string directory)

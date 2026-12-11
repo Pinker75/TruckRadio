@@ -38,7 +38,10 @@ public partial class App : System.Windows.Application
                 MessageBox.Show(UiText.Current.Translate("Не удалось подтвердить текущий сеанс ETS2. Запустите пилот повторно после загрузки игры."),"TruckRadio");Shutdown(2);return;
             }
         }
-        var vm = new RadioViewModel(Path.GetFullPath(args[1]),liveEndpoint:endpoint,liveAvailable:process is null?null:process.Available,liveArrays:arrays,autoConnect:!pilot&&!smoke);
+        var root = Path.GetFullPath(args[1]);
+        bool preparedSmoke = smoke && Directory.Exists(Path.Combine(root, "data/map-profiles"));
+        var vm = new RadioViewModel(root, liveEndpoint:endpoint, liveAvailable:process is null?null:process.Available,
+            liveArrays:arrays, autoConnect:!pilot&&(!smoke||preparedSmoke), discovery:preparedSmoke||RunDiagnostics.AudioBlocked ? () => null : null);
         var window = new MainWindow { DataContext = vm, IsEnabled = !smoke,
             Icon=System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/Assets/TruckRadio.ico")) }; MainWindow = window;
         window.Closed += (_, _) => RunDiagnostics.Record("window-closed");
@@ -56,37 +59,48 @@ public partial class App : System.Windows.Application
                     await using var decoder=new TruckRadio.Audio.AudioService(Path.Combine(args[1],"audio/vlc"),Path.Combine(args[1],"audio/audio-min-manifest.json"),_=>null);
                     nativeVerified=true;
                 }
-                var catalog=TruckRadio.Data.CatalogPackage.Load(Path.Combine(args[1],"data/catalogs/ets2"));
-                if(!Directory.Exists(Path.Combine(args[1],TruckRadio.Data.CountryCatalogs.RelativePath))&&File.Exists(Path.Combine(args[1],TruckRadio.Data.TransmitRadioAddition.RelativePath)))
-                    catalog=catalog.WithTransmit(TruckRadio.Data.TransmitRadioAddition.Load(Path.Combine(args[1],TruckRadio.Data.TransmitRadioAddition.RelativePath),catalog));
-                var preset=TruckRadio.Data.GeographyPreset.Load(Path.Combine(args[1],TruckRadio.Data.GeographyPreset.RelativePath),catalog);
-                catalog=TruckRadio.Data.CountryCatalogs.AttachIfPresent(args[1],catalog);
-                var geography=catalog.HasCountries?catalog.CreateMap(preset.ProfileId,preset.ArrayIds):TruckRadio.Data.KazakhstanGeographyAddition.Load(Path.Combine(args[1],TruckRadio.Data.KazakhstanGeographyAddition.RelativePath),catalog)
-                    .Apply(catalog.CreateMap(preset.ProfileId,preset.ArrayIds));
-                if(!catalog.HasCountries) {
-                    geography=TruckRadio.Data.KyrgyzstanGeographyAddition.Load(Path.Combine(args[1],TruckRadio.Data.KyrgyzstanGeographyAddition.RelativePath),catalog).Apply(geography);
-                    geography=TruckRadio.Data.CentralAsiaGeographyCorrection.Load(Path.Combine(args[1],TruckRadio.Data.CentralAsiaGeographyCorrection.RelativePath),catalog).Apply(geography);
-                }
+                var geography = vm.LoadedMap;
+                bool countryFilesVerified=false;
                 bool russiaCoordinatesVerified=false;
-                if(!catalog.HasCountries) {
-                    var russia=TruckRadio.Data.RussiaCoordinatesCorrection.Load(Path.Combine(args[1],TruckRadio.Data.RussiaCoordinatesCorrection.RelativePath),catalog);
-                    geography=russia.Apply(geography);
-                    russiaCoordinatesVerified=russia.Cities.Count==64&&russia.Cities.All(p=>geography.Cities.Any(c=>c.Id==p.Key&&c.X==p.Value.X&&c.Z==p.Value.Z));
+                if (!preparedSmoke) {
+                    var catalog=TruckRadio.Data.CatalogPackage.Load(Path.Combine(root,"data/catalogs/ets2"));
+                    if(!Directory.Exists(Path.Combine(root,TruckRadio.Data.CountryCatalogs.RelativePath))&&File.Exists(Path.Combine(root,TruckRadio.Data.TransmitRadioAddition.RelativePath)))
+                        catalog=catalog.WithTransmit(TruckRadio.Data.TransmitRadioAddition.Load(Path.Combine(root,TruckRadio.Data.TransmitRadioAddition.RelativePath),catalog));
+                    var preset=TruckRadio.Data.GeographyPreset.Load(Path.Combine(root,TruckRadio.Data.GeographyPreset.RelativePath),catalog);
+                    catalog=TruckRadio.Data.CountryCatalogs.AttachIfPresent(root,catalog);
+                    geography=catalog.CreateMap(preset.ProfileId,preset.ArrayIds);
+                    countryFilesVerified=catalog.HasCountries;
+                    if(!countryFilesVerified) {
+                        geography=TruckRadio.Data.KazakhstanGeographyAddition.Load(Path.Combine(root,TruckRadio.Data.KazakhstanGeographyAddition.RelativePath),catalog).Apply(geography);
+                        geography=TruckRadio.Data.KyrgyzstanGeographyAddition.Load(Path.Combine(root,TruckRadio.Data.KyrgyzstanGeographyAddition.RelativePath),catalog).Apply(geography);
+                        geography=TruckRadio.Data.CentralAsiaGeographyCorrection.Load(Path.Combine(root,TruckRadio.Data.CentralAsiaGeographyCorrection.RelativePath),catalog).Apply(geography);
+                        var russia=TruckRadio.Data.RussiaCoordinatesCorrection.Load(Path.Combine(root,TruckRadio.Data.RussiaCoordinatesCorrection.RelativePath),catalog);
+                        geography=russia.Apply(geography);
+                        russiaCoordinatesVerified=russia.Cities.Count==64&&russia.Cities.All(p=>geography.Cities.Any(c=>c.Id==p.Key&&c.X==p.Value.X&&c.Z==p.Value.Z));
+                    }
                 }
-                int centralAsiaEmittingCenters=geography.Cities.Count(c=>c.RegionId is "ets2:region:tajikistan" or "ets2:region:turkmenistan" or "ets2:region:uzbekistan");
-                int geographyCityCount=geography.Cities.Count,kazakhstanEmittingCenters=geography.Cities.Count(c=>c.RegionId=="ets2:region:kazakhstan");
-                int kyrgyzstanEmittingCenters=geography.Cities.Count(c=>c.RegionId=="ets2:region:kyrgyzstan");
+                var cities = geography?.Cities ?? [];
+                int centralAsiaEmittingCenters=cities.Count(c=>c.RegionId is "ets2:region:tajikistan" or "ets2:region:turkmenistan" or "ets2:region:uzbekistan");
+                int geographyCityCount=cities.Count,kazakhstanEmittingCenters=cities.Count(c=>c.RegionId=="ets2:region:kazakhstan");
+                int kyrgyzstanEmittingCenters=cities.Count(c=>c.RegionId=="ets2:region:kyrgyzstan");
+                int icelandEmittingCenters=cities.Count(c=>c.RegionId=="ets2:region:iceland");
+                int stationCount=geography?.Stations.Count??0,playableStations=geography?.Stations.Count(s=>s.Playable)??0;
+                bool preparedProfileLoaded=geography is { SilenceOutsideCoverage:true } && geographyCityCount>0;
                 bool darkOnlyVerified=window.FindName("ThemeToggle") is null&&
                     ((System.Windows.Media.SolidColorBrush)Resources["CanvasBrush"]).Color==(System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#151B23");
                 var narrow=TruckRadio.Domain.ReceptionCalculator.Evaluate(Math.Sqrt(.125+.15),1,1,.5);
                 var mono=TruckRadio.Domain.ReceptionCalculator.Evaluate(Math.Sqrt(.20+.15),1,1,.5);
                 var lost=TruckRadio.Domain.ReceptionCalculator.Evaluate(Math.Sqrt(.90+.15),1,1,.99);
                 bool receptionProfileVerified=Math.Abs(narrow.StereoWidth-.5)<1e-12&&mono.StereoWidth<1e-12&&lost.PlayerGain==0;
-                var passed = vm.Ready && vm.Current?.Playback == TruckRadio.Application.PlaybackState.Stopped && window.IsVisible&&receptionProfileVerified&&darkOnlyVerified&&(catalog.HasCountries||kyrgyzstanEmittingCenters==6&&centralAsiaEmittingCenters==40&&geographyCityCount==2117&&russiaCoordinatesVerified);
+                bool geographyVerified=preparedSmoke?preparedProfileLoaded:
+                    countryFilesVerified||kyrgyzstanEmittingCenters==6&&centralAsiaEmittingCenters==40&&geographyCityCount==2117&&russiaCoordinatesVerified;
+                var passed = vm.Ready && vm.Current?.Playback == TruckRadio.Application.PlaybackState.Stopped && window.IsVisible&&receptionProfileVerified&&darkOnlyVerified&&geographyVerified;
                 var result = new {
                     passed, processId = Environment.ProcessId, title = window.Title, visible = window.IsVisible,
                     startupMode = "Manual/Stop", audioDeviceUsed = false, catalogReady = vm.Ready,nativeVerified,
-                    geographyCityCount,kazakhstanEmittingCenters,kyrgyzstanEmittingCenters,centralAsiaEmittingCenters,russiaCoordinatesVerified,countryFilesVerified=catalog.HasCountries,receptionProfileVerified,darkOnlyVerified,runtimeVersion=Environment.Version.ToString(),
+                    geographyCityCount,kazakhstanEmittingCenters,kyrgyzstanEmittingCenters,centralAsiaEmittingCenters,
+                    icelandEmittingCenters,stationCount,playableStations,preparedProfileLoaded,
+                    russiaCoordinatesVerified,countryFilesVerified,receptionProfileVerified,darkOnlyVerified,runtimeVersion=Environment.Version.ToString(),
                     runtimeDirectory=System.Runtime.InteropServices.RuntimeEnvironment.GetRuntimeDirectory(),nativeRuntimePaths
                 };
                 RunDiagnostics.Record("catalog-ready", details: passed.ToString());

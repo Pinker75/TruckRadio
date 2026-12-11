@@ -8,7 +8,7 @@ public sealed record CoverageSettings(double BaseRadius = 7500, double SwitchThr
 public sealed record CoverageRegion(string Id, double RelativeRadius = 1, bool AllowNearestFallback = true);
 public sealed record CoverageCity(string Id, string GameName, string RegionId, double X, double Z,
     double RelativeRadius = 1, double RelativeWhitenoise = 1);
-public sealed record RadioCandidate(string Id, string RegionId, bool Playable = true, double? RelativeRadius = null, IReadOnlyList<string>? CityIds = null);
+public sealed record RadioCandidate(string Id, string RegionId, bool Playable = true, double? RelativeRadius = null, IReadOnlyList<string>? CityIds = null, string? Network = null);
 public sealed record RegionReception(string RegionId, double? Distance, double Q, string? CityId,
     bool IsWithinCoverage, bool IsNearestFallback);
 public sealed record CoverageResult(IReadOnlyList<RegionReception> Regions, CoverageCity? NearestCity,
@@ -24,7 +24,7 @@ public sealed record SelectionRecommendation(bool ShouldSwitch, string? RegionId
 public static class CoverageCalculator
 {
     public static CoverageResult Evaluate(WorldPosition position, IReadOnlyList<CoverageCity> cities,
-        IReadOnlyList<CoverageRegion> regions, IReadOnlyList<RadioCandidate> stations, CoverageSettings? settings = null)
+        IReadOnlyList<CoverageRegion> regions, IReadOnlyList<RadioCandidate> stations, CoverageSettings? settings = null, string? currentStationId = null)
     {
         ArgumentNullException.ThrowIfNull(position);
         ArgumentNullException.ThrowIfNull(cities);
@@ -128,6 +128,15 @@ public static class CoverageCalculator
         {
             return station.Playable&&stationReceptions.TryGetValue(station.Id,out var reception)&&ReceptionCalculator.Signal(reception.Q)>0;
         }).ToArray();
+        // Keep the tuned feed on a signal tie. For a fresh selection use the better raw reception.
+        var winners = available.Where(s => s.Network is not null)
+            .GroupBy(s => s.Network!, StringComparer.Ordinal)
+            .Select(group => group.OrderByDescending(s => ReceptionCalculator.Signal(stationReceptions[s.Id].Q))
+                .ThenByDescending(s => s.Id == currentStationId)
+                .ThenBy(s => stationReceptions[s.Id].Q)
+                .ThenBy(s => s.Id, StringComparer.Ordinal).First().Id)
+            .ToHashSet(StringComparer.Ordinal);
+        available = available.Where(s => s.Network is null || winners.Contains(s.Id)).ToArray();
         return new(Array.AsReadOnly(receptions.OrderBy(r => r.Distance ?? double.PositiveInfinity).ToArray()),
             nearest, best?.RegionId, Array.AsReadOnly(available)){StationReceptions=stationReceptions};
     }

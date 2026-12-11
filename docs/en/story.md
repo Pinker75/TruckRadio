@@ -28,7 +28,7 @@ As reception weakens, noise and fading increase and stereo changes. At coverage 
 
 ## Auto and manual control
 
-Auto compares available stations by signal, preferring favourites when conditions are equal. It holds the current station at a signal of at least 80%. Below that, a competitor must remain at least 10 percentage points stronger for three seconds before switching. Loss of reception or stream failure starts selection immediately.
+On startup, Auto chooses the strongest available favourite with at least 60% signal. It holds a playing favourite at 60% or above. Below 60%, another station must stay at least 15 percentage points stronger for five seconds to replace it. While an ordinary station is playing, Auto returns to a favourite after five continuous seconds at or above 60%. Switching between ordinary stations keeps the 80% hold threshold, 10-point lead and three-second delay. Complete loss of reception triggers immediate selection.
 
 Internet streams sometimes stop responding. Auto tries other available addresses and stations, then waits before trying again when the options are exhausted. Network availability and simulated reception affect different parts of this decision.
 

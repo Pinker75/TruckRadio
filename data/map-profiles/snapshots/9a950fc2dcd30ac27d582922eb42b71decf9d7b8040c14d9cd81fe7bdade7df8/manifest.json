@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "sha256": {
+    "cities.json": "f13552516787f940c531f00943e23713231974f0edaa983a43070a2259e6bda6",
+    "identity-review.json": "4fb6a767f72ec8ab7a839975868b1feaf5a84339a6d339b34237b7eb458a4970",
+    "legacy-links.json": "14d64d916adad15c85b46a49023bcba9018f92cfc092aa8e6dec3b5cc8bf1c77",
+    "profile-assignments.json": "e9a9241bae9f401073e29b099ac06643257cbf3a196943b45fb15228dd53a975",
+    "profile.json": "9c7fbf592af01ef7849a4f8ce6fecc77f5e3ec2f8dd976381af3116e1a31a6e0",
+    "projection.json": "8f1ebbf590c0c4acc2bc8a22a2347e79f49cbe9c7c03c21778cf3e8378dc4c78",
+    "references.json": "e802d1f78275727845bd98bb8c90a3fef1ea11c81448e5ed93fe730dfa2b6eb3",
+    "station-catalog.json": "2ca1928a105c3f9835eb95412d013358b1eb3c0c6c84e88a63a57bfa7ba97ace"
+  }
+}

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/TruckRadio.Data/TruckRadio.Data.csproj" />
+    <Compile Include="../../src/TruckRadio.Desktop/DesktopSettingsStore.cs" Link="DesktopSettingsStore.cs" />
+    <Compile Include="../../src/TruckRadio.Desktop/FavoriteStationsStore.cs" Link="FavoriteStationsStore.cs" />
+  </ItemGroup>
+</Project>

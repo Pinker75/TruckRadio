@@ -10,6 +10,8 @@ TruckRadio is a standalone Windows x64 player. It reads your truck's position th
 
 [Get started](docs/en/getting-started.md) · [Project story](docs/en/story.md) · [Compatibility](docs/en/compatibility.md) · [Report a problem](docs/en/contributing.md)
 
+[What’s new in v1.2.0](docs/en/releases/v1.2.0.md)
+
 ## How it differs from ETS2 Local Radio
 
 TruckRadio builds on the original idea of location-based radio, with changes to the application, map data, reception model, station selection and game connection.
@@ -20,7 +22,7 @@ TruckRadio builds on the original idea of location-based radio, with changes to 
 | Geography | Original city catalogue and country radio regions | Extended Quper Mega Map Combo profile, coordinates checked against game sectors, additional settlements and local stations |
 | Coverage radius | Country radius with individual city multipliers | Shared population-based multiplier scale and specific treatment of small settlements and special locations |
 | Reception | Best reception for a country across its cities | Each station's own coverage centres, overlapping areas combined, and one reception calculation for the list, meter, sound and Auto |
-| Auto | Best-reception country, then its favourite or first station | Selection by station signal, favourites preferred when reception is equal, and protection against frequent switching |
+| Auto | Best-reception country, then its favourite or first station | Selection by station signal, priority for favourites at or above 60%, and protection against frequent switching |
 | Stream failures | Error handling through the web player event | Auto tries available unique addresses in sequence, limits retries and schedules recovery |
 | Sound | Geographic noise and switching effects | Additional gradual stereo-to-mono transition, fading and attenuation as reception weakens |
 | Telemetry | Local Radio plugin sends position to the web player | Dedicated bridge, process/session checks, frame integrity and freshness checks, and three consistent driving frames before playback |
